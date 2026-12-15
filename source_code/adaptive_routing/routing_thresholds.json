@@ -1,0 +1,37 @@
+{
+  "selected_threshold": 0.773,
+  "strategy": "adaptive",
+  "validation_control": {
+    "accuracy": 0.9566666666666667,
+    "macro_f1": 0.956326276873324,
+    "oos_precision": 0.24681933842239187,
+    "oos_recall": 0.97,
+    "oos_f1": 0.3935091277890467,
+    "id_acceptance": 0.9013333333333333,
+    "id_false_rejection": 0.09866666666666667,
+    "accepted_id_accuracy": 0.9911242603550295,
+    "id_correct_acceptance": 0.8933333333333333,
+    "distilbert_routing_rate": 1.0,
+    "distilbert_calls": 3100,
+    "oos_false_accepts": 3
+  },
+  "selected_validation": {
+    "accuracy": 0.957,
+    "macro_f1": 0.956677954236704,
+    "oos_precision": 0.25806451612903225,
+    "oos_recall": 0.96,
+    "oos_f1": 0.4067796610169491,
+    "id_acceptance": 0.908,
+    "id_false_rejection": 0.092,
+    "accepted_id_accuracy": 0.9900881057268722,
+    "id_correct_acceptance": 0.899,
+    "distilbert_routing_rate": 0.55,
+    "distilbert_calls": 1705,
+    "oos_false_accepts": 4,
+    "threshold": 0.773,
+    "eligible": true
+  },
+  "tie_break": "highest threshold among equal call counts",
+  "baseline_oos_threshold": 0.269,
+  "distilbert_oos_threshold": 0.844
+}

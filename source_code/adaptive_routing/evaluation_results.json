@@ -1,0 +1,368 @@
+{
+  "threshold": {
+    "selected_threshold": 0.773,
+    "strategy": "adaptive",
+    "validation_control": {
+      "accuracy": 0.9566666666666667,
+      "macro_f1": 0.956326276873324,
+      "oos_precision": 0.24681933842239187,
+      "oos_recall": 0.97,
+      "oos_f1": 0.3935091277890467,
+      "id_acceptance": 0.9013333333333333,
+      "id_false_rejection": 0.09866666666666667,
+      "accepted_id_accuracy": 0.9911242603550295,
+      "id_correct_acceptance": 0.8933333333333333,
+      "distilbert_routing_rate": 1.0,
+      "distilbert_calls": 3100,
+      "oos_false_accepts": 3
+    },
+    "selected_validation": {
+      "accuracy": 0.957,
+      "macro_f1": 0.956677954236704,
+      "oos_precision": 0.25806451612903225,
+      "oos_recall": 0.96,
+      "oos_f1": 0.4067796610169491,
+      "id_acceptance": 0.908,
+      "id_false_rejection": 0.092,
+      "accepted_id_accuracy": 0.9900881057268722,
+      "id_correct_acceptance": 0.899,
+      "distilbert_routing_rate": 0.55,
+      "distilbert_calls": 1705,
+      "oos_false_accepts": 4,
+      "threshold": 0.773,
+      "eligible": true
+    },
+    "tie_break": "highest threshold among equal call counts",
+    "baseline_oos_threshold": 0.269,
+    "distilbert_oos_threshold": 0.844
+  },
+  "metrics": {
+    "Baseline": {
+      "accuracy": 0.9062222222222223,
+      "macro_f1": 0.9056092504410594,
+      "oos_precision": 0.574310692669805,
+      "oos_recall": 0.854,
+      "oos_f1": 0.6867712102935264,
+      "id_acceptance": 0.8593333333333333,
+      "id_false_rejection": 0.14066666666666666,
+      "accepted_id_accuracy": 0.9588828549262994,
+      "id_correct_acceptance": 0.824,
+      "distilbert_routing_rate": 0.0,
+      "distilbert_calls": 0,
+      "oos_false_accepts": 146
+    },
+    "DistilBERT": {
+      "accuracy": 0.9524444444444444,
+      "macro_f1": 0.9522542952299083,
+      "oos_precision": 0.6417910447761194,
+      "oos_recall": 0.903,
+      "oos_f1": 0.7503115911923556,
+      "id_acceptance": 0.888,
+      "id_false_rejection": 0.112,
+      "accepted_id_accuracy": 0.9872372372372372,
+      "id_correct_acceptance": 0.8766666666666667,
+      "distilbert_routing_rate": 1.0,
+      "distilbert_calls": 5500,
+      "oos_false_accepts": 97
+    },
+    "Adaptive": {
+      "accuracy": 0.9511111111111111,
+      "macro_f1": 0.950816794090228,
+      "oos_precision": 0.6528384279475983,
+      "oos_recall": 0.897,
+      "oos_f1": 0.7556866048862679,
+      "id_acceptance": 0.894,
+      "id_false_rejection": 0.106,
+      "accepted_id_accuracy": 0.984837186179468,
+      "id_correct_acceptance": 0.8804444444444445,
+      "distilbert_routing_rate": 0.604909090909091,
+      "distilbert_calls": 3327,
+      "oos_false_accepts": 103
+    }
+  },
+  "timing": {
+    "Baseline": {
+      "seconds": [
+        0.09387545799836516,
+        0.08618350000324426,
+        0.09199404199898709
+      ],
+      "median_seconds": 0.09199404199898709
+    },
+    "DistilBERT": {
+      "seconds": [
+        25.78550274999725,
+        25.1138648749984,
+        25.33331529100542
+      ],
+      "median_seconds": 25.33331529100542
+    },
+    "Adaptive": {
+      "seconds": [
+        16.328266167001857,
+        16.362885291004204,
+        16.311792374996003
+      ],
+      "median_seconds": 16.328266167001857
+    }
+  },
+  "error_analysis": {
+    "corrected_baseline_errors": {
+      "count": 139,
+      "examples": [
+        {
+          "text": "am i safe to go to africa",
+          "label_id": 132,
+          "source_index": 224,
+          "split": "test",
+          "true_intent": "travel_alert",
+          "baseline_prediction": "vaccines",
+          "baseline_accepted": false,
+          "distilbert_prediction": "travel_alert",
+          "distilbert_accepted": true,
+          "adaptive_prediction": "travel_alert",
+          "adaptive_accepted": true,
+          "distilbert_called": true,
+          "baseline_msp": 0.20530962005183245,
+          "distilbert_msp": 0.9424130320549011
+        },
+        {
+          "text": "safety concerns for malaysia",
+          "label_id": 132,
+          "source_index": 235,
+          "split": "test",
+          "true_intent": "travel_alert",
+          "baseline_prediction": "ingredient_substitution",
+          "baseline_accepted": false,
+          "distilbert_prediction": "travel_alert",
+          "distilbert_accepted": true,
+          "adaptive_prediction": "travel_alert",
+          "adaptive_accepted": true,
+          "distilbert_called": true,
+          "baseline_msp": 0.032404880503513186,
+          "distilbert_msp": 0.9344143867492676
+        },
+        {
+          "text": "how is a vacation request done",
+          "label_id": 89,
+          "source_index": 245,
+          "split": "test",
+          "true_intent": "pto_request",
+          "baseline_prediction": "pto_request_status",
+          "baseline_accepted": true,
+          "distilbert_prediction": "pto_request",
+          "distilbert_accepted": true,
+          "adaptive_prediction": "pto_request",
+          "adaptive_accepted": true,
+          "distilbert_called": true,
+          "baseline_msp": 0.6131715996034415,
+          "distilbert_msp": 0.9021458625793457
+        },
+        {
+          "text": "how is a vacation request made",
+          "label_id": 89,
+          "source_index": 246,
+          "split": "test",
+          "true_intent": "pto_request",
+          "baseline_prediction": "pto_request_status",
+          "baseline_accepted": true,
+          "distilbert_prediction": "pto_request",
+          "distilbert_accepted": true,
+          "adaptive_prediction": "pto_request",
+          "adaptive_accepted": true,
+          "distilbert_called": true,
+          "baseline_msp": 0.49811709446733016,
+          "distilbert_msp": 0.9072016477584839
+        },
+        {
+          "text": "what is the process of making a vacation request",
+          "label_id": 89,
+          "source_index": 247,
+          "split": "test",
+          "true_intent": "pto_request",
+          "baseline_prediction": "pto_request_status",
+          "baseline_accepted": true,
+          "distilbert_prediction": "pto_request",
+          "distilbert_accepted": true,
+          "adaptive_prediction": "pto_request",
+          "adaptive_accepted": true,
+          "distilbert_called": true,
+          "baseline_msp": 0.32818591274363057,
+          "distilbert_msp": 0.9387508630752563
+        }
+      ]
+    },
+    "direct_high_confidence_errors": {
+      "count": 20,
+      "examples": [
+        {
+          "text": "repeat what the weather will be like",
+          "label_id": 130,
+          "source_index": 53,
+          "split": "test",
+          "true_intent": "transfer",
+          "baseline_prediction": "weather",
+          "baseline_accepted": true,
+          "distilbert_prediction": "weather",
+          "distilbert_accepted": true,
+          "adaptive_prediction": "weather",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.8826158392624348,
+          "distilbert_msp": 0.9762040376663208
+        },
+        {
+          "text": "i need milk on my shopping list",
+          "label_id": 112,
+          "source_index": 625,
+          "split": "test",
+          "true_intent": "shopping_list_update",
+          "baseline_prediction": "shopping_list",
+          "baseline_accepted": true,
+          "distilbert_prediction": "shopping_list_update",
+          "distilbert_accepted": false,
+          "adaptive_prediction": "shopping_list",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.7834870004056217,
+          "distilbert_msp": 0.591052234172821
+        },
+        {
+          "text": "diy oil change",
+          "label_id": 78,
+          "source_index": 693,
+          "split": "test",
+          "true_intent": "oil_change_how",
+          "baseline_prediction": "oil_change_when",
+          "baseline_accepted": true,
+          "distilbert_prediction": "oil_change_how",
+          "distilbert_accepted": true,
+          "adaptive_prediction": "oil_change_when",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.7929623526087829,
+          "distilbert_msp": 0.9199586510658264
+        },
+        {
+          "text": "what time is it in phoenix",
+          "label_id": 123,
+          "source_index": 988,
+          "split": "test",
+          "true_intent": "timezone",
+          "baseline_prediction": "time",
+          "baseline_accepted": true,
+          "distilbert_prediction": "time",
+          "distilbert_accepted": true,
+          "adaptive_prediction": "time",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.9615879241876897,
+          "distilbert_msp": 0.9805492758750916
+        },
+        {
+          "text": "what have i spent things on",
+          "label_id": 129,
+          "source_index": 1034,
+          "split": "test",
+          "true_intent": "transactions",
+          "baseline_prediction": "spending_history",
+          "baseline_accepted": true,
+          "distilbert_prediction": "spending_history",
+          "distilbert_accepted": true,
+          "adaptive_prediction": "spending_history",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.7988712419514834,
+          "distilbert_msp": 0.9537978172302246
+        }
+      ]
+    },
+    "additional_oos_false_accepts_vs_distilbert": {
+      "count": 6,
+      "examples": [
+        {
+          "text": "add mary to my phone plan, please",
+          "label_id": -1,
+          "source_index": 178,
+          "split": "oos_test",
+          "true_intent": "oos",
+          "baseline_prediction": "sync_device",
+          "baseline_accepted": true,
+          "distilbert_prediction": "sync_device",
+          "distilbert_accepted": false,
+          "adaptive_prediction": "sync_device",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.8029068897890338,
+          "distilbert_msp": 0.22045022249221802
+        },
+        {
+          "text": "how do i make money",
+          "label_id": -1,
+          "source_index": 252,
+          "split": "oos_test",
+          "true_intent": "oos",
+          "baseline_prediction": "recipe",
+          "baseline_accepted": true,
+          "distilbert_prediction": "income",
+          "distilbert_accepted": false,
+          "adaptive_prediction": "recipe",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.7863317603705041,
+          "distilbert_msp": 0.809665322303772
+        },
+        {
+          "text": "where can i get the flu shot",
+          "label_id": -1,
+          "source_index": 461,
+          "split": "oos_test",
+          "true_intent": "oos",
+          "baseline_prediction": "w2",
+          "baseline_accepted": true,
+          "distilbert_prediction": "weather",
+          "distilbert_accepted": false,
+          "adaptive_prediction": "w2",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.8160301725852724,
+          "distilbert_msp": 0.10842757672071457
+        },
+        {
+          "text": "deny incoming phone call",
+          "label_id": -1,
+          "source_index": 738,
+          "split": "oos_test",
+          "true_intent": "oos",
+          "baseline_prediction": "make_call",
+          "baseline_accepted": true,
+          "distilbert_prediction": "make_call",
+          "distilbert_accepted": false,
+          "adaptive_prediction": "make_call",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.9968849881581813,
+          "distilbert_msp": 0.7527140378952026
+        },
+        {
+          "text": "how long should an essay be",
+          "label_id": -1,
+          "source_index": 772,
+          "split": "oos_test",
+          "true_intent": "oos",
+          "baseline_prediction": "cook_time",
+          "baseline_accepted": true,
+          "distilbert_prediction": "pto_used",
+          "distilbert_accepted": false,
+          "adaptive_prediction": "cook_time",
+          "adaptive_accepted": true,
+          "distilbert_called": false,
+          "baseline_msp": 0.9722350641647126,
+          "distilbert_msp": 0.09707628190517426
+        }
+      ]
+    }
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "protocol": "CPU; 4 threads; ID then OOS in original order; batch 16; compact fallback sub-batches; 4 warmup batches; 3 full repeats; rotated method order; excludes loading and disk I/O."
+}
