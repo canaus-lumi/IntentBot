@@ -1,0 +1,12 @@
+{
+  "missing_cells": 0,
+  "empty_texts": 0,
+  "empty_labels": 0,
+  "within_split_duplicate_pairs_extra": 0,
+  "oos_label_mismatches": 0,
+  "control_character_texts": 0,
+  "text_cross_split_unique": 5,
+  "text_conflicting_labels": 4,
+  "audit_text_cross_split_unique": 5,
+  "audit_text_conflicting_labels": 4
+}

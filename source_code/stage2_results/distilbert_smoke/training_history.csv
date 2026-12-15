@@ -1,0 +1,2 @@
+epoch,training_loss,validation_loss,training_seconds,validation_accuracy,validation_macro_precision,validation_macro_recall,validation_macro_f1
+1,5.046643495559692,4.958737373352051,2.4864904591813684,0.0625,0.005333333333333334,0.0013333333333333335,0.0021333333333333334

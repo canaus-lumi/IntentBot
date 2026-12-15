@@ -1,0 +1,101 @@
+source_index,text,intent,label_id,predicted_id,predicted_intent,confidence
+0,set a warning for when my bank account starts running low,oos,-1,1,account_blocked,0.18387119704079122
+1,a show on broadway,oos,-1,129,transactions,0.409732723649894
+2,who has the best record in the nfl,oos,-1,148,who_made_you,0.07246206456096226
+3,how do i find the area of a circle,oos,-1,92,recipe,0.0420397592656678
+4,how many onions do i have on hand,oos,-1,88,pto_balance,0.08009498883615847
+5,what is the name of the 13th president,oos,-1,144,what_song,0.1517277068275161
+6,show me recent activity in my backyard,oos,-1,129,transactions,0.26812970158355576
+7,how long will it take me to pay off my card if i pay an extra $50 a month over the minimum,oos,-1,37,distance,0.11707787436191729
+8,does our bank have free notary,oos,-1,133,travel_notification,0.026498947684380814
+9,what were the top stories this week,oos,-1,140,weather,0.05153828746581755
+10,can i mix antifreeze with water,oos,-1,55,ingredient_substitution,0.059570422169172944
+11,are any earning reports due,oos,-1,8,bill_due,0.0746112239126813
+12,show me the channel guide,oos,-1,129,transactions,0.23922450450241842
+13,is the pnc bank open,oos,-1,133,travel_notification,0.04206329340760079
+14,where does the power steering fluid go,oos,-1,145,where_are_you_from,0.060467650870053624
+15,when was the last time the president visited floridau,oos,-1,63,last_maintenance,0.5693439047470477
+16,how can i keep my windshield from fogging up in winter,oos,-1,53,improve_credit_score,0.07424071058799402
+17,how do i compute the median of a set of numbers,oos,-1,92,recipe,0.04681076239455568
+18,what is happening with brexit right nowu,oos,-1,11,calculator,0.20768581635639569
+19,are there any new companies to look out for,oos,-1,132,travel_alert,0.08754452528373453
+20,can you tell me how to compute price per ounce,oos,-1,114,spelling,0.06680731864096923
+21,how to unclog a drain,oos,-1,92,recipe,0.20419417302656606
+22,am kind of busy now,oos,-1,51,how_busy,0.2607637663460879
+23,what new reality shows are there for 2019,oos,-1,50,greeting,0.049836023379519236
+24,what is the purpose or benefit of a cash advance,oos,-1,68,meaning_of_life,0.16905627977193913
+25,how can i root an android phone,oos,-1,116,sync_device,0.14536279569981725
+26,is android better than iphone,oos,-1,41,find_phone,0.02685648013960245
+27,are androids expensive,oos,-1,5,are_you_a_bot,0.04392103155695754
+28,how long does it take to become an architect,oos,-1,27,cook_time,0.6431238460993549
+29,who are some famous living architects,oos,-1,148,who_made_you,0.16242288276040168
+30,find out for me as to why people get autism,oos,-1,137,user_name,0.12248535829147539
+31,is autism a genetic disease,oos,-1,11,calculator,0.4224040421561313
+32,is flu contagious,oos,-1,11,calculator,0.4224040421561313
+33,is it true that nicotine is harder to kick than heroin,oos,-1,149,yes,0.6179759166863097
+34,please inform me on bad habits and overcoming them,oos,-1,119,text,0.027248919488219482
+35,are bad habits closely related with addictions,oos,-1,44,food_last,0.03546806200674888
+36,does hypnosis work to break bad habits,oos,-1,44,food_last,0.04323397522013014
+37,king of acid,oos,-1,77,nutrition_info,0.02278369793536564
+38,suo2,oos,-1,66,maybe,0.01995611499426205
+39,what university in the united states offers the best biomedical engineering program,oos,-1,134,travel_suggestion,0.05600589385116816
+40,what's the definition of nuclear engineering,oos,-1,34,definition,0.9894897969154642
+41,when was electrical engineering created,oos,-1,84,payday,0.14906179243412537
+42,what is naval engineering,oos,-1,11,calculator,0.9742779011866527
+43,is it possible to survive in a black hole,oos,-1,55,ingredient_substitution,0.07573406702616929
+44,where do black holes come from,oos,-1,145,where_are_you_from,0.19665540498567816
+45,what are black holes,oos,-1,142,what_can_i_ask_you,0.03801287924667786
+46,what was the final vote count in the brexit referendum,oos,-1,44,food_last,0.04420719044181682
+47,can you tell me the latest georgia news,oos,-1,118,tell_joke,0.042444847638551546
+48,is the brexit finalized yet,oos,-1,82,order_status,0.04760755281308223
+49,the birds fly with there wings,oos,-1,50,greeting,0.022176194076059134
+50,how the birds fly,oos,-1,102,restaurant_reviews,0.05646474456593982
+51,where does cannabis originate from,oos,-1,145,where_are_you_from,0.3012219406721105
+52,how are my cannabis stocks doing,oos,-1,50,greeting,0.7723378446605994
+53,is marijuana addictive,oos,-1,11,calculator,0.4224040421561313
+54,should i hit or stay at 17 in blackjack,oos,-1,10,book_hotel,0.05492891991018686
+55,what game has the best odds at a casino,oos,-1,103,restaurant_suggestion,0.05291276464355231
+56,what's the best opening gambit for a game of chess,oos,-1,134,travel_suggestion,0.05779353596257698
+57,what side in chess has the general advantage,oos,-1,134,travel_suggestion,0.025521696313149347
+58,how do i get better at go,oos,-1,51,how_busy,0.1006855054477659
+59,how high does my sat score need to be to get into harvard,oos,-1,51,how_busy,0.03336512345956372
+60,what'll an education at boulder state college run,oos,-1,51,how_busy,0.02703673814933917
+61,what's the average gpa to get into yale,oos,-1,37,distance,0.05838447775580485
+62,what act score is considered good,oos,-1,30,credit_score,0.07831188744862617
+63,what cryptocurrency gained the most in 2018,oos,-1,134,travel_suggestion,0.05811723652262231
+64,what's the best crypto to buy in 2019,oos,-1,134,travel_suggestion,0.1420626157608386
+65,how is crypto legal,oos,-1,50,greeting,0.4711292892309342
+66,are there any cybersecurity jobs available in pittsburgh,oos,-1,134,travel_suggestion,0.09798536794530066
+67,how many firewalls should i have and what type,oos,-1,69,measurement_conversion,0.0740887316928736
+68,how can i breach a network,oos,-1,142,what_can_i_ask_you,0.1708208090760667
+69,how does cybersecurity work,oos,-1,102,restaurant_reviews,0.044145317836707866
+70,how many countries in the world are democracies,oos,-1,69,measurement_conversion,0.1441943488369699
+71,is the united states a democracy,oos,-1,138,vaccines,0.03437513648205132
+72,which nations are not democratic,oos,-1,76,no,0.11099624409366292
+73,how does a democracy work,oos,-1,102,restaurant_reviews,0.044145317836707866
+74,please get me my wheelchair,oos,-1,113,smart_home,0.04030020024756342
+75,what's the best dog food to feed my puppy,oos,-1,103,restaurant_suggestion,0.05225444337303339
+76,how do you know when your dog is ill,oos,-1,52,how_old_are_you,0.08095255186975141
+77,what dog breed sold the most in 2018,oos,-1,134,travel_suggestion,0.04714732793254154
+78,how much food should i feed my cat,oos,-1,54,income,0.10922073501393134
+79,what does it mean if i dream of falling off a building,oos,-1,34,definition,0.4183933035788392
+80,is it bad to not remember your dreams,oos,-1,76,no,0.05937595123746791
+81,why do we dream,oos,-1,1,account_blocked,0.07590006694026624
+82,"do ducks eat meat, vegetables, or both",oos,-1,66,maybe,0.13218642076127418
+83,what is the friendliest breed,oos,-1,11,calculator,0.6432362921286264
+84,what do geese eat,oos,-1,56,ingredients_list,0.18311235410804566
+85,do ducks sleep,oos,-1,134,travel_suggestion,0.02599534537973567
+86,are over the ear headphones better than in ear headphones,oos,-1,140,weather,0.02182155743573363
+87,what brand of earphones is the best reviewed of 2019,oos,-1,134,travel_suggestion,0.03702217590519248
+88,are white and brown eggs any different,oos,-1,55,ingredient_substitution,0.04318660356445268
+89,where do eggs come from,oos,-1,145,where_are_you_from,0.39250440700342537
+90,how can i easily replace a string on my guitar,oos,-1,104,rewards_balance,0.037774544042804635
+91,how do you learn how to play electric violin,oos,-1,92,recipe,0.1412814639402368
+92,can you give me the standard tuning notes,oos,-1,67,meal_suggestion,0.07407745925907609
+93,what is the cheapest electric guitar,oos,-1,11,calculator,0.09414485520032416
+94,you want to know about current time now,oos,-1,121,time,0.3178494603742681
+95,what does it mean to have equality,oos,-1,34,definition,0.4721435681959179
+96,what site publishes the most fake news,oos,-1,129,transactions,0.02006998124883181
+97,can you tell me some fake news,oos,-1,118,tell_joke,0.0726193822778618
+98,is cnn really fake news,oos,-1,66,maybe,0.03826503724595681
+99,why is there fake news,oos,-1,1,account_blocked,0.2508124622403495

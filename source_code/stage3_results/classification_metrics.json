@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "accuracy": 0.9062222222222223,
+    "macro_precision": 0.9106533654758061,
+    "macro_recall": 0.9062222222222223,
+    "macro_f1": 0.9056092504410594
+  },
+  "distilbert": {
+    "accuracy": 0.9524444444444444,
+    "macro_precision": 0.9550839932780013,
+    "macro_recall": 0.9524444444444445,
+    "macro_f1": 0.9522542952299083
+  }
+}

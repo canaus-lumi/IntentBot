@@ -1,0 +1,6 @@
+source_index,text,intent,label_id,predicted_id,predicted_intent,confidence
+880,ignore call,oos,-1,65,make_call,0.9997565832221579
+738,deny incoming phone call,oos,-1,65,make_call,0.9968849881581813
+49,read text,oos,-1,119,text,0.9887979500051022
+737,accept incoming phone call,oos,-1,65,make_call,0.9798599267143552
+925,what is global warming,oos,-1,11,calculator,0.9742779011866527

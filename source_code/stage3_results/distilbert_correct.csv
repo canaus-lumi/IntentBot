@@ -1,0 +1,6 @@
+source_index,text,intent,label_id,predicted_id,predicted_intent,confidence
+0,how would you say fly in italian,translate,131,131,translate,0.9679297804832458
+1,what's the spanish word for pasta,translate,131,131,translate,0.9121662974357605
+2,how would they say butter in zambia,translate,131,131,translate,0.8836598992347717
+3,how do you say fast in spanish,translate,131,131,translate,0.7881083488464355
+4,what's the word for trees in norway,translate,131,131,translate,0.533658504486084

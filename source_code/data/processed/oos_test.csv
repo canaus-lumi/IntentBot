@@ -1,0 +1,1001 @@
+split,source_index,text,intent,is_oos,word_count,character_count,label_id,token_count
+oos_test,0,how much has the dow changed today,oos,True,7,34,-1,9
+oos_test,1,how many prime numbers are there between 0 and 100,oos,True,10,50,-1,12
+oos_test,2,can you tell me how to solve simple algebraic equations with one variable,oos,True,13,73,-1,15
+oos_test,3,can you dim the brightness of my screen,oos,True,8,39,-1,10
+oos_test,4,what is the account number to the internet service i have,oos,True,11,57,-1,13
+oos_test,5,can you see a hdmi cord,oos,True,6,23,-1,9
+oos_test,6,what veggies can i pair with mushrooms,oos,True,7,38,-1,11
+oos_test,7,can you put the car in fuel efficient mode,oos,True,9,42,-1,11
+oos_test,8,at what age can someone get a card,oos,True,8,34,-1,10
+oos_test,9,please find today's most read stories from the new york times todayi,oos,True,12,68,-1,17
+oos_test,10,how do i get red wine out of a couch cushion,oos,True,11,44,-1,13
+oos_test,11,can you tell me who sells dixie paper plates,oos,True,9,44,-1,11
+oos_test,12,who invented the internet,oos,True,4,25,-1,6
+oos_test,13,what big news happened over the weekend,oos,True,7,39,-1,9
+oos_test,14,what is happening in politicsu,oos,True,5,30,-1,8
+oos_test,15,how is my driving,oos,True,4,17,-1,6
+oos_test,16,is the earth flat,oos,True,4,17,-1,6
+oos_test,17,what is the best way to clean ceiling fans,oos,True,9,42,-1,11
+oos_test,18,please tell me the status of the government shutdown,oos,True,9,52,-1,12
+oos_test,19,what oil is best for chicken,oos,True,6,28,-1,8
+oos_test,20,what is today's big article in the washington post,oos,True,9,50,-1,13
+oos_test,21,has there been anything breaking this afternoon,oos,True,7,47,-1,9
+oos_test,22,what are yahoo's top stories right now,oos,True,7,38,-1,11
+oos_test,23,what's at movies,oos,True,3,16,-1,7
+oos_test,24,what is the amount of blood needed to stay alive,oos,True,10,48,-1,12
+oos_test,25,can you add a bag to my reservation,oos,True,8,35,-1,10
+oos_test,26,can you auto-pilot the car,oos,True,5,26,-1,9
+oos_test,27,wash windshield,oos,True,2,15,-1,4
+oos_test,28,can you tell me what credit cards i have open,oos,True,10,45,-1,12
+oos_test,29,did the stock market finish up for the day,oos,True,9,42,-1,11
+oos_test,30,what is the population of south africa,oos,True,7,38,-1,9
+oos_test,31,watch the fbi,oos,True,3,13,-1,5
+oos_test,32,can you find the answer to number 26 in this algebra two textbook,oos,True,13,65,-1,15
+oos_test,33,how to remove a stripped bolt,oos,True,6,29,-1,8
+oos_test,34,which stocks have lost the least today,oos,True,7,38,-1,9
+oos_test,35,what are some things i can do on the way to work,oos,True,12,48,-1,14
+oos_test,36,how many steps have i taken today,oos,True,7,33,-1,9
+oos_test,37,can you fill in my credit card number on the screen,oos,True,11,51,-1,13
+oos_test,38,who won the patriots game last nightu,oos,True,7,37,-1,10
+oos_test,39,is anything being newscasted about the threat of famine in chadu,oos,True,11,64,-1,15
+oos_test,40,what are the different types of tvs,oos,True,7,35,-1,10
+oos_test,41,do laundry,oos,True,2,10,-1,4
+oos_test,42,what did trump do todayu,oos,True,5,24,-1,8
+oos_test,43,how many miles does my car currently have,oos,True,8,41,-1,10
+oos_test,44,close all internet tabs,oos,True,4,23,-1,7
+oos_test,45,can you sell stocks for me,oos,True,6,26,-1,8
+oos_test,46,how do you treat an iron skillet,oos,True,7,32,-1,10
+oos_test,47,how much has microsoft's stock changed over the last year,oos,True,10,57,-1,14
+oos_test,48,what is the best product for removing soap scum,oos,True,9,47,-1,12
+oos_test,49,read text,oos,True,2,9,-1,4
+oos_test,50,park the car,oos,True,3,12,-1,5
+oos_test,51,show me a list of top rated airlines,oos,True,8,36,-1,10
+oos_test,52,may i finish washing then i give you please,oos,True,9,43,-1,11
+oos_test,53,do i have overdraft protection,oos,True,5,30,-1,9
+oos_test,54,can you delete my saved credit card,oos,True,7,35,-1,10
+oos_test,55,can you give me the most current market news,oos,True,9,44,-1,11
+oos_test,56,did the supreme court nominee get approvedu,oos,True,7,43,-1,10
+oos_test,57,which company has gone up the most today,oos,True,8,40,-1,10
+oos_test,58,who were the superbowl 23 champions,oos,True,6,35,-1,10
+oos_test,59,can you tell me how to clean a fish tank,oos,True,10,40,-1,12
+oos_test,60,open cnn websiteo,oos,True,3,17,-1,6
+oos_test,61,how do i make my android phone more secure,oos,True,9,42,-1,11
+oos_test,62,i need to update my address,oos,True,6,27,-1,8
+oos_test,63,what is that crunchy stuff on creme bruleo,oos,True,8,42,-1,14
+oos_test,64,which airports do southwest service around the greater new york city area,oos,True,12,73,-1,14
+oos_test,65,can you retrieve client d's file please,oos,True,7,39,-1,11
+oos_test,66,can you list all channels of a certain category,oos,True,9,47,-1,11
+oos_test,67,where does jelly come from,oos,True,5,26,-1,7
+oos_test,68,can you tell me the s&p average,oos,True,7,31,-1,11
+oos_test,69,how would you rate the airport i am traveling to,oos,True,10,48,-1,12
+oos_test,70,am i too old to be a sugar babyo,oos,True,9,32,-1,12
+oos_test,71,what was the closing number of the nasdaq today,oos,True,9,47,-1,13
+oos_test,72,has ko gone up or down,oos,True,6,22,-1,8
+oos_test,73,how many cars average are on the road daily,oos,True,9,43,-1,11
+oos_test,74,what does the plus sign mean on my dashboard,oos,True,9,44,-1,11
+oos_test,75,how is ford's stock doing,oos,True,5,25,-1,9
+oos_test,76,what is my checking account number,oos,True,6,34,-1,8
+oos_test,77,when should i remove my snow tires,oos,True,7,34,-1,9
+oos_test,78,which stocks gained the most today,oos,True,6,34,-1,8
+oos_test,79,what is the fee for a cash advance,oos,True,8,34,-1,10
+oos_test,80,tell me about the earthquake in california that happened this morning,oos,True,11,69,-1,13
+oos_test,81,change color contrast,oos,True,3,21,-1,5
+oos_test,82,what is the golden ratio's number,oos,True,6,33,-1,10
+oos_test,83,is the bank open on mlk day,oos,True,7,27,-1,10
+oos_test,84,can i deposit a check,oos,True,5,21,-1,7
+oos_test,85,"from the second of the left ,the pink one",oos,True,9,41,-1,12
+oos_test,86,go and check the fridge,oos,True,5,23,-1,7
+oos_test,87,can you tell me the score of the heat game,oos,True,10,42,-1,12
+oos_test,88,can you mark this note as important,oos,True,7,35,-1,9
+oos_test,89,can you tell me how to multiply two fractions,oos,True,9,45,-1,13
+oos_test,90,i want to find a new car under $25000,oos,True,9,37,-1,13
+oos_test,91,when is the next full moon,oos,True,6,26,-1,8
+oos_test,92,how do i change the windshield wipers,oos,True,7,37,-1,10
+oos_test,93,why is the sky blue,oos,True,5,19,-1,7
+oos_test,94,should i do a complete stop at red lights,oos,True,9,41,-1,11
+oos_test,95,are all televisions high definition,oos,True,5,35,-1,8
+oos_test,96,can you tell me today's headlines pleasei,oos,True,7,41,-1,12
+oos_test,97,who invented custardo,oos,True,3,21,-1,7
+oos_test,98,how to be millionare,oos,True,4,20,-1,7
+oos_test,99,when does the stock market update,oos,True,6,33,-1,8
+oos_test,100,can you tell me how to get gum out of my rug,oos,True,12,44,-1,14
+oos_test,101,how can i get a better rate on my card,oos,True,10,38,-1,12
+oos_test,102,open up internet browser,oos,True,4,24,-1,6
+oos_test,103,it is white colour,oos,True,4,18,-1,6
+oos_test,104,what makes pi so mathematically important,oos,True,6,41,-1,9
+oos_test,105,why can you have the square root of a negative number,oos,True,11,53,-1,13
+oos_test,106,how much time do i have left on my 0% apr,oos,True,11,41,-1,14
+oos_test,107,what are the highest-rated android phones,oos,True,6,41,-1,10
+oos_test,108,what time do i need to arrive to make it on time,oos,True,12,48,-1,14
+oos_test,109,find articles about the protests in parisi,oos,True,7,42,-1,10
+oos_test,110,can you tell me how fast the average airplane enroute to california goes,oos,True,13,72,-1,17
+oos_test,111,how many hurricanes are in an average hurricane season,oos,True,9,54,-1,11
+oos_test,112,how does my current htc phone compare to other android phones,oos,True,11,61,-1,14
+oos_test,113,what movies are available,oos,True,4,25,-1,6
+oos_test,114,how many items are in a bakers dozen,oos,True,8,36,-1,11
+oos_test,115,what articles are written at the cnn site about the women's march,oos,True,12,65,-1,16
+oos_test,116,when does napa close,oos,True,4,20,-1,7
+oos_test,117,what is the current price of tsla,oos,True,7,33,-1,10
+oos_test,118,when will world war 3 begin,oos,True,6,27,-1,8
+oos_test,119,what's going on in the world today,oos,True,7,34,-1,11
+oos_test,120,what battery percentage is my phone at,oos,True,7,38,-1,9
+oos_test,121,can you sign out of my bank login,oos,True,8,33,-1,11
+oos_test,122,what is one standard deviation,oos,True,5,30,-1,7
+oos_test,123,has the market been up or down since the beginning of this year,oos,True,13,63,-1,15
+oos_test,124,how many moons does mars have,oos,True,6,29,-1,8
+oos_test,125,what is the cashback rate for my credit card,oos,True,9,44,-1,12
+oos_test,126,who has the best record in the nba,oos,True,8,34,-1,10
+oos_test,127,how long is the bank open until,oos,True,7,31,-1,9
+oos_test,128,what are some good games for my android phone,oos,True,9,45,-1,11
+oos_test,129,can my grace period be extended any possible way,oos,True,9,48,-1,11
+oos_test,130,how much over will overdraft protection cover,oos,True,7,45,-1,11
+oos_test,131,how fast am i going,oos,True,5,19,-1,7
+oos_test,132,who was the first person to discover cells,oos,True,8,42,-1,10
+oos_test,133,how many people died in yesterday's storm,oos,True,7,41,-1,11
+oos_test,134,how much memory do i have left on this phone,oos,True,10,44,-1,12
+oos_test,135,can i set up mobile deposits,oos,True,6,28,-1,8
+oos_test,136,sell three calls of of nvda,oos,True,6,27,-1,10
+oos_test,137,what bills is congress talking about passing or blocking today,oos,True,10,62,-1,12
+oos_test,138,how much data does my phone have left this month,oos,True,10,48,-1,12
+oos_test,139,how do i add someone to my account,oos,True,8,34,-1,10
+oos_test,140,how much money would my house sell for,oos,True,8,38,-1,10
+oos_test,141,how do i install new cabinets,oos,True,6,29,-1,8
+oos_test,142,is there a fee for cancelling a flight i've booked,oos,True,10,50,-1,15
+oos_test,143,delete the contact uncle john from my phone,oos,True,8,43,-1,11
+oos_test,144,search my contacts for the auto repair place,oos,True,8,44,-1,10
+oos_test,145,does my carrier have coverage in europe,oos,True,7,39,-1,9
+oos_test,146,is there a cheaper rate with another carrier for my mobile,oos,True,11,58,-1,13
+oos_test,147,what are the limits in my phone plan,oos,True,8,36,-1,10
+oos_test,148,is there a way to change your houses address,oos,True,9,44,-1,11
+oos_test,149,does dhl deliver to my address,oos,True,6,30,-1,9
+oos_test,150,how frequently is the bus running today,oos,True,7,39,-1,9
+oos_test,151,is there a better bus route i should be taking,oos,True,10,46,-1,12
+oos_test,152,what stores are at my local mall,oos,True,7,32,-1,9
+oos_test,153,i need to get kalee added to my phone plan,oos,True,10,42,-1,13
+oos_test,154,what is the price of other company's similar phone plans,oos,True,10,56,-1,14
+oos_test,155,how long do i have to wait to get my refund,oos,True,11,43,-1,14
+oos_test,156,how long does it take the irs to issue a tax refund,oos,True,12,51,-1,15
+oos_test,157,do you know if it is possible to close my savings account,oos,True,12,57,-1,14
+oos_test,158,how hard is it to close a bank account at wells fargo,oos,True,12,53,-1,14
+oos_test,159,add my wife as an authorized user to checking account 20905432,oos,True,11,62,-1,16
+oos_test,160,i would like to upgrade to full coverage for my car,oos,True,11,51,-1,13
+oos_test,161,who has the cheapest insurance for my model car in the area,oos,True,12,59,-1,15
+oos_test,162,tell me the value on my current car,oos,True,8,35,-1,10
+oos_test,163,where can i list my vehicle for sell,oos,True,8,36,-1,10
+oos_test,164,what is the price to buy more data on my phone,oos,True,11,46,-1,13
+oos_test,165,i need to add a person to my bank account,oos,True,10,41,-1,12
+oos_test,166,who is the best local real estate agent,oos,True,8,39,-1,10
+oos_test,167,i want to install new tiles in my kitchen,oos,True,9,41,-1,11
+oos_test,168,what's the way for delta to cancel a flight,oos,True,9,43,-1,13
+oos_test,169,read the phone number for mom in my phone contacts,oos,True,10,50,-1,12
+oos_test,170,create a contact labeled mom,oos,True,5,28,-1,7
+oos_test,171,do other providers have better coverage than my cell carrier,oos,True,10,60,-1,12
+oos_test,172,does centurytel offer any better plans than the one i'm on,oos,True,11,58,-1,16
+oos_test,173,"what's going on in the world today, anything major",oos,True,9,50,-1,14
+oos_test,174,what is the extra digits that are sometimes included on my zip code,oos,True,13,67,-1,15
+oos_test,175,what's the extended zipcode for my address,oos,True,7,42,-1,12
+oos_test,176,is there an alternate bus stop close to my home i can use,oos,True,13,57,-1,15
+oos_test,177,what stores are in the local mall,oos,True,7,33,-1,9
+oos_test,178,"add mary to my phone plan, please",oos,True,7,33,-1,10
+oos_test,179,how much is it to get more data on my phone plan,oos,True,12,48,-1,14
+oos_test,180,can i use direct deposit for my tax refund,oos,True,9,42,-1,12
+oos_test,181,how much of a refund will i get this year,oos,True,10,41,-1,13
+oos_test,182,please take all my money out of my checking account and close the account,oos,True,14,73,-1,16
+oos_test,183,what are cars like mine selling for online,oos,True,8,42,-1,10
+oos_test,184,what's the blue book value of my car,oos,True,8,36,-1,12
+oos_test,185,what are the last 4 digits of my credit card number,oos,True,11,51,-1,13
+oos_test,186,switch over to low power mode to preserve battery life,oos,True,10,54,-1,12
+oos_test,187,show me the most popular nonfiction book currently on the market,oos,True,11,64,-1,13
+oos_test,188,can you recommend some fiction books,oos,True,6,36,-1,8
+oos_test,189,how can i repair a broken watch,oos,True,7,31,-1,9
+oos_test,190,what's out at the theaters right now,oos,True,7,36,-1,11
+oos_test,191,what is the most popular movie currently in theaters,oos,True,9,52,-1,11
+oos_test,192,what is the cheapest new car for this year,oos,True,9,42,-1,12
+oos_test,193,show me new cars with the highest safety rating,oos,True,9,47,-1,11
+oos_test,194,i am looking for a suit for work,oos,True,8,32,-1,10
+oos_test,195,i need to find a black suit under $100,oos,True,9,38,-1,12
+oos_test,196,what is a good laptop for gaming,oos,True,7,32,-1,9
+oos_test,197,"show me laptops for sale that are under $2,000",oos,True,9,46,-1,15
+oos_test,198,which element on the periodic table is k,oos,True,8,40,-1,10
+oos_test,199,what kind of bonds do molecules have,oos,True,7,36,-1,9
+oos_test,200,how much is my car worth used,oos,True,7,29,-1,9
+oos_test,201,look up prices for parking at the airport over the weekend,oos,True,11,58,-1,13
+oos_test,202,what is the best way for dealing with the airport,oos,True,10,49,-1,12
+oos_test,203,what are my hours this week at work,oos,True,8,35,-1,10
+oos_test,204,can you check my voicemail,oos,True,5,26,-1,8
+oos_test,205,how many voicemails are currently in my inbox,oos,True,8,45,-1,13
+oos_test,206,i would like to know how long a charge is suppose to last on my phone,oos,True,16,69,-1,18
+oos_test,207,check battery health on this device,oos,True,6,35,-1,8
+oos_test,208,what is a well reviewed book for a teenage girl to read,oos,True,12,55,-1,14
+oos_test,209,i want to find new cyberpunk fiction books,oos,True,8,42,-1,12
+oos_test,210,what channel is cw on,oos,True,5,21,-1,7
+oos_test,211,what is the most rented movie this week,oos,True,8,39,-1,10
+oos_test,212,what is a good movie to go see in theaters for a family with young kids,oos,True,16,71,-1,18
+oos_test,213,i would like to find a stylish suit for a party,oos,True,11,47,-1,15
+oos_test,214,can you give me suggestions for a professional suit under $200,oos,True,11,62,-1,14
+oos_test,215,when is it cheapest to travel to hawaii,oos,True,8,39,-1,11
+oos_test,216,i need a laptop with 16gb of ram,oos,True,8,32,-1,11
+oos_test,217,what is the best reviewed laptop available on the market,oos,True,10,56,-1,12
+oos_test,218,give me information about the element carbon and its reactions with hydrogen,oos,True,12,76,-1,14
+oos_test,219,what is a good chemistry experiment to learn from,oos,True,9,49,-1,11
+oos_test,220,how much is this years model of my car cost,oos,True,10,43,-1,12
+oos_test,221,how do i best deal with the airport,oos,True,8,35,-1,10
+oos_test,222,remind me of the address for my workplace please,oos,True,9,48,-1,11
+oos_test,223,what time do i have to go to work today,oos,True,10,39,-1,12
+oos_test,224,how many voicemail messages do i have,oos,True,7,37,-1,10
+oos_test,225,erase all voicemails in my inbox please,oos,True,7,39,-1,12
+oos_test,226,can you look up grocery coupons for me,oos,True,8,38,-1,11
+oos_test,227,what is money used for,oos,True,5,22,-1,7
+oos_test,228,what are some natural remedies to help ease stress,oos,True,9,50,-1,13
+oos_test,229,what are some good methods of relieving stress,oos,True,8,46,-1,12
+oos_test,230,how do you make sure a bridge doesn't fall down,oos,True,10,47,-1,14
+oos_test,231,what is the median salary for someone with an engineering degree,oos,True,11,64,-1,13
+oos_test,232,what size pipes are used for sinks,oos,True,7,34,-1,9
+oos_test,233,why would the water be turned off,oos,True,7,33,-1,9
+oos_test,234,what is a good sink filter for water,oos,True,8,36,-1,10
+oos_test,235,what does water taste like,oos,True,5,26,-1,7
+oos_test,236,are there any sales on groceries today,oos,True,7,38,-1,9
+oos_test,237,when was my lawn last mowed,oos,True,6,27,-1,9
+oos_test,238,what store has the best deals going on right now,oos,True,10,48,-1,12
+oos_test,239,can you tell me the best time to visit downtown when driving,oos,True,12,60,-1,14
+oos_test,240,am i currently connected to wifi,oos,True,6,32,-1,9
+oos_test,241,is there an internet outage in my area,oos,True,8,38,-1,11
+oos_test,242,tell me about personal finance,oos,True,5,30,-1,7
+oos_test,243,does amazon collect my personal information,oos,True,6,43,-1,8
+oos_test,244,check the status of my amazon orders for me,oos,True,9,43,-1,11
+oos_test,245,what is the official language of romania,oos,True,7,40,-1,9
+oos_test,246,show me the best times to book flights for traveling to another country,oos,True,13,71,-1,15
+oos_test,247,disconnect from wifi immediately please,oos,True,5,39,-1,10
+oos_test,248,am i connected to wifi,oos,True,5,22,-1,8
+oos_test,249,list the contents of my safety deposit box at the bank,oos,True,11,54,-1,13
+oos_test,250,what's the more secure bank vault,oos,True,6,33,-1,10
+oos_test,251,what coupons do i have for restaurants,oos,True,7,38,-1,10
+oos_test,252,how do i make money,oos,True,5,19,-1,7
+oos_test,253,can you give me some stress management tips,oos,True,8,43,-1,10
+oos_test,254,how unhealthy is stress,oos,True,4,23,-1,9
+oos_test,255,what's the best way to build a skyscraper,oos,True,8,41,-1,12
+oos_test,256,find engineering programs to apply to,oos,True,6,37,-1,8
+oos_test,257,what kind of glue is used for gluing pipes together,oos,True,10,51,-1,14
+oos_test,258,check to see how many miles are on my car,oos,True,10,41,-1,12
+oos_test,259,how do i change my windshield wipers,oos,True,7,36,-1,10
+oos_test,260,how many ppm of particulate is in my local water,oos,True,10,48,-1,14
+oos_test,261,what color is water,oos,True,4,19,-1,6
+oos_test,262,is anything on my grocery list on sale today,oos,True,9,44,-1,11
+oos_test,263,how long does it take for grass seed to grow on my lawn,oos,True,13,55,-1,15
+oos_test,264,please activate a wireless hotspot so i can use the internet,oos,True,11,60,-1,15
+oos_test,265,look up a good broker for mutual funds,oos,True,8,38,-1,10
+oos_test,266,what are the best personal finance practices,oos,True,7,44,-1,9
+oos_test,267,will amazon ship an order even if there was a pricing mistake,oos,True,12,61,-1,14
+oos_test,268,where did mandarin originate from,oos,True,5,33,-1,7
+oos_test,269,what are some of the most visited countries for people looking to travel abroad,oos,True,14,79,-1,16
+oos_test,270,tell me which wifi network you are connected to right now,oos,True,11,57,-1,14
+oos_test,271,what is my current signal strength,oos,True,6,34,-1,8
+oos_test,272,if i'm locked in a bank vault what's the best way to get out,oos,True,14,60,-1,20
+oos_test,273,how do i upgrade my operating system,oos,True,7,36,-1,9
+oos_test,274,how much ram does my computer have,oos,True,7,34,-1,9
+oos_test,275,is it ok to feed dogs people food,oos,True,8,33,-1,10
+oos_test,276,how do you fix a leaking sink,oos,True,7,29,-1,9
+oos_test,277,how do you unclog a toilet,oos,True,6,26,-1,10
+oos_test,278,can you tell me local crime in my area,oos,True,9,38,-1,11
+oos_test,279,what's the power consumption of my fridge,oos,True,7,41,-1,11
+oos_test,280,what is the warranty on my microwave,oos,True,7,36,-1,10
+oos_test,281,how do i use my microwaves defrost,oos,True,7,34,-1,12
+oos_test,282,how do you get red wine out of the carpet,oos,True,10,41,-1,12
+oos_test,283,how do i get stains out of the carpet,oos,True,9,37,-1,11
+oos_test,284,what is the highest quality carpet available,oos,True,7,44,-1,9
+oos_test,285,has everyone come home from school,oos,True,6,34,-1,8
+oos_test,286,what time did my daughter get home from her date,oos,True,10,48,-1,12
+oos_test,287,is my computer free from viruses,oos,True,6,32,-1,8
+oos_test,288,are you allowed to call someone a dirty name as part of free speech,oos,True,14,67,-1,16
+oos_test,289,can you really get arrested for yelling fire in a crowded theater,oos,True,12,65,-1,14
+oos_test,290,what amendment guarantees the freedom of speech to americans,oos,True,9,60,-1,11
+oos_test,291,do employers have to honor freedom of speech,oos,True,8,44,-1,10
+oos_test,292,what's the average score on a round of golf,oos,True,9,43,-1,13
+oos_test,293,where is the closest driving range,oos,True,6,34,-1,8
+oos_test,294,when does tiger woods play next,oos,True,6,31,-1,8
+oos_test,295,how can i improve my golf swing,oos,True,7,31,-1,9
+oos_test,296,are your step-parent's parents considered your grandparents,oos,True,7,59,-1,13
+oos_test,297,what's a good gift to get for your grandparents,oos,True,9,47,-1,13
+oos_test,298,what year did my grandparents get married,oos,True,7,41,-1,9
+oos_test,299,fun gift ideas to give to grandparents,oos,True,7,38,-1,9
+oos_test,300,which came first; greek mythology or roman mythology,oos,True,8,52,-1,11
+oos_test,301,how many greek mythology characters are there,oos,True,7,45,-1,9
+oos_test,302,who created the world in greek mythology,oos,True,7,40,-1,9
+oos_test,303,what was hercules the god of,oos,True,6,28,-1,8
+oos_test,304,how many harry potter books are there,oos,True,7,37,-1,9
+oos_test,305,what is harry's real name,oos,True,5,25,-1,9
+oos_test,306,who played ronald weasly,oos,True,4,24,-1,8
+oos_test,307,how do you repel a bear when you're out on a hike,oos,True,12,49,-1,17
+oos_test,308,where's the best place to hike in the rockies,oos,True,9,45,-1,13
+oos_test,309,what should i wear to hike,oos,True,6,26,-1,8
+oos_test,310,what is the main cause of becoming homeless,oos,True,8,43,-1,10
+oos_test,311,how many people are jobless in america,oos,True,7,38,-1,10
+oos_test,312,how many homeless people are there,oos,True,6,34,-1,8
+oos_test,313,where are most homeless people,oos,True,5,30,-1,7
+oos_test,314,are indians nowadays reminiscent of a decade ago,oos,True,8,48,-1,10
+oos_test,315,what were indians like 100 years ago,oos,True,7,36,-1,9
+oos_test,316,how old is jennifer aniston,oos,True,5,27,-1,9
+oos_test,317,i need tips on how to overcome insomnia,oos,True,8,39,-1,12
+oos_test,318,how many people have insomnia,oos,True,5,29,-1,9
+oos_test,319,what causes dyslexia,oos,True,3,20,-1,8
+oos_test,320,is insomnia curable,oos,True,3,19,-1,8
+oos_test,321,what are sigmund freud's most famous books,oos,True,7,42,-1,13
+oos_test,322,what year was jane austen born,oos,True,6,30,-1,8
+oos_test,323,where is te lawrence,oos,True,4,20,-1,6
+oos_test,324,who is jane goodall,oos,True,4,19,-1,7
+oos_test,325,how long does it take to get your yellow belt in karate,oos,True,12,55,-1,14
+oos_test,326,what's the most practiced form of mma in the world,oos,True,10,50,-1,14
+oos_test,327,what is the highest belt in karate,oos,True,7,34,-1,9
+oos_test,328,where does jiu jitsu originate,oos,True,5,30,-1,9
+oos_test,329,what's the proper subject verb order in japanese,oos,True,8,48,-1,12
+oos_test,330,how do i learn more about linguistics,oos,True,7,37,-1,9
+oos_test,331,what kind of paint do makeup artists use,oos,True,8,40,-1,10
+oos_test,332,the bus moves with tyre,oos,True,5,23,-1,7
+oos_test,333,how the bus moves,oos,True,4,17,-1,6
+oos_test,334,what are some good resources to learn about mental illness,oos,True,10,58,-1,12
+oos_test,335,are people with a mental illness eligible for disability,oos,True,9,56,-1,11
+oos_test,336,how many people suffer from mental illness,oos,True,7,42,-1,9
+oos_test,337,how can i get help for my mental health,oos,True,9,39,-1,11
+oos_test,338,what's trending now,oos,True,3,19,-1,8
+oos_test,339,what's the first romantic movie ever made,oos,True,7,41,-1,11
+oos_test,340,"when was the term ""zombie"" first used",oos,True,7,37,-1,11
+oos_test,341,what kind of traits do vampires have,oos,True,7,36,-1,9
+oos_test,342,what do mummies eat,oos,True,4,19,-1,7
+oos_test,343,send information on flood clean up to my phone,oos,True,9,46,-1,11
+oos_test,344,what's the cost of buying a sump pump,oos,True,8,37,-1,13
+oos_test,345,recommend a flood clean up service,oos,True,6,34,-1,8
+oos_test,346,what is the safest model of airplane to fly in,oos,True,10,46,-1,13
+oos_test,347,what year was the first airplane built in,oos,True,8,41,-1,10
+oos_test,348,what's the best reviewed local roof repair place,oos,True,8,48,-1,12
+oos_test,349,what's the best type of plan to upgrade to,oos,True,9,42,-1,13
+oos_test,350,give me a suggestion for roofers,oos,True,6,32,-1,9
+oos_test,351,where can i buy new shingles,oos,True,6,28,-1,9
+oos_test,352,what's the safest pet to be around toddlers,oos,True,8,43,-1,14
+oos_test,353,why is my dog vomiting after eating,oos,True,7,35,-1,9
+oos_test,354,tiger,oos,True,1,5,-1,3
+oos_test,355,what's the average rent of apartments in my city,oos,True,9,48,-1,13
+oos_test,356,are there any apartments for rent nearby,oos,True,7,40,-1,9
+oos_test,357,what are apartment prices now,oos,True,5,29,-1,7
+oos_test,358,what's the highest building in the world,oos,True,7,40,-1,11
+oos_test,359,where is the closest architecture college,oos,True,6,41,-1,8
+oos_test,360,where can i submit my architecture plans,oos,True,7,40,-1,9
+oos_test,361,who is the best architecture,oos,True,5,28,-1,7
+oos_test,362,please give me a listing of all the bottled water brands in the area,oos,True,14,68,-1,16
+oos_test,363,what are the lowest prices of bottled water at costco,oos,True,10,53,-1,13
+oos_test,364,how do they filter pollutants out of bottled water,oos,True,9,50,-1,13
+oos_test,365,what's the cost of bottled water,oos,True,6,32,-1,10
+oos_test,366,what's the cost to have a business card printed,oos,True,9,47,-1,13
+oos_test,367,when can i get a business card printed locally,oos,True,9,46,-1,11
+oos_test,368,what to use to design my business cards,oos,True,8,39,-1,10
+oos_test,369,download all the photos off my phone into the cloud,oos,True,10,51,-1,12
+oos_test,370,tell me about that kind of cameras,oos,True,7,34,-1,9
+oos_test,371,how much is the new nikon camera,oos,True,7,32,-1,10
+oos_test,372,what kind of camera should i buy,oos,True,7,32,-1,9
+oos_test,373,how much candy have i consumed this week,oos,True,8,40,-1,10
+oos_test,374,how many flavors of mnm's are there,oos,True,7,35,-1,12
+oos_test,375,who makes milky way bars,oos,True,5,24,-1,7
+oos_test,376,how safe is it to consume the substance h2o,oos,True,9,43,-1,13
+oos_test,377,how many elements are on the periodic table,oos,True,8,43,-1,10
+oos_test,378,what's the chemical composition of a fart,oos,True,7,41,-1,12
+oos_test,379,what is phosphorus on the periodic table,oos,True,7,40,-1,9
+oos_test,380,look up some christmas songs for me,oos,True,7,35,-1,9
+oos_test,381,is espn covering the golden state warriors game,oos,True,8,47,-1,10
+oos_test,382,how many calories does doing 20 situps burn,oos,True,8,43,-1,12
+oos_test,383,what is a normal resting heart rate,oos,True,7,35,-1,9
+oos_test,384,should i run every day,oos,True,5,22,-1,7
+oos_test,385,how many months do i left in my hbo subscription,oos,True,10,48,-1,12
+oos_test,386,when does game of thrones return on hbo,oos,True,8,39,-1,11
+oos_test,387,cancel my subscription to scientific american,oos,True,6,45,-1,8
+oos_test,388,i'd like to renew my subscription to playboy,oos,True,8,44,-1,12
+oos_test,389,what are popular lifestyle magazines,oos,True,5,36,-1,7
+oos_test,390,what are popular sports magazines,oos,True,5,33,-1,7
+oos_test,391,how can i use make up to cover a cut on my cheek,oos,True,13,48,-1,15
+oos_test,392,what's the best make-up to cover a black eye,oos,True,9,44,-1,15
+oos_test,393,send me videos of how to do a smoky eye,oos,True,10,39,-1,12
+oos_test,394,whats the best rated lipstick,oos,True,5,29,-1,8
+oos_test,395,when will the government file another antitrust suit against microsoft,oos,True,10,70,-1,13
+oos_test,396,when will microsoft drop support for windows 7,oos,True,8,46,-1,10
+oos_test,397,how do i make a sentence have stylized strike out in microsoft word,oos,True,13,67,-1,15
+oos_test,398,how can i control where microsoft word inserts a page break,oos,True,11,59,-1,14
+oos_test,399,what are the current prices for mushrooms,oos,True,7,41,-1,9
+oos_test,400,what bands are touring in my city this week,oos,True,9,43,-1,11
+oos_test,401,i need for you to look up some of the major gods in mythology,oos,True,14,61,-1,16
+oos_test,402,what was the original name of jesus in egyptian myth,oos,True,10,52,-1,12
+oos_test,403,was the god osiris a titan or an old god,oos,True,10,40,-1,14
+oos_test,404,tell me who aphrodite is,oos,True,5,24,-1,10
+oos_test,405,what activities can i to do outside today,oos,True,8,41,-1,10
+oos_test,406,when will the daffodils bloom this year,oos,True,7,39,-1,12
+oos_test,407,what zelda games are available on the switch,oos,True,8,44,-1,11
+oos_test,408,i want to buy some nintendo switch game,oos,True,8,39,-1,10
+oos_test,409,how much does a nintendo switch cost,oos,True,7,36,-1,9
+oos_test,410,show me a cool nintendo switch game,oos,True,7,35,-1,9
+oos_test,411,can you check how many miles i walked today when i was out get the info from my phone,oos,True,19,85,-1,21
+oos_test,412,can you check how many steps i have walked in the last week from my phone app,oos,True,17,77,-1,19
+oos_test,413,what should i do if it hurts when i pee,oos,True,10,39,-1,12
+oos_test,414,what are the symptoms of cancer,oos,True,6,31,-1,8
+oos_test,415,how many pokemon have i caught in my pokemon go app,oos,True,11,51,-1,13
+oos_test,416,tell me what pokemon is,oos,True,5,23,-1,7
+oos_test,417,has the school my kids go to been in the news for any reason,oos,True,14,60,-1,16
+oos_test,418,are there any school closures today,oos,True,6,35,-1,9
+oos_test,419,how long is the school year,oos,True,6,27,-1,8
+oos_test,420,why did a bunch of christians go off murdering muslims in the middle ages,oos,True,14,73,-1,16
+oos_test,421,what was the point of the crusades,oos,True,7,34,-1,10
+oos_test,422,what other countries speak the english language,oos,True,7,47,-1,9
+oos_test,423,why doesn't english have consistent forms,oos,True,6,41,-1,10
+oos_test,424,do they speak english in australia,oos,True,6,34,-1,8
+oos_test,425,who teaches english near me,oos,True,5,27,-1,7
+oos_test,426,can you see what the budget for the united states military was in 2018,oos,True,14,70,-1,16
+oos_test,427,can you look at what the oldest age is someone can enlist in the army,oos,True,15,69,-1,17
+oos_test,428,how many years do you need to be in the army to get a college tuition,oos,True,16,69,-1,18
+oos_test,429,where are most the servicemen right now,oos,True,7,39,-1,9
+oos_test,430,what movies are playing at my local cinemax,oos,True,8,43,-1,11
+oos_test,431,what time is a star is born showing,oos,True,8,35,-1,10
+oos_test,432,what movies are playing,oos,True,4,23,-1,6
+oos_test,433,can you get me the scores from the games that were played last night,oos,True,14,68,-1,16
+oos_test,434,has there been any times when lebron james was arrested,oos,True,10,55,-1,13
+oos_test,435,what are the new player rankings for the nhl,oos,True,9,44,-1,11
+oos_test,436,who won in the gsw vs suns game last night,oos,True,10,42,-1,13
+oos_test,437,give me the news on the newspaper today,oos,True,8,39,-1,10
+oos_test,438,tell me a list of my local papers,oos,True,8,33,-1,10
+oos_test,439,what's the newspaper today,oos,True,4,26,-1,8
+oos_test,440,would you let me know who won the gold metal in gymnastics at the olympics,oos,True,15,74,-1,17
+oos_test,441,"at the olympics, what country won the gold medal in basketball",oos,True,11,62,-1,14
+oos_test,442,where will the next olympics be hosted,oos,True,7,38,-1,9
+oos_test,443,when are the winter olympic games,oos,True,6,33,-1,8
+oos_test,444,what films are in the running for best song at this year's oscars,oos,True,13,65,-1,18
+oos_test,445,who are the nominees for best picture this year,oos,True,9,47,-1,11
+oos_test,446,give me information on the oscars,oos,True,6,33,-1,9
+oos_test,447,tell me about the oscars,oos,True,5,24,-1,8
+oos_test,448,why did we elect this woman who made amazon leave and take its jobs with it,oos,True,16,75,-1,18
+oos_test,449,how many people live in vermillion,oos,True,6,34,-1,11
+oos_test,450,what's a good way to organize my tools in my garage,oos,True,11,51,-1,15
+oos_test,451,what's the cost of a good pegboard,oos,True,7,34,-1,12
+oos_test,452,is the stop sign around the corner still knocked over,oos,True,10,53,-1,12
+oos_test,453,is there a fork in the road sign at main & 1st avenue,oos,True,13,53,-1,15
+oos_test,454,are there cameras hidden in stop lights,oos,True,7,39,-1,9
+oos_test,455,what does a flashing yellow light mean,oos,True,7,38,-1,9
+oos_test,456,what is the deadline to register at university of georgia,oos,True,10,57,-1,12
+oos_test,457,what universities are nearby to me and highly rated,oos,True,9,51,-1,11
+oos_test,458,what are the top rated universities within my state,oos,True,9,51,-1,11
+oos_test,459,will the anti-vaxxers die off if no one gives them vaccines,oos,True,11,59,-1,17
+oos_test,460,how safe is the herpes vaccine they give women,oos,True,9,46,-1,12
+oos_test,461,where can i get the flu shot,oos,True,7,28,-1,9
+oos_test,462,when do i have to get the mmr,oos,True,8,29,-1,11
+oos_test,463,how much are the clorox detergents,oos,True,6,34,-1,12
+oos_test,464,when will nightwish be touring through my city,oos,True,8,46,-1,12
+oos_test,465,does iron maiden have any new releases,oos,True,7,38,-1,9
+oos_test,466,tell me something about linkin park,oos,True,6,35,-1,9
+oos_test,467,i need you to check the resistance of a coil wrapped 6 times with an id of 25mm,oos,True,18,79,-1,21
+oos_test,468,can you tell me whether the knicks will play the lakers this week,oos,True,13,65,-1,15
+oos_test,469,what do you do if your 4 year old just ate playdoh,oos,True,12,50,-1,16
+oos_test,470,when do the kids get out of school today,oos,True,9,40,-1,11
+oos_test,471,please check up on my son's homework,oos,True,7,36,-1,11
+oos_test,472,give me a list of the top three landscaping companies nearby,oos,True,11,60,-1,13
+oos_test,473,when should you mow your grass after it's rained,oos,True,9,48,-1,14
+oos_test,474,how much sugar was in my urine this morning,oos,True,9,43,-1,11
+oos_test,475,what's a good blouse to wear with pink shoes,oos,True,9,44,-1,13
+oos_test,476,what are the best jeans in my size,oos,True,8,34,-1,10
+oos_test,477,how much does it cost to spay a puppy,oos,True,9,37,-1,12
+oos_test,478,what's the best style shoe to wear to the prom,oos,True,10,46,-1,14
+oos_test,479,can you tell me about that tornado that just tore up alabama,oos,True,12,60,-1,14
+oos_test,480,tell me what the hot topics are that are trending on google,oos,True,12,59,-1,15
+oos_test,481,what happened with the summit between trump and jong,oos,True,9,52,-1,11
+oos_test,482,check and see what the local news in broadcasting,oos,True,9,49,-1,11
+oos_test,483,please uninstall this intrusive social media app,oos,True,7,48,-1,14
+oos_test,484,upload the pictures to the correct album,oos,True,7,40,-1,10
+oos_test,485,i have a super runny nose and want to find a doctor,oos,True,12,51,-1,15
+oos_test,486,which medicine to relieve my cough,oos,True,6,34,-1,8
+oos_test,487,how do i get rid of blocked nose at home,oos,True,10,40,-1,12
+oos_test,488,how do i get rid of sore throat at home,oos,True,10,39,-1,12
+oos_test,489,how can i make my living room appear to be bigger than it is,oos,True,14,60,-1,16
+oos_test,490,i'd like to find some curtains that look good in this room,oos,True,12,58,-1,16
+oos_test,491,how to paint walls,oos,True,4,18,-1,6
+oos_test,492,how to fix walls,oos,True,4,16,-1,6
+oos_test,493,can you tell me the purpose of a safe deposit box,oos,True,11,49,-1,13
+oos_test,494,can you store a gun in a safe deposit box,oos,True,10,41,-1,12
+oos_test,495,how do you get a safe deposit box,oos,True,8,33,-1,10
+oos_test,496,look up how to apply cream to smooth itchiness,oos,True,9,46,-1,13
+oos_test,497,"how do i deal with angry, painful red bumps",oos,True,9,43,-1,12
+oos_test,498,where should i go if i hammered a nail through my foot,oos,True,12,54,-1,14
+oos_test,499,how long does it take to call an ambulance,oos,True,9,42,-1,11
+oos_test,500,how to get the right medicine,oos,True,6,29,-1,8
+oos_test,501,how to take care of the sick,oos,True,7,28,-1,9
+oos_test,502,do vegans really want to blame cows for climate change,oos,True,10,54,-1,13
+oos_test,503,give me a recommendation for a local landscaper,oos,True,8,47,-1,11
+oos_test,504,i need to hire a grass treatment specialist,oos,True,8,43,-1,10
+oos_test,505,when is the best time of year for pruning,oos,True,9,41,-1,13
+oos_test,506,find someone local who mows lawns,oos,True,6,33,-1,10
+oos_test,507,create a speech on historical events surrounding albert einstein,oos,True,9,64,-1,11
+oos_test,508,create a pamphlet on albert einsteins childhood,oos,True,7,47,-1,10
+oos_test,509,what is albert einstein famous for,oos,True,6,34,-1,8
+oos_test,510,when was albert einstein born,oos,True,5,29,-1,7
+oos_test,511,when will cameron release the sequel to avatar,oos,True,8,46,-1,10
+oos_test,512,can you please start the avatar movie for me,oos,True,9,44,-1,11
+oos_test,513,is the movie avatar culturally insensitive,oos,True,6,42,-1,10
+oos_test,514,could you create a new avatar for me,oos,True,8,36,-1,10
+oos_test,515,does bill gates still have any material participation in the running of microsoft,oos,True,13,81,-1,15
+oos_test,516,tell me more about bill gates,oos,True,6,29,-1,8
+oos_test,517,give me the weather forecast for today,oos,True,7,38,-1,9
+oos_test,518,what is bitcoin trading for currently,oos,True,6,37,-1,10
+oos_test,519,where can i have a black and white photo blown up to poster size,oos,True,14,64,-1,16
+oos_test,520,adjust the contrast of the black and white photos,oos,True,9,49,-1,11
+oos_test,521,can you colorize a black and white photo,oos,True,8,40,-1,11
+oos_test,522,add color to the black and white photos,oos,True,8,39,-1,10
+oos_test,523,how many people were killed in the boston marathon by bombers,oos,True,11,61,-1,13
+oos_test,524,compile a list of historical events from the boston marathon,oos,True,10,60,-1,13
+oos_test,525,time my next run at the boston marathon,oos,True,8,39,-1,10
+oos_test,526,when will the next boston marathon be,oos,True,7,37,-1,9
+oos_test,527,look up which animal is represented in this year's chinese new year,oos,True,12,67,-1,16
+oos_test,528,what is the animal for this chinese new year,oos,True,9,44,-1,11
+oos_test,529,would it be legal to have battles to the death in a homemade colosseum,oos,True,14,70,-1,18
+oos_test,530,do the romans still use the colosseum for anything today,oos,True,10,56,-1,14
+oos_test,531,where is the colosseum,oos,True,4,22,-1,8
+oos_test,532,"can you really time your compressions to queen's ""another one bites the dust""",oos,True,13,77,-1,20
+oos_test,533,do i have to put my mouth on theirs when doing cpr,oos,True,12,50,-1,15
+oos_test,534,what is the breath to compression ratio for cpr,oos,True,9,47,-1,12
+oos_test,535,tell me how to perform cpr,oos,True,6,26,-1,9
+oos_test,536,create a for-while loop that continues 10 times,oos,True,8,47,-1,12
+oos_test,537,where are classes taught near me for c++,oos,True,8,40,-1,12
+oos_test,538,"declare a variable named ""golf""",oos,True,5,31,-1,9
+oos_test,539,how do i write c++,oos,True,5,18,-1,9
+oos_test,540,is the depiction of gold mining in the movie the ballad of buster scruggs realistic,oos,True,15,83,-1,19
+oos_test,541,do you own the mineral rights to gold nuggets you find in your back yard,oos,True,15,72,-1,19
+oos_test,542,where is the best place to mine for gold,oos,True,9,40,-1,11
+oos_test,543,when was the gold rush,oos,True,5,22,-1,7
+oos_test,544,make a list of facts about green book,oos,True,8,37,-1,10
+oos_test,545,find out when green book was created,oos,True,7,36,-1,9
+oos_test,546,who wrote green book,oos,True,4,20,-1,6
+oos_test,547,what's the main export by the peoples of greenland,oos,True,9,50,-1,13
+oos_test,548,how many people still live on greenland,oos,True,7,39,-1,9
+oos_test,549,scan my photos and tell me which hair style is most suiting for my face,oos,True,15,71,-1,18
+oos_test,550,create several photos of me with different hair styles,oos,True,9,54,-1,11
+oos_test,551,latest hair styles for long natural hair,oos,True,7,40,-1,9
+oos_test,552,show video of hair styling tips,oos,True,6,31,-1,8
+oos_test,553,did a man really die trying to be loved by a horse,oos,True,12,50,-1,14
+oos_test,554,how many acres do you need to buy a horse,oos,True,10,41,-1,12
+oos_test,555,get me a picture of a horse,oos,True,7,27,-1,9
+oos_test,556,does eating poop really help your gut fauna,oos,True,8,43,-1,11
+oos_test,557,is there a vaccine for ebola,oos,True,6,28,-1,9
+oos_test,558,find out how many latin scholars there are at the university of chicago,oos,True,13,71,-1,15
+oos_test,559,make a list of side hustles i could start today to make a little extra cash,oos,True,16,75,-1,20
+oos_test,560,make a list of stocks that would be good to invest in to start making money,oos,True,16,75,-1,18
+oos_test,561,how can i add my signature to the proposed bill legalizing prostitution,oos,True,12,71,-1,15
+oos_test,562,what's the roi doing arbitrage with ebay,oos,True,7,40,-1,14
+oos_test,563,do women still bare their chests for beads at mardi gras,oos,True,11,56,-1,15
+oos_test,564,when's the next mardi gras going to be,oos,True,8,38,-1,14
+oos_test,565,what is the best way to kill microbes,oos,True,8,37,-1,11
+oos_test,566,start a speech on microbes for me,oos,True,7,33,-1,10
+oos_test,567,inform me of what microbes are,oos,True,6,30,-1,9
+oos_test,568,what is the top 10 best modems,oos,True,7,30,-1,10
+oos_test,569,what is the time signature for the castlevania song bloody tears,oos,True,11,64,-1,15
+oos_test,570,can you tell me what key frank zappa's keep it greasy is in,oos,True,13,59,-1,18
+oos_test,571,please go to wikipedia and search for articles related to nsa,oos,True,11,61,-1,13
+oos_test,572,can the nsa crack the encryption on my iphone,oos,True,9,45,-1,11
+oos_test,573,does the nsa listen to me,oos,True,6,25,-1,8
+oos_test,574,could you pull up the nsa website,oos,True,7,33,-1,9
+oos_test,575,can you see if the octopus eggs have hatched yet,oos,True,10,48,-1,13
+oos_test,576,what do you do if your cat eats an octopus,oos,True,10,42,-1,12
+oos_test,577,find out which museum houses the most post modern art in new york state,oos,True,14,71,-1,16
+oos_test,578,look up the top 3 selling post modern artists in the united states,oos,True,13,66,-1,15
+oos_test,579,create a portrait for me using post modern art,oos,True,9,46,-1,11
+oos_test,580,find me examples of post modern art,oos,True,7,35,-1,9
+oos_test,581,find the names of all the rain forests located in south america,oos,True,12,63,-1,14
+oos_test,582,does cutting down the rain forest really add to global warming,oos,True,11,62,-1,13
+oos_test,583,what's the current demand for wood from rain forests,oos,True,9,52,-1,13
+oos_test,584,what's the current prevailing interest rate for mortgages in my area,oos,True,11,68,-1,16
+oos_test,585,how's the real estate market doing this week,oos,True,8,44,-1,12
+oos_test,586,please list my real estate for sale,oos,True,7,35,-1,9
+oos_test,587,make an ad to sell my real estate,oos,True,8,33,-1,10
+oos_test,588,what's the status of robotic servants from japan,oos,True,8,48,-1,12
+oos_test,589,finish the final touches on my newest robotic creation,oos,True,9,54,-1,11
+oos_test,590,can a robot really travel back in time,oos,True,8,38,-1,10
+oos_test,591,program my new robot to bring me snacks,oos,True,8,39,-1,10
+oos_test,592,how long would it take you to die of thirst in the sahara desert,oos,True,14,64,-1,16
+oos_test,593,can a samurai sword deflect a bullet,oos,True,7,36,-1,11
+oos_test,594,how much for a samurai sword,oos,True,6,28,-1,8
+oos_test,595,make a list of what materials have been used for spacesuits,oos,True,11,59,-1,15
+oos_test,596,what size space suit should you get based on your girth,oos,True,11,55,-1,14
+oos_test,597,see if you can purchase a spacesuit online,oos,True,8,42,-1,11
+oos_test,598,compile a folder of paintings of sparta,oos,True,7,39,-1,10
+oos_test,599,display history of sparta,oos,True,4,25,-1,6
+oos_test,600,compile a list of articles pertaining to venture capital funding for me,oos,True,12,71,-1,15
+oos_test,601,start a portfolio on venture capital funding for me to look over,oos,True,12,64,-1,14
+oos_test,602,how do i get venture capital for my app,oos,True,9,39,-1,11
+oos_test,603,what's the latest vc funded company,oos,True,6,35,-1,10
+oos_test,604,i'd like to hire a wedding planner and need help finding one,oos,True,12,60,-1,16
+oos_test,605,how to plan for weddings,oos,True,5,24,-1,7
+oos_test,606,find out how many whales are currently in monterey bay,oos,True,10,54,-1,12
+oos_test,607,make a chart of the different types of whales,oos,True,9,45,-1,11
+oos_test,608,what did my best friend do in the kitchen while we were gone,oos,True,13,60,-1,15
+oos_test,609,what's my boss' home address,oos,True,5,28,-1,10
+oos_test,610,what's it like to have parents who actually love you,oos,True,10,52,-1,14
+oos_test,611,is there any news if my parents survived the crash,oos,True,10,50,-1,12
+oos_test,612,tell me who gives the best motivational speeches on the web,oos,True,11,59,-1,14
+oos_test,613,find an article on celebrities who made it out of poverty,oos,True,11,57,-1,13
+oos_test,614,send me a motivational quote everyday for the next week,oos,True,10,55,-1,13
+oos_test,615,who is the hardest working man in hollywood,oos,True,8,43,-1,10
+oos_test,616,tell me where i can get more information on getting a job at the post office,oos,True,16,76,-1,18
+oos_test,617,pull up the classifieds and read the career section to me,oos,True,11,57,-1,14
+oos_test,618,help me find a new position as a programmer,oos,True,9,43,-1,11
+oos_test,619,what's the best career search website,oos,True,6,37,-1,10
+oos_test,620,write the next chapter of my biography and let me know when you have finished it,oos,True,16,80,-1,18
+oos_test,621,give me a list of the biographies written by nyu professors after 2001,oos,True,13,70,-1,15
+oos_test,622,i would like for you to start a biography on me,oos,True,11,47,-1,13
+oos_test,623,show me all biographies on teddy kennedy,oos,True,7,40,-1,9
+oos_test,624,find out what supplies i am missing and will need on my upcoming camping trip,oos,True,15,77,-1,17
+oos_test,625,what are the camping restrictions at bear island,oos,True,8,48,-1,10
+oos_test,626,find articles that can help me advance my position in my work field,oos,True,13,67,-1,15
+oos_test,627,show me what one should do to get ahead in a tech corporation,oos,True,13,61,-1,15
+oos_test,628,get me a copy of a book on negotiation in the workplace,oos,True,12,55,-1,14
+oos_test,629,look up ways for me to advance my job placement,oos,True,10,47,-1,12
+oos_test,630,see if there is a recipe to make a casserole without any dairy,oos,True,13,62,-1,17
+oos_test,631,tell me in how many different colors i can get dinner plates from pier one imports,oos,True,16,82,-1,18
+oos_test,632,tell me amazon's choice for a set of 4 dinner plates,oos,True,11,52,-1,15
+oos_test,633,find out where i can by melamine dinner plates,oos,True,9,46,-1,12
+oos_test,634,find out what the maximum memory size is that i can buy in a dvd,oos,True,15,64,-1,17
+oos_test,635,tell me who makes the best dvd's for movie storage,oos,True,10,50,-1,14
+oos_test,636,how many dvds do i currently have on file,oos,True,9,41,-1,11
+oos_test,637,give me a listing of all my dvd's,oos,True,8,33,-1,12
+oos_test,638,look up the conversion rate for the euro to dollar exchange,oos,True,11,59,-1,13
+oos_test,639,how do i put a lens that's fallen out back in my glasses,oos,True,13,56,-1,17
+oos_test,640,i need you to order a new pair of eyeglasses for me,oos,True,12,51,-1,16
+oos_test,641,tell me what my current eyeglasses prescription is,oos,True,8,50,-1,12
+oos_test,642,show me examples of cute eyeglass frames,oos,True,7,40,-1,10
+oos_test,643,make a list of all sites in the us where spirits have been seen at night,oos,True,16,72,-1,18
+oos_test,644,tell me how to get rid of a spirit that's haunting me,oos,True,12,53,-1,16
+oos_test,645,show me how to contact a paranormal spirit,oos,True,8,42,-1,10
+oos_test,646,tell me a scary story,oos,True,5,21,-1,7
+oos_test,647,show me the goals of my local police department in terms of reducing crime,oos,True,14,74,-1,16
+oos_test,648,make a list of goals i need to meet in order to write a book,oos,True,15,60,-1,17
+oos_test,649,what is the distance between the goal posts in football,oos,True,10,55,-1,12
+oos_test,650,remind me what my weight loss goals are,oos,True,8,39,-1,10
+oos_test,651,give me a list of tax attorneys that practice in my city,oos,True,12,56,-1,14
+oos_test,652,tell me how i can file a pleading in circuit court,oos,True,11,50,-1,13
+oos_test,653,give me the number of a traffic attorney near here,oos,True,10,50,-1,12
+oos_test,654,what are the top rated local lawyers,oos,True,7,36,-1,9
+oos_test,655,find out how many miles the mississippi waterway runs,oos,True,9,53,-1,11
+oos_test,656,tell me what the longest tributary is in venezuela,oos,True,9,50,-1,11
+oos_test,657,please book another boat for this weekends trip,oos,True,8,47,-1,10
+oos_test,658,get me a list of universities that provide full scholarships in arizona,oos,True,12,71,-1,14
+oos_test,659,tell me where to go to get my son enrolled in public kindergarten,oos,True,13,65,-1,15
+oos_test,660,"do a job search on monstercom for jobs in the tech field in arlington, va",oos,True,15,73,-1,19
+oos_test,661,"i need to find work, help me connect to a local business through linkedin",oos,True,14,73,-1,18
+oos_test,662,detail a list of possible job openings in the miami public school system,oos,True,13,72,-1,15
+oos_test,663,look for a position similar to mine that is open around my area,oos,True,13,63,-1,15
+oos_test,664,find out where one can get involved in discussing local election issues,oos,True,12,71,-1,14
+oos_test,665,give me a list of the top 5 issues people have in this country,oos,True,14,62,-1,16
+oos_test,666,what is the government department that regulates emissions,oos,True,8,58,-1,10
+oos_test,667,what's the highest rated social services non-profit,oos,True,7,51,-1,13
+oos_test,668,explain to me the process of evaporation,oos,True,7,40,-1,11
+oos_test,669,how do i write an iep for a high schooler,oos,True,10,41,-1,14
+oos_test,670,tell me how to refinish a wooden desk,oos,True,8,37,-1,12
+oos_test,671,tell me how to make a lesson plan,oos,True,8,33,-1,10
+oos_test,672,tell me where i can get the cheapest tennis balls on the internet,oos,True,13,65,-1,16
+oos_test,673,play the current tennis match on the tv in the living room,oos,True,12,58,-1,14
+oos_test,674,give me a list of the top 10 tennis players in the world,oos,True,13,56,-1,15
+oos_test,675,make a chart of all the tennis scores from this year,oos,True,11,52,-1,13
+oos_test,676,find the best prices for toothpaste at any store within a 5 mile radius of my location,oos,True,17,86,-1,21
+oos_test,677,tell me what the best shampoo is for someone with dry scalp,oos,True,12,59,-1,15
+oos_test,678,what's the best price on a gray xl ll bean men's parka,oos,True,12,54,-1,19
+oos_test,679,tell me who has the cheapest watch bands on ebay,oos,True,10,48,-1,14
+oos_test,680,how do i set the time on my tag heuer,oos,True,10,37,-1,13
+oos_test,681,tell me the steps as to how to begin a career as a journalist,oos,True,14,61,-1,16
+oos_test,682,give me prices on a copy of the mla grammar handbook,oos,True,11,52,-1,13
+oos_test,683,put words on the paper about what you want,oos,True,9,42,-1,11
+oos_test,684,put into words what you want,oos,True,6,28,-1,8
+oos_test,685,what kind of foods are border collies allergic to,oos,True,9,49,-1,12
+oos_test,686,find out how i can best clip my dog's nails,oos,True,10,43,-1,14
+oos_test,687,what is the lifespan of a border collie,oos,True,8,39,-1,11
+oos_test,688,look up daily dog kennels in my area,oos,True,8,36,-1,12
+oos_test,689,give me a list of grocery stores that sell japanese sweet potatoes,oos,True,12,66,-1,14
+oos_test,690,tell me the price of bananas at whole foods this week,oos,True,11,53,-1,13
+oos_test,691,call the grocery store and get their operational hours,oos,True,9,54,-1,11
+oos_test,692,call an uber to take me to the closest grocery store,oos,True,11,52,-1,13
+oos_test,693,show me how many community centers are located within 5 miles of my location,oos,True,14,76,-1,16
+oos_test,694,which houses do not have automatic spot lights in front of their garage,oos,True,13,71,-1,15
+oos_test,695,are all the street lamps working on my street,oos,True,9,45,-1,11
+oos_test,696,make a list of all community gardens near me,oos,True,9,44,-1,11
+oos_test,697,tell me where to send my resume in order to get a job at delta airlines,oos,True,16,71,-1,18
+oos_test,698,review my resume for spelling errors,oos,True,6,36,-1,8
+oos_test,699,please print out copies of my resume,oos,True,7,36,-1,9
+oos_test,700,please spell check my resume,oos,True,5,28,-1,7
+oos_test,701,where can i get 100% merino wool t-shirts on the internet,oos,True,11,57,-1,17
+oos_test,702,show me all listings on amazon for leather belts for men,oos,True,11,56,-1,13
+oos_test,703,tell me how many blue ties i own,oos,True,8,32,-1,10
+oos_test,704,who is the start of the movie almost famous,oos,True,9,43,-1,11
+oos_test,705,search up someone who plays in a movie,oos,True,8,38,-1,10
+oos_test,706,search up the cast in the walking dead,oos,True,8,38,-1,10
+oos_test,707,tell me about the amusement park,oos,True,6,32,-1,8
+oos_test,708,what's the amusement park like,oos,True,5,30,-1,9
+oos_test,709,take a ride on the ferris wheel,oos,True,7,31,-1,9
+oos_test,710,go on the ferris wheel,oos,True,5,22,-1,7
+oos_test,711,what is the cost of four double a batteries,oos,True,9,43,-1,11
+oos_test,712,instruct a list of all the brands of cereal manufactured by kelloggs,oos,True,12,68,-1,16
+oos_test,713,compare prices of malt-o-meal to kelloggs,oos,True,6,41,-1,14
+oos_test,714,what kinds of cereal are gluten free,oos,True,7,36,-1,11
+oos_test,715,what kinds of cereal are low sugar,oos,True,7,34,-1,9
+oos_test,716,what is the last time the living room was vacuumed,oos,True,10,50,-1,13
+oos_test,717,search all movies created by disney in the 1980's,oos,True,9,49,-1,13
+oos_test,718,does disney world close when it storms,oos,True,7,38,-1,9
+oos_test,719,mickey mouse is a huge part of disney,oos,True,8,37,-1,10
+oos_test,720,what are the hours for disney world,oos,True,7,35,-1,9
+oos_test,721,what time did i get the last text message i received,oos,True,11,52,-1,13
+oos_test,722,please read me the last text message i received,oos,True,9,47,-1,11
+oos_test,723,read my friend's text message,oos,True,5,29,-1,9
+oos_test,724,watch the stories on instagram,oos,True,5,30,-1,8
+oos_test,725,update my status on instagram,oos,True,5,29,-1,8
+oos_test,726,can you check on what it would cost me to upgrade my iphone with t-mobile,oos,True,15,73,-1,19
+oos_test,727,please alert me when my iphone battery falls below 30%,oos,True,10,54,-1,13
+oos_test,728,can you look at when the next iphone is due out,oos,True,11,47,-1,13
+oos_test,729,what type of industries do innovation managers work in,oos,True,9,54,-1,11
+oos_test,730,what are the requirements of a lab technician,oos,True,8,45,-1,10
+oos_test,731,generate a list of 20 songs that include the word love in the title,oos,True,14,67,-1,16
+oos_test,732,create a 500 word letter expressing love,oos,True,7,40,-1,9
+oos_test,733,find a couple's therapist who can help me and my wife,oos,True,11,53,-1,15
+oos_test,734,what does the average cost of an engagement ring,oos,True,9,48,-1,11
+oos_test,735,what is popular in fashion right now,oos,True,7,36,-1,9
+oos_test,736,does denim go with anything,oos,True,5,27,-1,7
+oos_test,737,accept incoming phone call,oos,True,4,26,-1,6
+oos_test,738,deny incoming phone call,oos,True,4,24,-1,6
+oos_test,739,what do i wear on my feet when it rains,oos,True,10,39,-1,12
+oos_test,740,what do i put on my feet,oos,True,7,24,-1,9
+oos_test,741,what are the words to the chorus for this song,oos,True,10,46,-1,12
+oos_test,742,display the song lyrics for me,oos,True,6,30,-1,8
+oos_test,743,"google ""odell beckham free agency""",oos,True,5,34,-1,11
+oos_test,744,clear my search history,oos,True,4,23,-1,6
+oos_test,745,compare the new life growth in trees when the seasons change,oos,True,11,60,-1,13
+oos_test,746,plant all your flowers just after easter in early april,oos,True,10,55,-1,12
+oos_test,747,find a good toy to give a 5 year old boy that costs less than $40,oos,True,16,65,-1,19
+oos_test,748,find out where i can buy a barbie doll for my niece,oos,True,12,51,-1,14
+oos_test,749,look on amazon for the price of a nitendo switch,oos,True,10,48,-1,14
+oos_test,750,what brand was the last advertisement for,oos,True,7,41,-1,9
+oos_test,751,how do i skip all of the advertisements,oos,True,8,39,-1,10
+oos_test,752,make a list of decor i would need to have a titanic themed birthday party,oos,True,15,73,-1,17
+oos_test,753,aquire the soundtracks from the movie if i stay and add them to my ipod,oos,True,15,71,-1,19
+oos_test,754,"i watched ""were the millers"" on netflix last night",oos,True,9,50,-1,14
+oos_test,755,"can you find ""were the millers"" on hulu",oos,True,8,39,-1,14
+oos_test,756,"how many people have held the role of county attorney bearing the family name ""dixon""",oos,True,15,85,-1,19
+oos_test,757,tell me about the candidates running for local office in my area,oos,True,12,64,-1,14
+oos_test,758,find out who is the representative of my district,oos,True,9,49,-1,11
+oos_test,759,generate a list of the past 10 judge executives,oos,True,9,47,-1,11
+oos_test,760,look up the email address of the local police,oos,True,9,45,-1,11
+oos_test,761,how many hits have i done today,oos,True,7,31,-1,9
+oos_test,762,change out the older photos with the newer ones,oos,True,9,47,-1,11
+oos_test,763,organize photos by year they were taken,oos,True,7,39,-1,9
+oos_test,764,can you group my photos by location,oos,True,7,35,-1,9
+oos_test,765,organize my photos by date please,oos,True,6,33,-1,8
+oos_test,766,tell me what my local park's policy is on letting dogs off of leashes,oos,True,14,69,-1,19
+oos_test,767,look up the operating hours of my local park on weekends,oos,True,11,56,-1,13
+oos_test,768,how many parks are within 20 miles of me,oos,True,9,40,-1,11
+oos_test,769,check to see if i still have allergy medication,oos,True,9,47,-1,12
+oos_test,770,sign me up for the writing class you told me about 2 days ago,oos,True,14,61,-1,16
+oos_test,771,find articles on essay writing for beginners,oos,True,7,44,-1,10
+oos_test,772,how long should an essay be,oos,True,6,27,-1,8
+oos_test,773,how do you start an essay,oos,True,6,25,-1,8
+oos_test,774,what should you do if your laundry machine is making a high pitched whine,oos,True,14,73,-1,17
+oos_test,775,find out who the best appliance repairman is for the downtown area,oos,True,12,66,-1,17
+oos_test,776,look up local repair shops that work on vacuum cleaners,oos,True,10,55,-1,13
+oos_test,777,can i get a sear's appliance repairman,oos,True,7,38,-1,15
+oos_test,778,find directions to the sunshine car wash from my house,oos,True,10,54,-1,12
+oos_test,779,can you book me an appointment at a car wash,oos,True,10,44,-1,12
+oos_test,780,what brush can i use to wash my car that won't scratch it,oos,True,13,57,-1,17
+oos_test,781,please clean the car windows,oos,True,5,28,-1,7
+oos_test,782,vacuum out the car,oos,True,4,18,-1,6
+oos_test,783,schedule an appointment with the credit counselor for tuesday,oos,True,9,61,-1,11
+oos_test,784,find a credit mentoring service number for me please,oos,True,9,52,-1,11
+oos_test,785,how much does it cost to get two jackets dry cleaned,oos,True,11,52,-1,13
+oos_test,786,look up articles on the green dry cleaning industry,oos,True,9,51,-1,11
+oos_test,787,find a cleaner that specializes in suede,oos,True,7,40,-1,10
+oos_test,788,when should you use a dry cleaner,oos,True,7,33,-1,9
+oos_test,789,create emergency phone numbers list,oos,True,5,35,-1,7
+oos_test,790,do sets of 25 set-ups each morning til you have completed your goal,oos,True,13,67,-1,17
+oos_test,791,keep a note of how many miles you walk a day,oos,True,11,44,-1,13
+oos_test,792,how much weight should i lift to get buff,oos,True,9,41,-1,11
+oos_test,793,what's a good stretch to do to limber up,oos,True,9,40,-1,14
+oos_test,794,look up the most requested famous person for quotes,oos,True,9,51,-1,11
+oos_test,795,what is the most famous quote on the internet,oos,True,9,45,-1,11
+oos_test,796,make a list of the top 100 famous quotes,oos,True,9,40,-1,11
+oos_test,797,show me the top 10 quotes by mark twain,oos,True,9,39,-1,11
+oos_test,798,what do you do if you can't stop vomiting,oos,True,9,41,-1,13
+oos_test,799,what should i take for a cold,oos,True,7,29,-1,9
+oos_test,800,"i have too many credit cards, is there any way you can help me organize them",oos,True,16,76,-1,19
+oos_test,801,find a credit counseling service for me on the web,oos,True,10,50,-1,12
+oos_test,802,explain how to reduce my debt burden,oos,True,7,36,-1,9
+oos_test,803,look up the current auto loan rate at chase bank,oos,True,10,48,-1,12
+oos_test,804,look up student loan offers on google,oos,True,7,37,-1,9
+oos_test,805,check current prime mortgage rate,oos,True,5,33,-1,7
+oos_test,806,what should you do if you can't be bothered to get out of bed,oos,True,14,61,-1,18
+oos_test,807,send me a quote from a motivational speaker twice a day,oos,True,11,55,-1,14
+oos_test,808,find me a book on motivational speaking from amazon,oos,True,9,51,-1,12
+oos_test,809,check to see if i need a pass to use the parking garages downtown,oos,True,14,65,-1,17
+oos_test,810,can you check to see which parking garages are open downtown,oos,True,11,60,-1,14
+oos_test,811,how much does it cost to use the parking garage downtown,oos,True,11,56,-1,13
+oos_test,812,what's a good way of backing out of a parking spot,oos,True,11,50,-1,15
+oos_test,813,search the web for monthly parking near my house,oos,True,9,48,-1,11
+oos_test,814,find out where parking is close to the stadium,oos,True,9,46,-1,11
+oos_test,815,how do i get perfect alignment with the curb,oos,True,9,44,-1,11
+oos_test,816,describe to me how i can learn to make small talk,oos,True,11,49,-1,13
+oos_test,817,explain how small talk helps bind groups together,oos,True,8,49,-1,10
+oos_test,818,what do you do all day while i'm at work,oos,True,10,40,-1,14
+oos_test,819,"so, hang out around this house often",oos,True,7,36,-1,10
+oos_test,820,tell me the best way to freshen the smell in my car,oos,True,12,51,-1,15
+oos_test,821,where's the closest car wash my car smells,oos,True,8,42,-1,12
+oos_test,822,how much is auto febreeze on amazon,oos,True,7,35,-1,11
+oos_test,823,find out how to deodorize a car,oos,True,7,31,-1,12
+oos_test,824,see if you can find a good vegetable wash for me,oos,True,11,48,-1,13
+oos_test,825,look up website on container gardening,oos,True,6,38,-1,8
+oos_test,826,are we allowed to wash our cars during the drought,oos,True,10,50,-1,12
+oos_test,827,request a refund on the car wax i bought yesterday,oos,True,10,50,-1,13
+oos_test,828,i'd like to hire someone to wash my car,oos,True,9,39,-1,13
+oos_test,829,find out what gentlemen are wearing to weddings these days,oos,True,10,58,-1,12
+oos_test,830,find me articles on appropriate wedding attire,oos,True,7,46,-1,9
+oos_test,831,zip the back of the brides maid dress,oos,True,8,37,-1,11
+oos_test,832,rent the tuxedo the day before,oos,True,6,30,-1,10
+oos_test,833,find available letter writing classes at the local community college,oos,True,10,68,-1,12
+oos_test,834,find me a graphic tutorial on writing longhand,oos,True,8,46,-1,12
+oos_test,835,order me a book of stamps and envelopes,oos,True,8,39,-1,11
+oos_test,836,start listening to me dictate a letter,oos,True,7,38,-1,11
+oos_test,837,"email my boss, tell him i wont be in today",oos,True,10,42,-1,14
+oos_test,838,are the schools closed,oos,True,4,22,-1,6
+oos_test,839,let me know what time the patriots game starts,oos,True,9,46,-1,11
+oos_test,840,tell me how long until the nascar race begins,oos,True,9,45,-1,11
+oos_test,841,are there any sales on liquor,oos,True,6,29,-1,8
+oos_test,842,what shows are on tonight,oos,True,5,25,-1,7
+oos_test,843,are there any new job postings in my area in the last hour for jobs on craigslist,oos,True,17,81,-1,22
+oos_test,844,see if there are any employment agencies hiring managers right now,oos,True,11,66,-1,13
+oos_test,845,can you tell me what the best places are to look for a job online,oos,True,15,65,-1,17
+oos_test,846,sign me up for the slack employment forum,oos,True,8,41,-1,10
+oos_test,847,please replay the last five minutes,oos,True,6,35,-1,8
+oos_test,848,can you enable subtitles,oos,True,4,24,-1,7
+oos_test,849,consult the gq website to find what men wear to weddings,oos,True,11,56,-1,14
+oos_test,850,order me a blue pin stripe suit from saville row,oos,True,10,48,-1,13
+oos_test,851,what's in fashion this month,oos,True,5,28,-1,9
+oos_test,852,is it too late to wear white,oos,True,7,28,-1,9
+oos_test,853,how many calories does jumping up and down burn,oos,True,9,47,-1,12
+oos_test,854,how many push-ups do i need to do to get ripped,oos,True,11,47,-1,15
+oos_test,855,fill up my water bottle for the gym,oos,True,8,35,-1,10
+oos_test,856,pick out an excerise outfit for me,oos,True,7,34,-1,11
+oos_test,857,find out how long a cold should last before i call a doctor,oos,True,13,59,-1,15
+oos_test,858,what should i take for nausea,oos,True,6,29,-1,8
+oos_test,859,how do you relieve a hangover,oos,True,6,29,-1,9
+oos_test,860,what is a good home remedy for a rash,oos,True,9,37,-1,11
+oos_test,861,"i have a rash, what can i use for it",oos,True,10,36,-1,13
+oos_test,862,can you order some ointment for me,oos,True,7,34,-1,11
+oos_test,863,how do i get rid of an itchy rash,oos,True,9,33,-1,12
+oos_test,864,forward the text i just got from henry to giselle,oos,True,10,49,-1,13
+oos_test,865,please read the text message i just received,oos,True,8,44,-1,10
+oos_test,866,save my text on my laptop hard drive,oos,True,8,36,-1,10
+oos_test,867,what time does my ex-boss leave the office,oos,True,8,42,-1,12
+oos_test,868,how much does gun ammunition cost,oos,True,6,33,-1,8
+oos_test,869,restart my newspaper delivery for monday,oos,True,6,40,-1,8
+oos_test,870,are there any messages,oos,True,4,22,-1,6
+oos_test,871,what's that smell,oos,True,3,17,-1,7
+oos_test,872,get me a list of the best savings account rates right now,oos,True,12,57,-1,14
+oos_test,873,is beer legal in this state,oos,True,6,27,-1,8
+oos_test,874,get me articles and pics of different types of household bugs for this area,oos,True,14,75,-1,17
+oos_test,875,what should i do if i saw a cockroach in my house,oos,True,12,49,-1,16
+oos_test,876,look up articles on squealing brakes for ford f-150's,oos,True,9,53,-1,17
+oos_test,877,please answer the phone and put it on speaker on the tv,oos,True,12,55,-1,14
+oos_test,878,can you tell me who's calling me,oos,True,7,32,-1,11
+oos_test,879,answer the phone,oos,True,3,16,-1,5
+oos_test,880,ignore call,oos,True,2,11,-1,4
+oos_test,881,find out what type of wax is needed for a late model ford sedan,oos,True,14,63,-1,16
+oos_test,882,what's the first thing you should do to wash your car,oos,True,11,53,-1,15
+oos_test,883,what supplies do i need to clean my car,oos,True,9,39,-1,11
+oos_test,884,look up articles on car washing at home,oos,True,8,39,-1,10
+oos_test,885,how old is the oldest person that is in the guiness book of world records,oos,True,15,73,-1,18
+oos_test,886,how could i get into the guiness book of world records,oos,True,11,54,-1,14
+oos_test,887,what person is the heaviest ever recorded,oos,True,7,41,-1,9
+oos_test,888,who has the longest hair ever,oos,True,6,29,-1,8
+oos_test,889,can you look at what average reviews say about the new windows phone on amazon for me,oos,True,17,85,-1,19
+oos_test,890,tell me a summary of reviews that oakley frogskins get on amazon,oos,True,12,64,-1,15
+oos_test,891,make me a list of the top ten reviewed hiking boots on jetcom,oos,True,13,61,-1,16
+oos_test,892,show me a tabulation of reviews for lcd tv's on amazon,oos,True,11,54,-1,16
+oos_test,893,can you tell me what happened to han solo in episode 4,oos,True,12,54,-1,14
+oos_test,894,how many movies are in the star wars series,oos,True,9,43,-1,11
+oos_test,895,how many star wars movies are there,oos,True,7,35,-1,9
+oos_test,896,who plays han solo,oos,True,4,18,-1,6
+oos_test,897,which movie is it that someone says perfectly balanced as all things should be,oos,True,14,78,-1,16
+oos_test,898,what movie is the line today is our independence day from,oos,True,11,57,-1,13
+oos_test,899,what movie is it that says today is a good day to die,oos,True,13,53,-1,15
+oos_test,900,what movie does it's just a flesh wound come from,oos,True,10,49,-1,14
+oos_test,901,is michonne wrong for not working with the kingdom to put on the fair,oos,True,14,69,-1,18
+oos_test,902,which actors have played more than 1 comic book character,oos,True,10,57,-1,12
+oos_test,903,what marvel movie did mark ruffalo first appear in,oos,True,9,50,-1,13
+oos_test,904,why did negan return to his jail cell,oos,True,8,37,-1,11
+oos_test,905,is there more than one occult that a person can join,oos,True,11,52,-1,13
+oos_test,906,can i summon a demon using just an ouija board,oos,True,10,46,-1,13
+oos_test,907,what's the best way to drown a witch,oos,True,8,36,-1,12
+oos_test,908,what does it mean to join the occult,oos,True,8,36,-1,10
+oos_test,909,did madison really bathe in the potomac naked,oos,True,8,45,-1,11
+oos_test,910,can you explain a good risk strategy to me,oos,True,9,42,-1,11
+oos_test,911,what are the rules for chess,oos,True,6,28,-1,8
+oos_test,912,fill out the paperwork for tonys new daycare center,oos,True,9,51,-1,13
+oos_test,913,i need to find a new babysitter,oos,True,7,31,-1,11
+oos_test,914,get me a list of divorce attorneys in the new york area,oos,True,12,55,-1,14
+oos_test,915,how long does it take to get a divorce finalized,oos,True,10,48,-1,12
+oos_test,916,where can i find the best divorce lawyer,oos,True,8,40,-1,10
+oos_test,917,make me a map of all earthquake hotspots in the continental us,oos,True,12,62,-1,16
+oos_test,918,how much damage did the last earthquake here do,oos,True,9,47,-1,11
+oos_test,919,what was the latest tremor on the richter scale,oos,True,9,47,-1,11
+oos_test,920,get me articles on earthquake preparedness,oos,True,6,42,-1,9
+oos_test,921,what is appropriate to spend on a bouquet of flowers for mother's day,oos,True,13,69,-1,17
+oos_test,922,get me a list of personal conservation tips that i can use around the house,oos,True,15,75,-1,17
+oos_test,923,look up the average temperature changes over the last 30 years for my area,oos,True,14,74,-1,16
+oos_test,924,is the polar vortex of 2019 apart of global warming,oos,True,10,51,-1,12
+oos_test,925,what is global warming,oos,True,4,22,-1,6
+oos_test,926,can you book me a tee time at cantigny at 2 pm on saturday,oos,True,14,58,-1,18
+oos_test,927,what's the best golf club to use on the lower nine,oos,True,11,50,-1,15
+oos_test,928,how do i stop my child from setting small animals on fire for amusement,oos,True,14,71,-1,16
+oos_test,929,review chapter 6 with my son and verify his math homework answers,oos,True,12,65,-1,14
+oos_test,930,can you look up how i shoot a time lapse video on my iphone camera or is it even possible,oos,True,20,89,-1,23
+oos_test,931,how do i turn up the resolution that i am taking pictures in on my camera phone,oos,True,17,79,-1,19
+oos_test,932,print out the photos i took today,oos,True,7,33,-1,9
+oos_test,933,can you find me sheet music for the beatles white album online,oos,True,12,62,-1,14
+oos_test,934,find me a good band instructor or two to compare in my area,oos,True,13,59,-1,15
+oos_test,935,can i get a starter course for the trumpet,oos,True,9,42,-1,11
+oos_test,936,how many keys does a xylophone have,oos,True,7,35,-1,11
+oos_test,937,how many polar bears are still alive in the arctic,oos,True,10,50,-1,12
+oos_test,938,are polar bears on the endangered species list,oos,True,8,46,-1,10
+oos_test,939,what is the life expectancy of a polar bear,oos,True,9,43,-1,12
+oos_test,940,can a polar bear live in alabama,oos,True,7,32,-1,9
+oos_test,941,when will george rr martin publish the next game of thrones book,oos,True,12,64,-1,15
+oos_test,942,show me the new york times most popular book list for this week,oos,True,13,63,-1,15
+oos_test,943,how many books are in piers anthony virtual mode series,oos,True,10,55,-1,12
+oos_test,944,"order the new book titled ""ghost work""",oos,True,7,38,-1,11
+oos_test,945,please check if god is really living in a small apartment in brussels,oos,True,13,69,-1,15
+oos_test,946,what did the mesopotamians call the creator of the universe,oos,True,10,59,-1,13
+oos_test,947,put on an educational program about buddhism,oos,True,7,44,-1,9
+oos_test,948,what happens if you're skydiving and your parachute doesn't open,oos,True,10,64,-1,18
+oos_test,949,research how many deaths has resulted from skydiving,oos,True,8,52,-1,12
+oos_test,950,how many people die each year while skydiving,oos,True,8,45,-1,12
+oos_test,951,google the price of skydiving in florida,oos,True,7,40,-1,11
+oos_test,952,in what movie did mrs congeniality feature a contestant championing for world peace,oos,True,13,83,-1,18
+oos_test,953,"has there ever been total world peace, where no nations in the world are at war",oos,True,16,79,-1,19
+oos_test,954,name the leader from tibet that stands firm for world peace,oos,True,11,59,-1,13
+oos_test,955,what will it take to achieve world peace,oos,True,8,40,-1,10
+oos_test,956,was einstein right to be scared of spooky action at a distance,oos,True,12,62,-1,16
+oos_test,957,what is the nature of the big bang theory,oos,True,9,41,-1,11
+oos_test,958,how does the etheric body operate,oos,True,6,33,-1,9
+oos_test,959,do we actually have a soul,oos,True,6,26,-1,8
+oos_test,960,where can i find cheap rental skis nearby,oos,True,8,41,-1,11
+oos_test,961,check the nanny cam and send the feed to my phone,oos,True,11,49,-1,13
+oos_test,962,how much should i tip on this bill,oos,True,8,34,-1,10
+oos_test,963,send me live feed of the pre-game prediction show on my phone,oos,True,12,61,-1,16
+oos_test,964,what are the scores of other teams in this division,oos,True,10,51,-1,12
+oos_test,965,look up pitcher stats on jake rooney,oos,True,7,36,-1,9
+oos_test,966,what teams are playing right now,oos,True,6,32,-1,8
+oos_test,967,is it too late to upgrade to first class,oos,True,9,40,-1,11
+oos_test,968,"according to my fitness tracker, how many push ups have i done today",oos,True,13,68,-1,16
+oos_test,969,renew gym membership,oos,True,3,20,-1,5
+oos_test,970,what's my budget for today's shopping trip,oos,True,7,42,-1,13
+oos_test,971,can you find my car in the parking lot,oos,True,9,38,-1,11
+oos_test,972,what's the best hand to have in texas hold em,oos,True,10,45,-1,14
+oos_test,973,is gambling legal in my state,oos,True,6,29,-1,8
+oos_test,974,fold my hand,oos,True,3,12,-1,5
+oos_test,975,what time did i put in my first load of laundry,oos,True,11,47,-1,13
+oos_test,976,how much time is left on my laundry,oos,True,8,35,-1,10
+oos_test,977,report outage to my electric provider,oos,True,6,37,-1,9
+oos_test,978,power up my generator,oos,True,4,21,-1,6
+oos_test,979,call up instructables website and find article on bike assembly,oos,True,10,63,-1,15
+oos_test,980,find schematics for ikea desk assembly,oos,True,6,38,-1,11
+oos_test,981,search information on how to apply foundation,oos,True,7,45,-1,9
+oos_test,982,find instructions on how to play taboo,oos,True,7,38,-1,9
+oos_test,983,what casino game has the best odds,oos,True,7,34,-1,9
+oos_test,984,tell me how much energy i have consumed so far this year,oos,True,12,56,-1,14
+oos_test,985,give me an energy usage breakdown for march,oos,True,8,43,-1,10
+oos_test,986,how many kilowatts have i used this month,oos,True,8,41,-1,13
+oos_test,987,what's my current electric bill,oos,True,5,31,-1,9
+oos_test,988,can you locate the television remote,oos,True,6,36,-1,8
+oos_test,989,where did i last place my remote,oos,True,7,32,-1,9
+oos_test,990,do you know where the remote is,oos,True,7,31,-1,9
+oos_test,991,have you seen the remote,oos,True,5,24,-1,7
+oos_test,992,please ping the rfid in my wallet and tell me where it's at right now,oos,True,15,69,-1,20
+oos_test,993,can you detect where i placed my wallet,oos,True,8,39,-1,10
+oos_test,994,give me my wallet location,oos,True,5,26,-1,7
+oos_test,995,find my wallet,oos,True,3,14,-1,5
+oos_test,996,can you give me the gps location of harvey,oos,True,9,42,-1,11
+oos_test,997,where's my buddy steve right this second,oos,True,7,40,-1,11
+oos_test,998,locate jenny at her present position,oos,True,6,36,-1,8
+oos_test,999,let me know where jim is right now,oos,True,8,34,-1,10

@@ -1,0 +1,71 @@
+{
+  "smoke": false,
+  "training_fit_seconds": 370.1823993753642,
+  "training_validation_checkpoint_seconds": 389.024622540921,
+  "best_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 3.093338911565145,
+      "validation_loss": 1.074840252717336,
+      "training_seconds": 122.83355779200792,
+      "validation_accuracy": 0.897,
+      "validation_macro_precision": 0.9065378078613249,
+      "validation_macro_recall": 0.8970000000000001,
+      "validation_macro_f1": 0.8929604526704558
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.5664717762788137,
+      "validation_loss": 0.3048348560929298,
+      "training_seconds": 123.47119120880961,
+      "validation_accuracy": 0.951,
+      "validation_macro_precision": 0.954106958216798,
+      "validation_macro_recall": 0.9510000000000001,
+      "validation_macro_f1": 0.9504731755371548
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.15571736929217975,
+      "validation_loss": 0.2061672042707602,
+      "training_seconds": 123.87765037454665,
+      "validation_accuracy": 0.9566666666666667,
+      "validation_macro_precision": 0.9597865541697036,
+      "validation_macro_recall": 0.9566666666666667,
+      "validation_macro_f1": 0.956326276873324
+    }
+  ],
+  "model_bytes": 269015091,
+  "evaluation": {
+    "val": {
+      "inference_seconds": 6.864047625102103,
+      "loss": 0.2061672042707602,
+      "metrics": {
+        "accuracy": 0.9566666666666667,
+        "macro_precision": 0.9597865541697036,
+        "macro_recall": 0.9566666666666667,
+        "macro_f1": 0.956326276873324
+      }
+    },
+    "test": {
+      "inference_seconds": 10.261396791785955,
+      "loss": 0.21060160389211444,
+      "metrics": {
+        "accuracy": 0.9524444444444444,
+        "macro_precision": 0.9550839932780013,
+        "macro_recall": 0.9524444444444445,
+        "macro_f1": 0.9522542952299083
+      }
+    },
+    "oos_val": {
+      "inference_seconds": 0.203275291249156,
+      "loss": null,
+      "metrics": null
+    },
+    "oos_test": {
+      "inference_seconds": 2.19185895845294,
+      "loss": null,
+      "metrics": null
+    }
+  }
+}

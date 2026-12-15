@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "threshold": 0.269,
+    "id_acceptance": 0.8516666666666667,
+    "oos_recall": 0.83,
+    "balanced_accuracy": 0.8408333333333333
+  },
+  "distilbert": {
+    "threshold": 0.844,
+    "id_acceptance": 0.9013333333333333,
+    "oos_recall": 0.97,
+    "balanced_accuracy": 0.9356666666666666
+  }
+}

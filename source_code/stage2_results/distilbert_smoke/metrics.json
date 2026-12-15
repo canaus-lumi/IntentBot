@@ -1,0 +1,21 @@
+{
+  "smoke": true,
+  "training_fit_seconds": 2.4864904591813684,
+  "training_validation_checkpoint_seconds": 2.784353917464614,
+  "best_epoch": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 5.046643495559692,
+      "validation_loss": 4.958737373352051,
+      "training_seconds": 2.4864904591813684,
+      "validation_accuracy": 0.0625,
+      "validation_macro_precision": 0.005333333333333334,
+      "validation_macro_recall": 0.0013333333333333335,
+      "validation_macro_f1": 0.0021333333333333334
+    }
+  ],
+  "model_bytes": 269015091,
+  "evaluation": {},
+  "save_reload_passed": true
+}

@@ -1,0 +1,101 @@
+split,source_index,text,intent,is_oos,word_count,character_count,label_id,token_count
+oos_val,0,set a warning for when my bank account starts running low,oos,True,11,57,-1,13
+oos_val,1,a show on broadway,oos,True,4,18,-1,6
+oos_val,2,who has the best record in the nfl,oos,True,8,34,-1,10
+oos_val,3,how do i find the area of a circle,oos,True,9,34,-1,11
+oos_val,4,how many onions do i have on hand,oos,True,8,33,-1,10
+oos_val,5,what is the name of the 13th president,oos,True,8,38,-1,10
+oos_val,6,show me recent activity in my backyard,oos,True,7,38,-1,9
+oos_val,7,how long will it take me to pay off my card if i pay an extra $50 a month over the minimum,oos,True,22,90,-1,25
+oos_val,8,does our bank have free notary,oos,True,6,30,-1,9
+oos_val,9,what were the top stories this week,oos,True,7,35,-1,9
+oos_val,10,can i mix antifreeze with water,oos,True,6,31,-1,10
+oos_val,11,are any earning reports due,oos,True,5,27,-1,7
+oos_val,12,show me the channel guide,oos,True,5,25,-1,7
+oos_val,13,is the pnc bank open,oos,True,5,20,-1,8
+oos_val,14,where does the power steering fluid go,oos,True,7,38,-1,9
+oos_val,15,when was the last time the president visited floridau,oos,True,9,53,-1,12
+oos_val,16,how can i keep my windshield from fogging up in winter,oos,True,11,54,-1,14
+oos_val,17,how do i compute the median of a set of numbers,oos,True,11,47,-1,13
+oos_val,18,what is happening with brexit right nowu,oos,True,7,40,-1,12
+oos_val,19,are there any new companies to look out for,oos,True,9,43,-1,11
+oos_val,20,can you tell me how to compute price per ounce,oos,True,10,46,-1,12
+oos_val,21,how to unclog a drain,oos,True,5,21,-1,9
+oos_val,22,am kind of busy now,oos,True,5,19,-1,7
+oos_val,23,what new reality shows are there for 2019,oos,True,8,41,-1,10
+oos_val,24,what is the purpose or benefit of a cash advance,oos,True,10,48,-1,12
+oos_val,25,how can i root an android phone,oos,True,7,31,-1,9
+oos_val,26,is android better than iphone,oos,True,5,29,-1,7
+oos_val,27,are androids expensive,oos,True,3,22,-1,6
+oos_val,28,how long does it take to become an architect,oos,True,9,44,-1,11
+oos_val,29,who are some famous living architects,oos,True,6,37,-1,8
+oos_val,30,find out for me as to why people get autism,oos,True,10,43,-1,12
+oos_val,31,is autism a genetic disease,oos,True,5,27,-1,7
+oos_val,32,is flu contagious,oos,True,3,17,-1,7
+oos_val,33,is it true that nicotine is harder to kick than heroin,oos,True,11,54,-1,14
+oos_val,34,please inform me on bad habits and overcoming them,oos,True,9,50,-1,11
+oos_val,35,are bad habits closely related with addictions,oos,True,7,46,-1,10
+oos_val,36,does hypnosis work to break bad habits,oos,True,7,38,-1,11
+oos_val,37,king of acid,oos,True,3,12,-1,5
+oos_val,38,suo2,oos,True,1,4,-1,5
+oos_val,39,what university in the united states offers the best biomedical engineering program,oos,True,12,83,-1,14
+oos_val,40,what's the definition of nuclear engineering,oos,True,6,44,-1,10
+oos_val,41,when was electrical engineering created,oos,True,5,39,-1,7
+oos_val,42,what is naval engineering,oos,True,4,25,-1,6
+oos_val,43,is it possible to survive in a black hole,oos,True,9,41,-1,11
+oos_val,44,where do black holes come from,oos,True,6,30,-1,8
+oos_val,45,what are black holes,oos,True,4,20,-1,6
+oos_val,46,what was the final vote count in the brexit referendum,oos,True,10,54,-1,14
+oos_val,47,can you tell me the latest georgia news,oos,True,8,39,-1,10
+oos_val,48,is the brexit finalized yet,oos,True,5,27,-1,9
+oos_val,49,the birds fly with there wings,oos,True,6,30,-1,8
+oos_val,50,how the birds fly,oos,True,4,17,-1,6
+oos_val,51,where does cannabis originate from,oos,True,5,34,-1,7
+oos_val,52,how are my cannabis stocks doing,oos,True,6,32,-1,8
+oos_val,53,is marijuana addictive,oos,True,3,22,-1,6
+oos_val,54,should i hit or stay at 17 in blackjack,oos,True,9,39,-1,12
+oos_val,55,what game has the best odds at a casino,oos,True,9,39,-1,11
+oos_val,56,what's the best opening gambit for a game of chess,oos,True,10,50,-1,15
+oos_val,57,what side in chess has the general advantage,oos,True,8,44,-1,10
+oos_val,58,how do i get better at go,oos,True,7,25,-1,9
+oos_val,59,how high does my sat score need to be to get into harvard,oos,True,13,57,-1,15
+oos_val,60,what'll an education at boulder state college run,oos,True,8,49,-1,12
+oos_val,61,what's the average gpa to get into yale,oos,True,8,39,-1,13
+oos_val,62,what act score is considered good,oos,True,6,33,-1,8
+oos_val,63,what cryptocurrency gained the most in 2018,oos,True,7,43,-1,13
+oos_val,64,what's the best crypto to buy in 2019,oos,True,8,37,-1,13
+oos_val,65,how is crypto legal,oos,True,4,19,-1,7
+oos_val,66,are there any cybersecurity jobs available in pittsburgh,oos,True,8,56,-1,13
+oos_val,67,how many firewalls should i have and what type,oos,True,9,46,-1,13
+oos_val,68,how can i breach a network,oos,True,6,26,-1,8
+oos_val,69,how does cybersecurity work,oos,True,4,27,-1,9
+oos_val,70,how many countries in the world are democracies,oos,True,8,47,-1,12
+oos_val,71,is the united states a democracy,oos,True,6,32,-1,8
+oos_val,72,which nations are not democratic,oos,True,5,32,-1,7
+oos_val,73,how does a democracy work,oos,True,5,25,-1,7
+oos_val,74,please get me my wheelchair,oos,True,5,27,-1,7
+oos_val,75,what's the best dog food to feed my puppy,oos,True,9,41,-1,13
+oos_val,76,how do you know when your dog is ill,oos,True,9,36,-1,11
+oos_val,77,what dog breed sold the most in 2018,oos,True,8,36,-1,10
+oos_val,78,how much food should i feed my cat,oos,True,8,34,-1,10
+oos_val,79,what does it mean if i dream of falling off a building,oos,True,12,54,-1,14
+oos_val,80,is it bad to not remember your dreams,oos,True,8,37,-1,10
+oos_val,81,why do we dream,oos,True,4,15,-1,6
+oos_val,82,"do ducks eat meat, vegetables, or both",oos,True,7,38,-1,11
+oos_val,83,what is the friendliest breed,oos,True,5,29,-1,8
+oos_val,84,what do geese eat,oos,True,4,17,-1,6
+oos_val,85,do ducks sleep,oos,True,3,14,-1,5
+oos_val,86,are over the ear headphones better than in ear headphones,oos,True,10,57,-1,14
+oos_val,87,what brand of earphones is the best reviewed of 2019,oos,True,10,52,-1,13
+oos_val,88,are white and brown eggs any different,oos,True,7,38,-1,9
+oos_val,89,where do eggs come from,oos,True,5,23,-1,7
+oos_val,90,how can i easily replace a string on my guitar,oos,True,10,46,-1,12
+oos_val,91,how do you learn how to play electric violin,oos,True,9,44,-1,11
+oos_val,92,can you give me the standard tuning notes,oos,True,8,41,-1,10
+oos_val,93,what is the cheapest electric guitar,oos,True,6,36,-1,9
+oos_val,94,you want to know about current time now,oos,True,8,39,-1,10
+oos_val,95,what does it mean to have equality,oos,True,7,34,-1,9
+oos_val,96,what site publishes the most fake news,oos,True,7,38,-1,9
+oos_val,97,can you tell me some fake news,oos,True,7,30,-1,9
+oos_val,98,is cnn really fake news,oos,True,5,23,-1,7
+oos_val,99,why is there fake news,oos,True,5,22,-1,7

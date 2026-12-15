@@ -1,0 +1,6 @@
+source_index,text,intent,label_id,predicted_id,predicted_intent,confidence
+2721,who employs you,who_do_you_work_for,147,148,who_made_you,0.98112244175824
+2718,who controls you,who_do_you_work_for,147,148,who_made_you,0.98112244175824
+988,what time is it in phoenix,timezone,123,121,time,0.9615879241876897
+2907,"thanks for your help, goodbye!",goodbye,49,120,thank_you,0.9405251206653356
+3663,what's the apr on my savings account,interest_rate,59,4,apr,0.9225467535504787

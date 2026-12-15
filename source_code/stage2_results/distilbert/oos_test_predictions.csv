@@ -1,0 +1,1001 @@
+source_index,text,intent,label_id,predicted_id,predicted_intent,confidence
+0,how much has the dow changed today,oos,-1,12,calendar,0.07649859
+1,how many prime numbers are there between 0 and 100,oos,-1,11,calculator,0.91701716
+2,can you tell me how to solve simple algebraic equations with one variable,oos,-1,11,calculator,0.34114903
+3,can you dim the brightness of my screen,oos,-1,113,smart_home,0.4124361
+4,what is the account number to the internet service i have,oos,-1,6,balance,0.89766467
+5,can you see a hdmi cord,oos,-1,87,plug_type,0.5777547
+6,what veggies can i pair with mushrooms,oos,-1,56,ingredients_list,0.5859126
+7,can you put the car in fuel efficient mode,oos,-1,48,gas_type,0.8170652
+8,at what age can someone get a card,oos,-1,73,new_card,0.8920459
+9,please find today's most read stories from the new york times todayi,oos,-1,46,fun_fact,0.52138233
+10,how do i get red wine out of a couch cushion,oos,-1,92,recipe,0.4983815
+11,can you tell me who sells dixie paper plates,oos,-1,111,shopping_list,0.20848344
+12,who invented the internet,oos,-1,148,who_made_you,0.9561705
+13,what big news happened over the weekend,oos,-1,50,greeting,0.33060747
+14,what is happening in politicsu,oos,-1,50,greeting,0.2347625
+15,how is my driving,oos,-1,72,mpg,0.1402427
+16,is the earth flat,oos,-1,140,weather,0.39776343
+17,what is the best way to clean ceiling fans,oos,-1,113,smart_home,0.6818672
+18,please tell me the status of the government shutdown,oos,-1,90,pto_request_status,0.16606349
+19,what oil is best for chicken,oos,-1,78,oil_change_how,0.513738
+20,what is today's big article in the washington post,oos,-1,12,calendar,0.22375153
+21,has there been anything breaking this afternoon,oos,-1,140,weather,0.3161334
+22,what are yahoo's top stories right now,oos,-1,102,restaurant_reviews,0.38902444
+23,what's at movies,oos,-1,102,restaurant_reviews,0.52010334
+24,what is the amount of blood needed to stay alive,oos,-1,47,gas,0.63764995
+25,can you add a bag to my reservation,oos,-1,16,cancel_reservation,0.61862767
+26,can you auto-pilot the car,oos,-1,48,gas_type,0.29812413
+27,wash windshield,oos,-1,113,smart_home,0.34469953
+28,can you tell me what credit cards i have open,oos,-1,73,new_card,0.49820852
+29,did the stock market finish up for the day,oos,-1,129,transactions,0.16079478
+30,what is the population of south africa,oos,-1,145,where_are_you_from,0.1615266
+31,watch the fbi,oos,-1,41,find_phone,0.07810888
+32,can you find the answer to number 26 in this algebra two textbook,oos,-1,11,calculator,0.8198118
+33,how to remove a stripped bolt,oos,-1,87,plug_type,0.2997291
+34,which stocks have lost the least today,oos,-1,115,spending_history,0.38117957
+35,what are some things i can do on the way to work,oos,-1,126,todo_list,0.30220068
+36,how many steps have i taken today,oos,-1,91,pto_used,0.62449795
+37,can you fill in my credit card number on the screen,oos,-1,97,replacement_card_duration,0.1781669
+38,who won the patriots game last nightu,oos,-1,148,who_made_you,0.554203
+39,is anything being newscasted about the threat of famine in chadu,oos,-1,140,weather,0.5006571
+40,what are the different types of tvs,oos,-1,113,smart_home,0.57712233
+41,do laundry,oos,-1,127,todo_list_update,0.15995608
+42,what did trump do todayu,oos,-1,126,todo_list,0.17327102
+43,how many miles does my car currently have,oos,-1,72,mpg,0.9641023
+44,close all internet tabs,oos,-1,15,cancel,0.31656072
+45,can you sell stocks for me,oos,-1,129,transactions,0.6167494
+46,how do you treat an iron skillet,oos,-1,92,recipe,0.27478975
+47,how much has microsoft's stock changed over the last year,oos,-1,129,transactions,0.25659674
+48,what is the best product for removing soap scum,oos,-1,92,recipe,0.58615655
+49,read text,oos,-1,119,text,0.9723237
+50,park the car,oos,-1,113,smart_home,0.635996
+51,show me a list of top rated airlines,oos,-1,9,book_flight,0.08091144
+52,may i finish washing then i give you please,oos,-1,113,smart_home,0.27356556
+53,do i have overdraft protection,oos,-1,132,travel_alert,0.14661007
+54,can you delete my saved credit card,oos,-1,32,damaged_card,0.36697698
+55,can you give me the most current market news,oos,-1,102,restaurant_reviews,0.22814052
+56,did the supreme court nominee get approvedu,oos,-1,3,application_status,0.5392218
+57,which company has gone up the most today,oos,-1,147,who_do_you_work_for,0.23515466
+58,who were the superbowl 23 champions,oos,-1,148,who_made_you,0.24090536
+59,can you tell me how to clean a fish tank,oos,-1,92,recipe,0.41677952
+60,open cnn websiteo,oos,-1,126,todo_list,0.23845062
+61,how do i make my android phone more secure,oos,-1,116,sync_device,0.6545211
+62,i need to update my address,oos,-1,31,current_location,0.37708333
+63,what is that crunchy stuff on creme bruleo,oos,-1,56,ingredients_list,0.30123332
+64,which airports do southwest service around the greater new york city area,oos,-1,9,book_flight,0.655029
+65,can you retrieve client d's file please,oos,-1,82,order_status,0.2504325
+66,can you list all channels of a certain category,oos,-1,87,plug_type,0.20356925
+67,where does jelly come from,oos,-1,103,restaurant_suggestion,0.3472547
+68,can you tell me the s&p average,oos,-1,102,restaurant_reviews,0.70477945
+69,how would you rate the airport i am traveling to,oos,-1,36,directions,0.66528535
+70,am i too old to be a sugar babyo,oos,-1,27,cook_time,0.16811913
+71,what was the closing number of the nasdaq today,oos,-1,129,transactions,0.69025666
+72,has ko gone up or down,oos,-1,50,greeting,0.1842111
+73,how many cars average are on the road daily,oos,-1,72,mpg,0.8314286
+74,what does the plus sign mean on my dashboard,oos,-1,34,definition,0.8040237
+75,how is ford's stock doing,oos,-1,102,restaurant_reviews,0.28650564
+76,what is my checking account number,oos,-1,6,balance,0.9035364
+77,when should i remove my snow tires,oos,-1,124,tire_change,0.7756757
+78,which stocks gained the most today,oos,-1,129,transactions,0.3889436
+79,what is the fee for a cash advance,oos,-1,60,international_fees,0.7979019
+80,tell me about the earthquake in california that happened this morning,oos,-1,140,weather,0.45264134
+81,change color contrast,oos,-1,25,change_volume,0.13223374
+82,what is the golden ratio's number,oos,-1,11,calculator,0.76642114
+83,is the bank open on mlk day,oos,-1,133,travel_notification,0.5791615
+84,can i deposit a check,oos,-1,35,direct_deposit,0.8625525
+85,"from the second of the left ,the pink one",oos,-1,75,next_song,0.19817787
+86,go and check the fridge,oos,-1,113,smart_home,0.65473676
+87,can you tell me the score of the heat game,oos,-1,30,credit_score,0.08762796
+88,can you mark this note as important,oos,-1,94,reminder,0.47288206
+89,can you tell me how to multiply two fractions,oos,-1,11,calculator,0.9465089
+90,i want to find a new car under $25000,oos,-1,17,car_rental,0.8971673
+91,when is the next full moon,oos,-1,74,next_holiday,0.5682863
+92,how do i change the windshield wipers,oos,-1,78,oil_change_how,0.363024
+93,why is the sky blue,oos,-1,140,weather,0.9391655
+94,should i do a complete stop at red lights,oos,-1,113,smart_home,0.3006207
+95,are all televisions high definition,oos,-1,146,whisper_mode,0.14651048
+96,can you tell me today's headlines pleasei,oos,-1,12,calendar,0.19128892
+97,who invented custardo,oos,-1,148,who_made_you,0.9000564
+98,how to be millionare,oos,-1,11,calculator,0.829664
+99,when does the stock market update,oos,-1,59,interest_rate,0.4877717
+100,can you tell me how to get gum out of my rug,oos,-1,92,recipe,0.49863645
+101,how can i get a better rate on my card,oos,-1,73,new_card,0.2668102
+102,open up internet browser,oos,-1,100,reset_settings,0.23659344
+103,it is white colour,oos,-1,140,weather,0.11783376
+104,what makes pi so mathematically important,oos,-1,11,calculator,0.33400998
+105,why can you have the square root of a negative number,oos,-1,11,calculator,0.7028895
+106,how much time do i have left on my 0% apr,oos,-1,4,apr,0.8429824
+107,what are the highest-rated android phones,oos,-1,62,jump_start,0.10431809
+108,what time do i need to arrive to make it on time,oos,-1,121,time,0.6679082
+109,find articles about the protests in parisi,oos,-1,102,restaurant_reviews,0.14526883
+110,can you tell me how fast the average airplane enroute to california goes,oos,-1,37,distance,0.45141107
+111,how many hurricanes are in an average hurricane season,oos,-1,140,weather,0.93225265
+112,how does my current htc phone compare to other android phones,oos,-1,87,plug_type,0.080534786
+113,what movies are available,oos,-1,46,fun_fact,0.29674298
+114,how many items are in a bakers dozen,oos,-1,69,measurement_conversion,0.23407854
+115,what articles are written at the cnn site about the women's march,oos,-1,102,restaurant_reviews,0.3944426
+116,when does napa close,oos,-1,74,next_holiday,0.37461895
+117,what is the current price of tsla,oos,-1,39,exchange_rate,0.3384274
+118,when will world war 3 begin,oos,-1,33,date,0.22169682
+119,what's going on in the world today,oos,-1,50,greeting,0.48560873
+120,what battery percentage is my phone at,oos,-1,62,jump_start,0.65078324
+121,can you sign out of my bank login,oos,-1,35,direct_deposit,0.21962282
+122,what is one standard deviation,oos,-1,11,calculator,0.28681982
+123,has the market been up or down since the beginning of this year,oos,-1,115,spending_history,0.10128432
+124,how many moons does mars have,oos,-1,123,timezone,0.5013183
+125,what is the cashback rate for my credit card,oos,-1,59,interest_rate,0.61135846
+126,who has the best record in the nba,oos,-1,147,who_do_you_work_for,0.13980427
+127,how long is the bank open until,oos,-1,133,travel_notification,0.17905356
+128,what are some good games for my android phone,oos,-1,126,todo_list,0.091090076
+129,can my grace period be extended any possible way,oos,-1,90,pto_request_status,0.30712432
+130,how much over will overdraft protection cover,oos,-1,57,insurance,0.18896964
+131,how fast am i going,oos,-1,37,distance,0.3486882
+132,who was the first person to discover cells,oos,-1,148,who_made_you,0.4239751
+133,how many people died in yesterday's storm,oos,-1,140,weather,0.17422256
+134,how much memory do i have left on this phone,oos,-1,6,balance,0.22517604
+135,can i set up mobile deposits,oos,-1,35,direct_deposit,0.9443738
+136,sell three calls of of nvda,oos,-1,129,transactions,0.41063976
+137,what bills is congress talking about passing or blocking today,oos,-1,7,bill_balance,0.24587938
+138,how much data does my phone have left this month,oos,-1,115,spending_history,0.2800914
+139,how do i add someone to my account,oos,-1,45,freeze_account,0.4164131
+140,how much money would my house sell for,oos,-1,54,income,0.46202576
+141,how do i install new cabinets,oos,-1,113,smart_home,0.5632098
+142,is there a fee for cancelling a flight i've booked,oos,-1,42,flight_status,0.4362529
+143,delete the contact uncle john from my phone,oos,-1,116,sync_device,0.81034446
+144,search my contacts for the auto repair place,oos,-1,108,schedule_maintenance,0.36146086
+145,does my carrier have coverage in europe,oos,-1,132,travel_alert,0.15885657
+146,is there a cheaper rate with another carrier for my mobile,oos,-1,116,sync_device,0.30918887
+147,what are the limits in my phone plan,oos,-1,28,credit_limit,0.4057294
+148,is there a way to change your houses address,oos,-1,21,change_ai_name,0.6307857
+149,does dhl deliver to my address,oos,-1,110,share_location,0.33899948
+150,how frequently is the bus running today,oos,-1,128,traffic,0.6752228
+151,is there a better bus route i should be taking,oos,-1,36,directions,0.9131556
+152,what stores are at my local mall,oos,-1,111,shopping_list,0.5781296
+153,i need to get kalee added to my phone plan,oos,-1,58,insurance_change,0.27045542
+154,what is the price of other company's similar phone plans,oos,-1,7,bill_balance,0.1149537
+155,how long do i have to wait to get my refund,oos,-1,8,bill_due,0.7180485
+156,how long does it take the irs to issue a tax refund,oos,-1,117,taxes,0.64342254
+157,do you know if it is possible to close my savings account,oos,-1,45,freeze_account,0.9104125
+158,how hard is it to close a bank account at wells fargo,oos,-1,45,freeze_account,0.6740498
+159,add my wife as an authorized user to checking account 20905432,oos,-1,45,freeze_account,0.35510972
+160,i would like to upgrade to full coverage for my car,oos,-1,78,oil_change_how,0.20083646
+161,who has the cheapest insurance for my model car in the area,oos,-1,58,insurance_change,0.80358446
+162,tell me the value on my current car,oos,-1,72,mpg,0.57436216
+163,where can i list my vehicle for sell,oos,-1,48,gas_type,0.4795006
+164,what is the price to buy more data on my phone,oos,-1,82,order_status,0.120471776
+165,i need to add a person to my bank account,oos,-1,45,freeze_account,0.43160126
+166,who is the best local real estate agent,oos,-1,147,who_do_you_work_for,0.8033237
+167,i want to install new tiles in my kitchen,oos,-1,113,smart_home,0.31627244
+168,what's the way for delta to cancel a flight,oos,-1,42,flight_status,0.4460033
+169,read the phone number for mom in my phone contacts,oos,-1,65,make_call,0.54189014
+170,create a contact labeled mom,oos,-1,65,make_call,0.6891868
+171,do other providers have better coverage than my cell carrier,oos,-1,116,sync_device,0.21131724
+172,does centurytel offer any better plans than the one i'm on,oos,-1,129,transactions,0.23833531
+173,"what's going on in the world today, anything major",oos,-1,50,greeting,0.3500846
+174,what is the extra digits that are sometimes included on my zip code,oos,-1,137,user_name,0.20272596
+175,what's the extended zipcode for my address,oos,-1,137,user_name,0.4015268
+176,is there an alternate bus stop close to my home i can use,oos,-1,36,directions,0.9557334
+177,what stores are in the local mall,oos,-1,111,shopping_list,0.4381654
+178,"add mary to my phone plan, please",oos,-1,116,sync_device,0.22045022
+179,how much is it to get more data on my phone plan,oos,-1,57,insurance,0.2693237
+180,can i use direct deposit for my tax refund,oos,-1,35,direct_deposit,0.71036166
+181,how much of a refund will i get this year,oos,-1,7,bill_balance,0.31061435
+182,please take all my money out of my checking account and close the account,oos,-1,45,freeze_account,0.6270741
+183,what are cars like mine selling for online,oos,-1,48,gas_type,0.5217965
+184,what's the blue book value of my car,oos,-1,72,mpg,0.13674589
+185,what are the last 4 digits of my credit card number,oos,-1,97,replacement_card_duration,0.2428006
+186,switch over to low power mode to preserve battery life,oos,-1,62,jump_start,0.6914727
+187,show me the most popular nonfiction book currently on the market,oos,-1,46,fun_fact,0.59310806
+188,can you recommend some fiction books,oos,-1,46,fun_fact,0.9079662
+189,how can i repair a broken watch,oos,-1,32,damaged_card,0.6270106
+190,what's out at the theaters right now,oos,-1,102,restaurant_reviews,0.37134698
+191,what is the most popular movie currently in theaters,oos,-1,134,travel_suggestion,0.09894195
+192,what is the cheapest new car for this year,oos,-1,48,gas_type,0.4495869
+193,show me new cars with the highest safety rating,oos,-1,48,gas_type,0.2830648
+194,i am looking for a suit for work,oos,-1,73,new_card,0.1503133
+195,i need to find a black suit under $100,oos,-1,98,report_fraud,0.085600585
+196,what is a good laptop for gaming,oos,-1,62,jump_start,0.24330372
+197,"show me laptops for sale that are under $2,000",oos,-1,80,order,0.695971
+198,which element on the periodic table is k,oos,-1,139,w2,0.69091505
+199,what kind of bonds do molecules have,oos,-1,34,definition,0.17192304
+200,how much is my car worth used,oos,-1,115,spending_history,0.653353
+201,look up prices for parking at the airport over the weekend,oos,-1,17,car_rental,0.589706
+202,what is the best way for dealing with the airport,oos,-1,36,directions,0.5093028
+203,what are my hours this week at work,oos,-1,54,income,0.24937491
+204,can you check my voicemail,oos,-1,116,sync_device,0.46214783
+205,how many voicemails are currently in my inbox,oos,-1,94,reminder,0.17525136
+206,i would like to know how long a charge is suppose to last on my phone,oos,-1,129,transactions,0.123927765
+207,check battery health on this device,oos,-1,62,jump_start,0.747365
+208,what is a well reviewed book for a teenage girl to read,oos,-1,46,fun_fact,0.68997526
+209,i want to find new cyberpunk fiction books,oos,-1,46,fun_fact,0.69374186
+210,what channel is cw on,oos,-1,87,plug_type,0.13081503
+211,what is the most rented movie this week,oos,-1,115,spending_history,0.22506312
+212,what is a good movie to go see in theaters for a family with young kids,oos,-1,134,travel_suggestion,0.23866421
+213,i would like to find a stylish suit for a party,oos,-1,80,order,0.23206681
+214,can you give me suggestions for a professional suit under $200,oos,-1,58,insurance_change,0.16736136
+215,when is it cheapest to travel to hawaii,oos,-1,132,travel_alert,0.30184427
+216,i need a laptop with 16gb of ram,oos,-1,100,reset_settings,0.13238314
+217,what is the best reviewed laptop available on the market,oos,-1,102,restaurant_reviews,0.25903466
+218,give me information about the element carbon and its reactions with hydrogen,oos,-1,48,gas_type,0.17045555
+219,what is a good chemistry experiment to learn from,oos,-1,142,what_can_i_ask_you,0.5001543
+220,how much is this years model of my car cost,oos,-1,72,mpg,0.8011092
+221,how do i best deal with the airport,oos,-1,36,directions,0.869426
+222,remind me of the address for my workplace please,oos,-1,31,current_location,0.37247002
+223,what time do i have to go to work today,oos,-1,51,how_busy,0.34694517
+224,how many voicemail messages do i have,oos,-1,119,text,0.66704017
+225,erase all voicemails in my inbox please,oos,-1,116,sync_device,0.27422145
+226,can you look up grocery coupons for me,oos,-1,80,order,0.3765511
+227,what is money used for,oos,-1,6,balance,0.39953822
+228,what are some natural remedies to help ease stress,oos,-1,142,what_can_i_ask_you,0.1944819
+229,what are some good methods of relieving stress,oos,-1,146,whisper_mode,0.05816254
+230,how do you make sure a bridge doesn't fall down,oos,-1,125,tire_pressure,0.12874512
+231,what is the median salary for someone with an engineering degree,oos,-1,54,income,0.8963111
+232,what size pipes are used for sinks,oos,-1,87,plug_type,0.5855784
+233,why would the water be turned off,oos,-1,113,smart_home,0.3037772
+234,what is a good sink filter for water,oos,-1,78,oil_change_how,0.20974113
+235,what does water taste like,oos,-1,56,ingredients_list,0.34735972
+236,are there any sales on groceries today,oos,-1,102,restaurant_reviews,0.37801826
+237,when was my lawn last mowed,oos,-1,63,last_maintenance,0.6490482
+238,what store has the best deals going on right now,oos,-1,129,transactions,0.31618562
+239,can you tell me the best time to visit downtown when driving,oos,-1,37,distance,0.61945665
+240,am i currently connected to wifi,oos,-1,107,routing,0.5158132
+241,is there an internet outage in my area,oos,-1,140,weather,0.18681635
+242,tell me about personal finance,oos,-1,59,interest_rate,0.21885365
+243,does amazon collect my personal information,oos,-1,126,todo_list,0.13559462
+244,check the status of my amazon orders for me,oos,-1,82,order_status,0.97014624
+245,what is the official language of romania,oos,-1,22,change_language,0.9444595
+246,show me the best times to book flights for traveling to another country,oos,-1,9,book_flight,0.969173
+247,disconnect from wifi immediately please,oos,-1,116,sync_device,0.49894056
+248,am i connected to wifi,oos,-1,107,routing,0.5013686
+249,list the contents of my safety deposit box at the bank,oos,-1,35,direct_deposit,0.2821979
+250,what's the more secure bank vault,oos,-1,1,account_blocked,0.4193009
+251,what coupons do i have for restaurants,oos,-1,103,restaurant_suggestion,0.24470401
+252,how do i make money,oos,-1,54,income,0.8096653
+253,can you give me some stress management tips,oos,-1,142,what_can_i_ask_you,0.15213612
+254,how unhealthy is stress,oos,-1,91,pto_used,0.14419626
+255,what's the best way to build a skyscraper,oos,-1,10,book_hotel,0.14058028
+256,find engineering programs to apply to,oos,-1,73,new_card,0.20934185
+257,what kind of glue is used for gluing pipes together,oos,-1,56,ingredients_list,0.1724543
+258,check to see how many miles are on my car,oos,-1,72,mpg,0.9631041
+259,how do i change my windshield wipers,oos,-1,78,oil_change_how,0.39732882
+260,how many ppm of particulate is in my local water,oos,-1,47,gas,0.38549384
+261,what color is water,oos,-1,56,ingredients_list,0.3294439
+262,is anything on my grocery list on sale today,oos,-1,111,shopping_list,0.94600666
+263,how long does it take for grass seed to grow on my lawn,oos,-1,27,cook_time,0.24353127
+264,please activate a wireless hotspot so i can use the internet,oos,-1,87,plug_type,0.38237664
+265,look up a good broker for mutual funds,oos,-1,129,transactions,0.12703617
+266,what are the best personal finance practices,oos,-1,59,interest_rate,0.2132481
+267,will amazon ship an order even if there was a pricing mistake,oos,-1,82,order_status,0.27545133
+268,where did mandarin originate from,oos,-1,22,change_language,0.5389519
+269,what are some of the most visited countries for people looking to travel abroad,oos,-1,134,travel_suggestion,0.85916
+270,tell me which wifi network you are connected to right now,oos,-1,107,routing,0.48608246
+271,what is my current signal strength,oos,-1,146,whisper_mode,0.11164497
+272,if i'm locked in a bank vault what's the best way to get out,oos,-1,1,account_blocked,0.3621789
+273,how do i upgrade my operating system,oos,-1,100,reset_settings,0.6108557
+274,how much ram does my computer have,oos,-1,25,change_volume,0.10570363
+275,is it ok to feed dogs people food,oos,-1,77,nutrition_info,0.57394844
+276,how do you fix a leaking sink,oos,-1,113,smart_home,0.4859043
+277,how do you unclog a toilet,oos,-1,113,smart_home,0.22153479
+278,can you tell me local crime in my area,oos,-1,128,traffic,0.22119273
+279,what's the power consumption of my fridge,oos,-1,44,food_last,0.6262569
+280,what is the warranty on my microwave,oos,-1,57,insurance,0.2745771
+281,how do i use my microwaves defrost,oos,-1,62,jump_start,0.28286397
+282,how do you get red wine out of the carpet,oos,-1,92,recipe,0.5882926
+283,how do i get stains out of the carpet,oos,-1,78,oil_change_how,0.3957487
+284,what is the highest quality carpet available,oos,-1,80,order,0.22195704
+285,has everyone come home from school,oos,-1,50,greeting,0.14106289
+286,what time did my daughter get home from her date,oos,-1,52,how_old_are_you,0.15376897
+287,is my computer free from viruses,oos,-1,129,transactions,0.24058118
+288,are you allowed to call someone a dirty name as part of free speech,oos,-1,24,change_user_name,0.46779144
+289,can you really get arrested for yelling fire in a crowded theater,oos,-1,98,report_fraud,0.24849842
+290,what amendment guarantees the freedom of speech to americans,oos,-1,57,insurance,0.31600964
+291,do employers have to honor freedom of speech,oos,-1,147,who_do_you_work_for,0.1531533
+292,what's the average score on a round of golf,oos,-1,104,rewards_balance,0.10420028
+293,where is the closest driving range,oos,-1,36,directions,0.23606504
+294,when does tiger woods play next,oos,-1,75,next_song,0.8994847
+295,how can i improve my golf swing,oos,-1,25,change_volume,0.2303752
+296,are your step-parent's parents considered your grandparents,oos,-1,145,where_are_you_from,0.5229255
+297,what's a good gift to get for your grandparents,oos,-1,120,thank_you,0.73786986
+298,what year did my grandparents get married,oos,-1,52,how_old_are_you,0.82954955
+299,fun gift ideas to give to grandparents,oos,-1,46,fun_fact,0.25878507
+300,which came first; greek mythology or roman mythology,oos,-1,148,who_made_you,0.11828546
+301,how many greek mythology characters are there,oos,-1,46,fun_fact,0.30071723
+302,who created the world in greek mythology,oos,-1,148,who_made_you,0.8965394
+303,what was hercules the god of,oos,-1,148,who_made_you,0.83275187
+304,how many harry potter books are there,oos,-1,46,fun_fact,0.34065318
+305,what is harry's real name,oos,-1,137,user_name,0.5487935
+306,who played ronald weasly,oos,-1,86,play_music,0.33858368
+307,how do you repel a bear when you're out on a hike,oos,-1,38,do_you_have_pets,0.38879406
+308,where's the best place to hike in the rockies,oos,-1,134,travel_suggestion,0.8387202
+309,what should i wear to hike,oos,-1,134,travel_suggestion,0.31780037
+310,what is the main cause of becoming homeless,oos,-1,68,meaning_of_life,0.11961367
+311,how many people are jobless in america,oos,-1,147,who_do_you_work_for,0.531603
+312,how many homeless people are there,oos,-1,64,lost_luggage,0.06544257
+313,where are most homeless people,oos,-1,134,travel_suggestion,0.2298287
+314,are indians nowadays reminiscent of a decade ago,oos,-1,131,translate,0.41590947
+315,what were indians like 100 years ago,oos,-1,148,who_made_you,0.28411567
+316,how old is jennifer aniston,oos,-1,52,how_old_are_you,0.94904524
+317,i need tips on how to overcome insomnia,oos,-1,142,what_can_i_ask_you,0.14319803
+318,how many people have insomnia,oos,-1,91,pto_used,0.11452048
+319,what causes dyslexia,oos,-1,34,definition,0.0994818
+320,is insomnia curable,oos,-1,5,are_you_a_bot,0.19631
+321,what are sigmund freud's most famous books,oos,-1,46,fun_fact,0.48089343
+322,what year was jane austen born,oos,-1,52,how_old_are_you,0.92951715
+323,where is te lawrence,oos,-1,139,w2,0.5097705
+324,who is jane goodall,oos,-1,24,change_user_name,0.7267235
+325,how long does it take to get your yellow belt in karate,oos,-1,91,pto_used,0.0629569
+326,what's the most practiced form of mma in the world,oos,-1,141,what_are_your_hobbies,0.15780436
+327,what is the highest belt in karate,oos,-1,141,what_are_your_hobbies,0.08580001
+328,where does jiu jitsu originate,oos,-1,145,where_are_you_from,0.6101442
+329,what's the proper subject verb order in japanese,oos,-1,114,spelling,0.4158875
+330,how do i learn more about linguistics,oos,-1,114,spelling,0.28557968
+331,what kind of paint do makeup artists use,oos,-1,78,oil_change_how,0.21868056
+332,the bus moves with tyre,oos,-1,36,directions,0.29492298
+333,how the bus moves,oos,-1,36,directions,0.41719964
+334,what are some good resources to learn about mental illness,oos,-1,142,what_can_i_ask_you,0.71416944
+335,are people with a mental illness eligible for disability,oos,-1,57,insurance,0.1578847
+336,how many people suffer from mental illness,oos,-1,66,maybe,0.0827821
+337,how can i get help for my mental health,oos,-1,57,insurance,0.48321152
+338,what's trending now,oos,-1,50,greeting,0.4249355
+339,what's the first romantic movie ever made,oos,-1,86,play_music,0.086960964
+340,"when was the term ""zombie"" first used",oos,-1,34,definition,0.31912223
+341,what kind of traits do vampires have,oos,-1,38,do_you_have_pets,0.30905882
+342,what do mummies eat,oos,-1,77,nutrition_info,0.35035196
+343,send information on flood clean up to my phone,oos,-1,116,sync_device,0.82088345
+344,what's the cost of buying a sump pump,oos,-1,7,bill_balance,0.35290182
+345,recommend a flood clean up service,oos,-1,108,schedule_maintenance,0.20498373
+346,what is the safest model of airplane to fly in,oos,-1,48,gas_type,0.43490854
+347,what year was the first airplane built in,oos,-1,63,last_maintenance,0.29308936
+348,what's the best reviewed local roof repair place,oos,-1,102,restaurant_reviews,0.8620496
+349,what's the best type of plan to upgrade to,oos,-1,100,reset_settings,0.31776017
+350,give me a suggestion for roofers,oos,-1,67,meal_suggestion,0.538786
+351,where can i buy new shingles,oos,-1,80,order,0.23372255
+352,what's the safest pet to be around toddlers,oos,-1,38,do_you_have_pets,0.9744149
+353,why is my dog vomiting after eating,oos,-1,77,nutrition_info,0.09954487
+354,tiger,oos,-1,49,goodbye,0.49599978
+355,what's the average rent of apartments in my city,oos,-1,10,book_hotel,0.76483506
+356,are there any apartments for rent nearby,oos,-1,10,book_hotel,0.9030153
+357,what are apartment prices now,oos,-1,7,bill_balance,0.13049644
+358,what's the highest building in the world,oos,-1,10,book_hotel,0.09318729
+359,where is the closest architecture college,oos,-1,36,directions,0.9504066
+360,where can i submit my architecture plans,oos,-1,31,current_location,0.19274628
+361,who is the best architecture,oos,-1,148,who_made_you,0.6912204
+362,please give me a listing of all the bottled water brands in the area,oos,-1,111,shopping_list,0.26392365
+363,what are the lowest prices of bottled water at costco,oos,-1,80,order,0.10885183
+364,how do they filter pollutants out of bottled water,oos,-1,78,oil_change_how,0.24876055
+365,what's the cost of bottled water,oos,-1,7,bill_balance,0.68635094
+366,what's the cost to have a business card printed,oos,-1,97,replacement_card_duration,0.45578474
+367,when can i get a business card printed locally,oos,-1,97,replacement_card_duration,0.51099247
+368,what to use to design my business cards,oos,-1,73,new_card,0.2715524
+369,download all the photos off my phone into the cloud,oos,-1,116,sync_device,0.26202768
+370,tell me about that kind of cameras,oos,-1,87,plug_type,0.25487915
+371,how much is the new nikon camera,oos,-1,25,change_volume,0.14160806
+372,what kind of camera should i buy,oos,-1,48,gas_type,0.29023984
+373,how much candy have i consumed this week,oos,-1,115,spending_history,0.8288483
+374,how many flavors of mnm's are there,oos,-1,56,ingredients_list,0.40710473
+375,who makes milky way bars,oos,-1,148,who_made_you,0.6679892
+376,how safe is it to consume the substance h2o,oos,-1,48,gas_type,0.24407856
+377,how many elements are on the periodic table,oos,-1,11,calculator,0.3248223
+378,what's the chemical composition of a fart,oos,-1,56,ingredients_list,0.36445823
+379,what is phosphorus on the periodic table,oos,-1,77,nutrition_info,0.077955805
+380,look up some christmas songs for me,oos,-1,86,play_music,0.74325895
+381,is espn covering the golden state warriors game,oos,-1,102,restaurant_reviews,0.15313934
+382,how many calories does doing 20 situps burn,oos,-1,14,calories,0.94460255
+383,what is a normal resting heart rate,oos,-1,23,change_speed,0.16252618
+384,should i run every day,oos,-1,12,calendar,0.24221405
+385,how many months do i left in my hbo subscription,oos,-1,91,pto_used,0.3363448
+386,when does game of thrones return on hbo,oos,-1,74,next_holiday,0.08593706
+387,cancel my subscription to scientific american,oos,-1,16,cancel_reservation,0.24071799
+388,i'd like to renew my subscription to playboy,oos,-1,90,pto_request_status,0.27613303
+389,what are popular lifestyle magazines,oos,-1,102,restaurant_reviews,0.2999272
+390,what are popular sports magazines,oos,-1,102,restaurant_reviews,0.30692354
+391,how can i use make up to cover a cut on my cheek,oos,-1,78,oil_change_how,0.19022927
+392,what's the best make-up to cover a black eye,oos,-1,111,shopping_list,0.11460799
+393,send me videos of how to do a smoky eye,oos,-1,138,vaccines,0.11167446
+394,whats the best rated lipstick,oos,-1,102,restaurant_reviews,0.74589854
+395,when will the government file another antitrust suit against microsoft,oos,-1,98,report_fraud,0.19977777
+396,when will microsoft drop support for windows 7,oos,-1,100,reset_settings,0.36710516
+397,how do i make a sentence have stylized strike out in microsoft word,oos,-1,114,spelling,0.5216666
+398,how can i control where microsoft word inserts a page break,oos,-1,114,spelling,0.30080503
+399,what are the current prices for mushrooms,oos,-1,111,shopping_list,0.13352962
+400,what bands are touring in my city this week,oos,-1,134,travel_suggestion,0.79222745
+401,i need for you to look up some of the major gods in mythology,oos,-1,148,who_made_you,0.17550798
+402,what was the original name of jesus in egyptian myth,oos,-1,137,user_name,0.44152167
+403,was the god osiris a titan or an old god,oos,-1,148,who_made_you,0.35752904
+404,tell me who aphrodite is,oos,-1,148,who_made_you,0.3216415
+405,what activities can i to do outside today,oos,-1,134,travel_suggestion,0.9145416
+406,when will the daffodils bloom this year,oos,-1,140,weather,0.47313315
+407,what zelda games are available on the switch,oos,-1,46,fun_fact,0.17355658
+408,i want to buy some nintendo switch game,oos,-1,80,order,0.9206595
+409,how much does a nintendo switch cost,oos,-1,7,bill_balance,0.40320194
+410,show me a cool nintendo switch game,oos,-1,105,roll_dice,0.3175952
+411,can you check how many miles i walked today when i was out get the info from my phone,oos,-1,37,distance,0.23952822
+412,can you check how many steps i have walked in the last week from my phone app,oos,-1,126,todo_list,0.22072811
+413,what should i do if it hurts when i pee,oos,-1,79,oil_change_when,0.16061042
+414,what are the symptoms of cancer,oos,-1,138,vaccines,0.06505746
+415,how many pokemon have i caught in my pokemon go app,oos,-1,126,todo_list,0.509586
+416,tell me what pokemon is,oos,-1,148,who_made_you,0.16368966
+417,has the school my kids go to been in the news for any reason,oos,-1,12,calendar,0.07442746
+418,are there any school closures today,oos,-1,51,how_busy,0.077878356
+419,how long is the school year,oos,-1,52,how_old_are_you,0.3233216
+420,why did a bunch of christians go off murdering muslims in the middle ages,oos,-1,148,who_made_you,0.3391578
+421,what was the point of the crusades,oos,-1,148,who_made_you,0.14577305
+422,what other countries speak the english language,oos,-1,22,change_language,0.96120167
+423,why doesn't english have consistent forms,oos,-1,22,change_language,0.35296562
+424,do they speak english in australia,oos,-1,22,change_language,0.9541489
+425,who teaches english near me,oos,-1,22,change_language,0.8950556
+426,can you see what the budget for the united states military was in 2018,oos,-1,115,spending_history,0.39359894
+427,can you look at what the oldest age is someone can enlist in the army,oos,-1,52,how_old_are_you,0.6541843
+428,how many years do you need to be in the army to get a college tuition,oos,-1,88,pto_balance,0.45781523
+429,where are most the servicemen right now,oos,-1,145,where_are_you_from,0.61356735
+430,what movies are playing at my local cinemax,oos,-1,134,travel_suggestion,0.15751033
+431,what time is a star is born showing,oos,-1,121,time,0.94043595
+432,what movies are playing,oos,-1,144,what_song,0.3121835
+433,can you get me the scores from the games that were played last night,oos,-1,129,transactions,0.059516482
+434,has there been any times when lebron james was arrested,oos,-1,98,report_fraud,0.14554529
+435,what are the new player rankings for the nhl,oos,-1,102,restaurant_reviews,0.15617526
+436,who won in the gsw vs suns game last night,oos,-1,148,who_made_you,0.21429381
+437,give me the news on the newspaper today,oos,-1,102,restaurant_reviews,0.46118662
+438,tell me a list of my local papers,oos,-1,126,todo_list,0.3097413
+439,what's the newspaper today,oos,-1,102,restaurant_reviews,0.5025857
+440,would you let me know who won the gold metal in gymnastics at the olympics,oos,-1,148,who_made_you,0.2856105
+441,"at the olympics, what country won the gold medal in basketball",oos,-1,93,redeem_rewards,0.04631333
+442,where will the next olympics be hosted,oos,-1,134,travel_suggestion,0.5322155
+443,when are the winter olympic games,oos,-1,74,next_holiday,0.3712197
+444,what films are in the running for best song at this year's oscars,oos,-1,144,what_song,0.4042696
+445,who are the nominees for best picture this year,oos,-1,102,restaurant_reviews,0.16094376
+446,give me information on the oscars,oos,-1,102,restaurant_reviews,0.23369965
+447,tell me about the oscars,oos,-1,102,restaurant_reviews,0.25031874
+448,why did we elect this woman who made amazon leave and take its jobs with it,oos,-1,148,who_made_you,0.5104706
+449,how many people live in vermillion,oos,-1,145,where_are_you_from,0.2638023
+450,what's a good way to organize my tools in my garage,oos,-1,113,smart_home,0.43574378
+451,what's the cost of a good pegboard,oos,-1,7,bill_balance,0.49961144
+452,is the stop sign around the corner still knocked over,oos,-1,113,smart_home,0.35648537
+453,is there a fork in the road sign at main & 1st avenue,oos,-1,36,directions,0.4093098
+454,are there cameras hidden in stop lights,oos,-1,113,smart_home,0.38818637
+455,what does a flashing yellow light mean,oos,-1,34,definition,0.8950541
+456,what is the deadline to register at university of georgia,oos,-1,3,application_status,0.3902399
+457,what universities are nearby to me and highly rated,oos,-1,134,travel_suggestion,0.21438621
+458,what are the top rated universities within my state,oos,-1,134,travel_suggestion,0.1608284
+459,will the anti-vaxxers die off if no one gives them vaccines,oos,-1,138,vaccines,0.9321123
+460,how safe is the herpes vaccine they give women,oos,-1,138,vaccines,0.8943822
+461,where can i get the flu shot,oos,-1,140,weather,0.10842758
+462,when do i have to get the mmr,oos,-1,8,bill_due,0.52288795
+463,how much are the clorox detergents,oos,-1,77,nutrition_info,0.58200765
+464,when will nightwish be touring through my city,oos,-1,134,travel_suggestion,0.232248
+465,does iron maiden have any new releases,oos,-1,86,play_music,0.2610117
+466,tell me something about linkin park,oos,-1,46,fun_fact,0.96824765
+467,i need you to check the resistance of a coil wrapped 6 times with an id of 25mm,oos,-1,62,jump_start,0.13428983
+468,can you tell me whether the knicks will play the lakers this week,oos,-1,0,accept_reservations,0.09880177
+469,what do you do if your 4 year old just ate playdoh,oos,-1,141,what_are_your_hobbies,0.1934123
+470,when do the kids get out of school today,oos,-1,74,next_holiday,0.87151885
+471,please check up on my son's homework,oos,-1,126,todo_list,0.50918436
+472,give me a list of the top three landscaping companies nearby,oos,-1,134,travel_suggestion,0.16334972
+473,when should you mow your grass after it's rained,oos,-1,140,weather,0.6575572
+474,how much sugar was in my urine this morning,oos,-1,77,nutrition_info,0.25401306
+475,what's a good blouse to wear with pink shoes,oos,-1,80,order,0.24639823
+476,what are the best jeans in my size,oos,-1,80,order,0.41294053
+477,how much does it cost to spay a puppy,oos,-1,115,spending_history,0.5618402
+478,what's the best style shoe to wear to the prom,oos,-1,19,carry_on,0.21642137
+479,can you tell me about that tornado that just tore up alabama,oos,-1,140,weather,0.69572836
+480,tell me what the hot topics are that are trending on google,oos,-1,126,todo_list,0.3077715
+481,what happened with the summit between trump and jong,oos,-1,70,meeting_schedule,0.17110334
+482,check and see what the local news in broadcasting,oos,-1,102,restaurant_reviews,0.15809795
+483,please uninstall this intrusive social media app,oos,-1,127,todo_list_update,0.18686251
+484,upload the pictures to the correct album,oos,-1,127,todo_list_update,0.14451241
+485,i have a super runny nose and want to find a doctor,oos,-1,108,schedule_maintenance,0.19501571
+486,which medicine to relieve my cough,oos,-1,78,oil_change_how,0.22023864
+487,how do i get rid of blocked nose at home,oos,-1,78,oil_change_how,0.17516175
+488,how do i get rid of sore throat at home,oos,-1,78,oil_change_how,0.12572202
+489,how can i make my living room appear to be bigger than it is,oos,-1,113,smart_home,0.18528621
+490,i'd like to find some curtains that look good in this room,oos,-1,113,smart_home,0.74938405
+491,how to paint walls,oos,-1,78,oil_change_how,0.088521965
+492,how to fix walls,oos,-1,62,jump_start,0.16902943
+493,can you tell me the purpose of a safe deposit box,oos,-1,35,direct_deposit,0.6142971
+494,can you store a gun in a safe deposit box,oos,-1,81,order_checks,0.25322768
+495,how do you get a safe deposit box,oos,-1,35,direct_deposit,0.84575534
+496,look up how to apply cream to smooth itchiness,oos,-1,55,ingredient_substitution,0.58511394
+497,"how do i deal with angry, painful red bumps",oos,-1,25,change_volume,0.046375245
+498,where should i go if i hammered a nail through my foot,oos,-1,125,tire_pressure,0.23092863
+499,how long does it take to call an ambulance,oos,-1,65,make_call,0.521993
+500,how to get the right medicine,oos,-1,78,oil_change_how,0.39856717
+501,how to take care of the sick,oos,-1,38,do_you_have_pets,0.12520821
+502,do vegans really want to blame cows for climate change,oos,-1,102,restaurant_reviews,0.28235736
+503,give me a recommendation for a local landscaper,oos,-1,134,travel_suggestion,0.59698194
+504,i need to hire a grass treatment specialist,oos,-1,108,schedule_maintenance,0.40078837
+505,when is the best time of year for pruning,oos,-1,74,next_holiday,0.33157128
+506,find someone local who mows lawns,oos,-1,147,who_do_you_work_for,0.2730771
+507,create a speech on historical events surrounding albert einstein,oos,-1,46,fun_fact,0.42823464
+508,create a pamphlet on albert einsteins childhood,oos,-1,46,fun_fact,0.64157504
+509,what is albert einstein famous for,oos,-1,148,who_made_you,0.14324507
+510,when was albert einstein born,oos,-1,52,how_old_are_you,0.9207965
+511,when will cameron release the sequel to avatar,oos,-1,12,calendar,0.07159124
+512,can you please start the avatar movie for me,oos,-1,86,play_music,0.20065881
+513,is the movie avatar culturally insensitive,oos,-1,34,definition,0.21625277
+514,could you create a new avatar for me,oos,-1,100,reset_settings,0.1647117
+515,does bill gates still have any material participation in the running of microsoft,oos,-1,129,transactions,0.11725605
+516,tell me more about bill gates,oos,-1,46,fun_fact,0.9512455
+517,give me the weather forecast for today,oos,-1,140,weather,0.97842354
+518,what is bitcoin trading for currently,oos,-1,129,transactions,0.39434853
+519,where can i have a black and white photo blown up to poster size,oos,-1,12,calendar,0.07958173
+520,adjust the contrast of the black and white photos,oos,-1,146,whisper_mode,0.07889083
+521,can you colorize a black and white photo,oos,-1,146,whisper_mode,0.035577796
+522,add color to the black and white photos,oos,-1,25,change_volume,0.12907542
+523,how many people were killed in the boston marathon by bombers,oos,-1,148,who_made_you,0.12694879
+524,compile a list of historical events from the boston marathon,oos,-1,46,fun_fact,0.42955783
+525,time my next run at the boston marathon,oos,-1,74,next_holiday,0.33822232
+526,when will the next boston marathon be,oos,-1,74,next_holiday,0.651356
+527,look up which animal is represented in this year's chinese new year,oos,-1,126,todo_list,0.13385469
+528,what is the animal for this chinese new year,oos,-1,38,do_you_have_pets,0.21311039
+529,would it be legal to have battles to the death in a homemade colosseum,oos,-1,105,roll_dice,0.07698968
+530,do the romans still use the colosseum for anything today,oos,-1,134,travel_suggestion,0.2058102
+531,where is the colosseum,oos,-1,31,current_location,0.41424787
+532,"can you really time your compressions to queen's ""another one bites the dust""",oos,-1,25,change_volume,0.49636075
+533,do i have to put my mouth on theirs when doing cpr,oos,-1,126,todo_list,0.121441476
+534,what is the breath to compression ratio for cpr,oos,-1,47,gas,0.19787489
+535,tell me how to perform cpr,oos,-1,62,jump_start,0.14244567
+536,create a for-while loop that continues 10 times,oos,-1,15,cancel,0.2879298
+537,where are classes taught near me for c++,oos,-1,142,what_can_i_ask_you,0.26830328
+538,"declare a variable named ""golf""",oos,-1,100,reset_settings,0.28767017
+539,how do i write c++,oos,-1,114,spelling,0.3255773
+540,is the depiction of gold mining in the movie the ballad of buster scruggs realistic,oos,-1,46,fun_fact,0.17428127
+541,do you own the mineral rights to gold nuggets you find in your back yard,oos,-1,148,who_made_you,0.12843487
+542,where is the best place to mine for gold,oos,-1,145,where_are_you_from,0.19107562
+543,when was the gold rush,oos,-1,52,how_old_are_you,0.40113926
+544,make a list of facts about green book,oos,-1,46,fun_fact,0.96070355
+545,find out when green book was created,oos,-1,52,how_old_are_you,0.2639113
+546,who wrote green book,oos,-1,148,who_made_you,0.88337195
+547,what's the main export by the peoples of greenland,oos,-1,147,who_do_you_work_for,0.0728429
+548,how many people still live on greenland,oos,-1,145,where_are_you_from,0.35997528
+549,scan my photos and tell me which hair style is most suiting for my face,oos,-1,111,shopping_list,0.1073948
+550,create several photos of me with different hair styles,oos,-1,80,order,0.074454226
+551,latest hair styles for long natural hair,oos,-1,124,tire_change,0.1069711
+552,show video of hair styling tips,oos,-1,148,who_made_you,0.1219367
+553,did a man really die trying to be loved by a horse,oos,-1,50,greeting,0.10994772
+554,how many acres do you need to buy a horse,oos,-1,69,measurement_conversion,0.29724327
+555,get me a picture of a horse,oos,-1,31,current_location,0.106828086
+556,does eating poop really help your gut fauna,oos,-1,77,nutrition_info,0.42621264
+557,is there a vaccine for ebola,oos,-1,138,vaccines,0.93221796
+558,find out how many latin scholars there are at the university of chicago,oos,-1,22,change_language,0.48424482
+559,make a list of side hustles i could start today to make a little extra cash,oos,-1,129,transactions,0.21561258
+560,make a list of stocks that would be good to invest in to start making money,oos,-1,129,transactions,0.46500412
+561,how can i add my signature to the proposed bill legalizing prostitution,oos,-1,58,insurance_change,0.12272885
+562,what's the roi doing arbitrage with ebay,oos,-1,129,transactions,0.68632144
+563,do women still bare their chests for beads at mardi gras,oos,-1,111,shopping_list,0.20586564
+564,when's the next mardi gras going to be,oos,-1,74,next_holiday,0.6089467
+565,what is the best way to kill microbes,oos,-1,62,jump_start,0.0887073
+566,start a speech on microbes for me,oos,-1,142,what_can_i_ask_you,0.1806162
+567,inform me of what microbes are,oos,-1,38,do_you_have_pets,0.3757819
+568,what is the top 10 best modems,oos,-1,100,reset_settings,0.39774877
+569,what is the time signature for the castlevania song bloody tears,oos,-1,144,what_song,0.43378028
+570,can you tell me what key frank zappa's keep it greasy is in,oos,-1,80,order,0.08834168
+571,please go to wikipedia and search for articles related to nsa,oos,-1,126,todo_list,0.33258432
+572,can the nsa crack the encryption on my iphone,oos,-1,116,sync_device,0.6412758
+573,does the nsa listen to me,oos,-1,129,transactions,0.18502796
+574,could you pull up the nsa website,oos,-1,126,todo_list,0.12804072
+575,can you see if the octopus eggs have hatched yet,oos,-1,52,how_old_are_you,0.15370573
+576,what do you do if your cat eats an octopus,oos,-1,77,nutrition_info,0.2361676
+577,find out which museum houses the most post modern art in new york state,oos,-1,134,travel_suggestion,0.5598024
+578,look up the top 3 selling post modern artists in the united states,oos,-1,111,shopping_list,0.4402109
+579,create a portrait for me using post modern art,oos,-1,66,maybe,0.064652614
+580,find me examples of post modern art,oos,-1,141,what_are_your_hobbies,0.1177502
+581,find the names of all the rain forests located in south america,oos,-1,140,weather,0.6975137
+582,does cutting down the rain forest really add to global warming,oos,-1,140,weather,0.92860603
+583,what's the current demand for wood from rain forests,oos,-1,115,spending_history,0.10453243
+584,what's the current prevailing interest rate for mortgages in my area,oos,-1,59,interest_rate,0.9821702
+585,how's the real estate market doing this week,oos,-1,102,restaurant_reviews,0.32358155
+586,please list my real estate for sale,oos,-1,129,transactions,0.26972574
+587,make an ad to sell my real estate,oos,-1,111,shopping_list,0.060425095
+588,what's the status of robotic servants from japan,oos,-1,61,international_visa,0.1612719
+589,finish the final touches on my newest robotic creation,oos,-1,15,cancel,0.1398887
+590,can a robot really travel back in time,oos,-1,62,jump_start,0.12413861
+591,program my new robot to bring me snacks,oos,-1,80,order,0.51689076
+592,how long would it take you to die of thirst in the sahara desert,oos,-1,37,distance,0.22602226
+593,can a samurai sword deflect a bullet,oos,-1,62,jump_start,0.13559997
+594,how much for a samurai sword,oos,-1,7,bill_balance,0.23283848
+595,make a list of what materials have been used for spacesuits,oos,-1,56,ingredients_list,0.22197887
+596,what size space suit should you get based on your girth,oos,-1,125,tire_pressure,0.10324336
+597,see if you can purchase a spacesuit online,oos,-1,80,order,0.89151806
+598,compile a folder of paintings of sparta,oos,-1,94,reminder,0.21427795
+599,display history of sparta,oos,-1,46,fun_fact,0.2267025
+600,compile a list of articles pertaining to venture capital funding for me,oos,-1,129,transactions,0.36172348
+601,start a portfolio on venture capital funding for me to look over,oos,-1,129,transactions,0.11711709
+602,how do i get venture capital for my app,oos,-1,3,application_status,0.14429526
+603,what's the latest vc funded company,oos,-1,129,transactions,0.24681255
+604,i'd like to hire a wedding planner and need help finding one,oos,-1,109,schedule_meeting,0.11259817
+605,how to plan for weddings,oos,-1,103,restaurant_suggestion,0.17804226
+606,find out how many whales are currently in monterey bay,oos,-1,38,do_you_have_pets,0.31851634
+607,make a chart of the different types of whales,oos,-1,38,do_you_have_pets,0.54667336
+608,what did my best friend do in the kitchen while we were gone,oos,-1,126,todo_list,0.23065458
+609,what's my boss' home address,oos,-1,147,who_do_you_work_for,0.30995175
+610,what's it like to have parents who actually love you,oos,-1,148,who_made_you,0.15715283
+611,is there any news if my parents survived the crash,oos,-1,148,who_made_you,0.13372141
+612,tell me who gives the best motivational speeches on the web,oos,-1,142,what_can_i_ask_you,0.5302157
+613,find an article on celebrities who made it out of poverty,oos,-1,126,todo_list,0.2179174
+614,send me a motivational quote everyday for the next week,oos,-1,46,fun_fact,0.17423126
+615,who is the hardest working man in hollywood,oos,-1,147,who_do_you_work_for,0.8014636
+616,tell me where i can get more information on getting a job at the post office,oos,-1,147,who_do_you_work_for,0.47618446
+617,pull up the classifieds and read the career section to me,oos,-1,126,todo_list,0.48776042
+618,help me find a new position as a programmer,oos,-1,148,who_made_you,0.13614728
+619,what's the best career search website,oos,-1,126,todo_list,0.46093622
+620,write the next chapter of my biography and let me know when you have finished it,oos,-1,94,reminder,0.1100001
+621,give me a list of the biographies written by nyu professors after 2001,oos,-1,94,reminder,0.22122855
+622,i would like for you to start a biography on me,oos,-1,46,fun_fact,0.26774892
+623,show me all biographies on teddy kennedy,oos,-1,46,fun_fact,0.37644398
+624,find out what supplies i am missing and will need on my upcoming camping trip,oos,-1,64,lost_luggage,0.17274293
+625,what are the camping restrictions at bear island,oos,-1,134,travel_suggestion,0.115415804
+626,find articles that can help me advance my position in my work field,oos,-1,147,who_do_you_work_for,0.25584188
+627,show me what one should do to get ahead in a tech corporation,oos,-1,147,who_do_you_work_for,0.32775655
+628,get me a copy of a book on negotiation in the workplace,oos,-1,142,what_can_i_ask_you,0.29410678
+629,look up ways for me to advance my job placement,oos,-1,53,improve_credit_score,0.28284565
+630,see if there is a recipe to make a casserole without any dairy,oos,-1,92,recipe,0.9341962
+631,tell me in how many different colors i can get dinner plates from pier one imports,oos,-1,80,order,0.20397268
+632,tell me amazon's choice for a set of 4 dinner plates,oos,-1,67,meal_suggestion,0.54828084
+633,find out where i can by melamine dinner plates,oos,-1,103,restaurant_suggestion,0.6717662
+634,find out what the maximum memory size is that i can buy in a dvd,oos,-1,106,rollover_401k,0.13767523
+635,tell me who makes the best dvd's for movie storage,oos,-1,80,order,0.112017415
+636,how many dvds do i currently have on file,oos,-1,94,reminder,0.19426647
+637,give me a listing of all my dvd's,oos,-1,111,shopping_list,0.17093268
+638,look up the conversion rate for the euro to dollar exchange,oos,-1,39,exchange_rate,0.97800225
+639,how do i put a lens that's fallen out back in my glasses,oos,-1,25,change_volume,0.2785997
+640,i need you to order a new pair of eyeglasses for me,oos,-1,80,order,0.9559204
+641,tell me what my current eyeglasses prescription is,oos,-1,82,order_status,0.13972169
+642,show me examples of cute eyeglass frames,oos,-1,142,what_can_i_ask_you,0.23085795
+643,make a list of all sites in the us where spirits have been seen at night,oos,-1,134,travel_suggestion,0.39490083
+644,tell me how to get rid of a spirit that's haunting me,oos,-1,15,cancel,0.15816842
+645,show me how to contact a paranormal spirit,oos,-1,65,make_call,0.104915775
+646,tell me a scary story,oos,-1,46,fun_fact,0.80006814
+647,show me the goals of my local police department in terms of reducing crime,oos,-1,147,who_do_you_work_for,0.08571333
+648,make a list of goals i need to meet in order to write a book,oos,-1,126,todo_list,0.19375534
+649,what is the distance between the goal posts in football,oos,-1,62,jump_start,0.1278135
+650,remind me what my weight loss goals are,oos,-1,124,tire_change,0.14523296
+651,give me a list of tax attorneys that practice in my city,oos,-1,147,who_do_you_work_for,0.43740913
+652,tell me how i can file a pleading in circuit court,oos,-1,73,new_card,0.12561724
+653,give me the number of a traffic attorney near here,oos,-1,128,traffic,0.9261232
+654,what are the top rated local lawyers,oos,-1,147,who_do_you_work_for,0.6389804
+655,find out how many miles the mississippi waterway runs,oos,-1,37,distance,0.6731544
+656,tell me what the longest tributary is in venezuela,oos,-1,36,directions,0.12312701
+657,please book another boat for this weekends trip,oos,-1,17,car_rental,0.40593332
+658,get me a list of universities that provide full scholarships in arizona,oos,-1,0,accept_reservations,0.44664425
+659,tell me where to go to get my son enrolled in public kindergarten,oos,-1,36,directions,0.14463325
+660,"do a job search on monstercom for jobs in the tech field in arlington, va",oos,-1,147,who_do_you_work_for,0.6583067
+661,"i need to find work, help me connect to a local business through linkedin",oos,-1,133,travel_notification,0.1945716
+662,detail a list of possible job openings in the miami public school system,oos,-1,147,who_do_you_work_for,0.63158154
+663,look for a position similar to mine that is open around my area,oos,-1,113,smart_home,0.23370075
+664,find out where one can get involved in discussing local election issues,oos,-1,126,todo_list,0.06701655
+665,give me a list of the top 5 issues people have in this country,oos,-1,126,todo_list,0.47989538
+666,what is the government department that regulates emissions,oos,-1,48,gas_type,0.14486125
+667,what's the highest rated social services non-profit,oos,-1,147,who_do_you_work_for,0.47300947
+668,explain to me the process of evaporation,oos,-1,140,weather,0.12060799
+669,how do i write an iep for a high schooler,oos,-1,114,spelling,0.25383398
+670,tell me how to refinish a wooden desk,oos,-1,113,smart_home,0.3058204
+671,tell me how to make a lesson plan,oos,-1,142,what_can_i_ask_you,0.34798568
+672,tell me where i can get the cheapest tennis balls on the internet,oos,-1,92,recipe,0.19950289
+673,play the current tennis match on the tv in the living room,oos,-1,86,play_music,0.38672063
+674,give me a list of the top 10 tennis players in the world,oos,-1,126,todo_list,0.14259829
+675,make a chart of all the tennis scores from this year,oos,-1,102,restaurant_reviews,0.078643665
+676,find the best prices for toothpaste at any store within a 5 mile radius of my location,oos,-1,80,order,0.28047463
+677,tell me what the best shampoo is for someone with dry scalp,oos,-1,92,recipe,0.35576808
+678,what's the best price on a gray xl ll bean men's parka,oos,-1,80,order,0.45563895
+679,tell me who has the cheapest watch bands on ebay,oos,-1,111,shopping_list,0.46707246
+680,how do i set the time on my tag heuer,oos,-1,122,timer,0.3107209
+681,tell me the steps as to how to begin a career as a journalist,oos,-1,147,who_do_you_work_for,0.44231427
+682,give me prices on a copy of the mla grammar handbook,oos,-1,114,spelling,0.6866652
+683,put words on the paper about what you want,oos,-1,114,spelling,0.21569608
+684,put into words what you want,oos,-1,34,definition,0.288206
+685,what kind of foods are border collies allergic to,oos,-1,77,nutrition_info,0.48985338
+686,find out how i can best clip my dog's nails,oos,-1,78,oil_change_how,0.123042375
+687,what is the lifespan of a border collie,oos,-1,52,how_old_are_you,0.45441282
+688,look up daily dog kennels in my area,oos,-1,103,restaurant_suggestion,0.1691105
+689,give me a list of grocery stores that sell japanese sweet potatoes,oos,-1,111,shopping_list,0.6091308
+690,tell me the price of bananas at whole foods this week,oos,-1,77,nutrition_info,0.21613558
+691,call the grocery store and get their operational hours,oos,-1,2,alarm,0.36091673
+692,call an uber to take me to the closest grocery store,oos,-1,135,uber,0.98358834
+693,show me how many community centers are located within 5 miles of my location,oos,-1,36,directions,0.642786
+694,which houses do not have automatic spot lights in front of their garage,oos,-1,113,smart_home,0.797579
+695,are all the street lamps working on my street,oos,-1,113,smart_home,0.8948587
+696,make a list of all community gardens near me,oos,-1,36,directions,0.2839935
+697,tell me where to send my resume in order to get a job at delta airlines,oos,-1,147,who_do_you_work_for,0.29630023
+698,review my resume for spelling errors,oos,-1,114,spelling,0.90122646
+699,please print out copies of my resume,oos,-1,94,reminder,0.16703533
+700,please spell check my resume,oos,-1,114,spelling,0.88558066
+701,where can i get 100% merino wool t-shirts on the internet,oos,-1,129,transactions,0.13941294
+702,show me all listings on amazon for leather belts for men,oos,-1,111,shopping_list,0.58688754
+703,tell me how many blue ties i own,oos,-1,129,transactions,0.12825377
+704,who is the start of the movie almost famous,oos,-1,144,what_song,0.25478545
+705,search up someone who plays in a movie,oos,-1,86,play_music,0.46518302
+706,search up the cast in the walking dead,oos,-1,144,what_song,0.077496246
+707,tell me about the amusement park,oos,-1,46,fun_fact,0.712693
+708,what's the amusement park like,oos,-1,134,travel_suggestion,0.65250653
+709,take a ride on the ferris wheel,oos,-1,62,jump_start,0.26663566
+710,go on the ferris wheel,oos,-1,62,jump_start,0.13741165
+711,what is the cost of four double a batteries,oos,-1,62,jump_start,0.5006606
+712,instruct a list of all the brands of cereal manufactured by kelloggs,oos,-1,92,recipe,0.25228053
+713,compare prices of malt-o-meal to kelloggs,oos,-1,77,nutrition_info,0.36139187
+714,what kinds of cereal are gluten free,oos,-1,77,nutrition_info,0.30732858
+715,what kinds of cereal are low sugar,oos,-1,55,ingredient_substitution,0.57875425
+716,what is the last time the living room was vacuumed,oos,-1,113,smart_home,0.3652938
+717,search all movies created by disney in the 1980's,oos,-1,46,fun_fact,0.1988053
+718,does disney world close when it storms,oos,-1,140,weather,0.9272712
+719,mickey mouse is a huge part of disney,oos,-1,120,thank_you,0.16095659
+720,what are the hours for disney world,oos,-1,51,how_busy,0.4278669
+721,what time did i get the last text message i received,oos,-1,119,text,0.9342559
+722,please read me the last text message i received,oos,-1,119,text,0.95123863
+723,read my friend's text message,oos,-1,119,text,0.9733224
+724,watch the stories on instagram,oos,-1,46,fun_fact,0.35711387
+725,update my status on instagram,oos,-1,110,share_location,0.16262406
+726,can you check on what it would cost me to upgrade my iphone with t-mobile,oos,-1,62,jump_start,0.101586744
+727,please alert me when my iphone battery falls below 30%,oos,-1,62,jump_start,0.89629734
+728,can you look at when the next iphone is due out,oos,-1,116,sync_device,0.11226595
+729,what type of industries do innovation managers work in,oos,-1,147,who_do_you_work_for,0.61007506
+730,what are the requirements of a lab technician,oos,-1,147,who_do_you_work_for,0.28341612
+731,generate a list of 20 songs that include the word love in the title,oos,-1,144,what_song,0.5997349
+732,create a 500 word letter expressing love,oos,-1,114,spelling,0.58279544
+733,find a couple's therapist who can help me and my wife,oos,-1,147,who_do_you_work_for,0.46588615
+734,what does the average cost of an engagement ring,oos,-1,7,bill_balance,0.32937175
+735,what is popular in fashion right now,oos,-1,111,shopping_list,0.44998637
+736,does denim go with anything,oos,-1,111,shopping_list,0.4889441
+737,accept incoming phone call,oos,-1,65,make_call,0.9338073
+738,deny incoming phone call,oos,-1,65,make_call,0.75271404
+739,what do i wear on my feet when it rains,oos,-1,140,weather,0.77469105
+740,what do i put on my feet,oos,-1,142,what_can_i_ask_you,0.102235414
+741,what are the words to the chorus for this song,oos,-1,144,what_song,0.90947974
+742,display the song lyrics for me,oos,-1,144,what_song,0.8139545
+743,"google ""odell beckham free agency""",oos,-1,58,insurance_change,0.14905912
+744,clear my search history,oos,-1,127,todo_list_update,0.42305803
+745,compare the new life growth in trees when the seasons change,oos,-1,52,how_old_are_you,0.11194462
+746,plant all your flowers just after easter in early april,oos,-1,92,recipe,0.078035034
+747,find a good toy to give a 5 year old boy that costs less than $40,oos,-1,80,order,0.31492382
+748,find out where i can buy a barbie doll for my niece,oos,-1,80,order,0.74182564
+749,look on amazon for the price of a nitendo switch,oos,-1,80,order,0.23135178
+750,what brand was the last advertisement for,oos,-1,129,transactions,0.2120569
+751,how do i skip all of the advertisements,oos,-1,112,shopping_list_update,0.2691707
+752,make a list of decor i would need to have a titanic themed birthday party,oos,-1,80,order,0.20497592
+753,aquire the soundtracks from the movie if i stay and add them to my ipod,oos,-1,136,update_playlist,0.59632444
+754,"i watched ""were the millers"" on netflix last night",oos,-1,46,fun_fact,0.15380298
+755,"can you find ""were the millers"" on hulu",oos,-1,86,play_music,0.5178308
+756,"how many people have held the role of county attorney bearing the family name ""dixon""",oos,-1,24,change_user_name,0.288759
+757,tell me about the candidates running for local office in my area,oos,-1,134,travel_suggestion,0.10556923
+758,find out who is the representative of my district,oos,-1,147,who_do_you_work_for,0.4273733
+759,generate a list of the past 10 judge executives,oos,-1,147,who_do_you_work_for,0.36029354
+760,look up the email address of the local police,oos,-1,110,share_location,0.57373774
+761,how many hits have i done today,oos,-1,115,spending_history,0.15985999
+762,change out the older photos with the newer ones,oos,-1,94,reminder,0.11162786
+763,organize photos by year they were taken,oos,-1,138,vaccines,0.11046961
+764,can you group my photos by location,oos,-1,31,current_location,0.2206126
+765,organize my photos by date please,oos,-1,12,calendar,0.16187057
+766,tell me what my local park's policy is on letting dogs off of leashes,oos,-1,38,do_you_have_pets,0.49262634
+767,look up the operating hours of my local park on weekends,oos,-1,51,how_busy,0.4363987
+768,how many parks are within 20 miles of me,oos,-1,36,directions,0.44900405
+769,check to see if i still have allergy medication,oos,-1,138,vaccines,0.45251808
+770,sign me up for the writing class you told me about 2 days ago,oos,-1,70,meeting_schedule,0.3598207
+771,find articles on essay writing for beginners,oos,-1,126,todo_list,0.19386406
+772,how long should an essay be,oos,-1,91,pto_used,0.09707628
+773,how do you start an essay,oos,-1,142,what_can_i_ask_you,0.25158113
+774,what should you do if your laundry machine is making a high pitched whine,oos,-1,146,whisper_mode,0.23567337
+775,find out who the best appliance repairman is for the downtown area,oos,-1,147,who_do_you_work_for,0.27799726
+776,look up local repair shops that work on vacuum cleaners,oos,-1,108,schedule_maintenance,0.12615348
+777,can i get a sear's appliance repairman,oos,-1,108,schedule_maintenance,0.16056708
+778,find directions to the sunshine car wash from my house,oos,-1,36,directions,0.79469836
+779,can you book me an appointment at a car wash,oos,-1,108,schedule_maintenance,0.50481623
+780,what brush can i use to wash my car that won't scratch it,oos,-1,78,oil_change_how,0.70412546
+781,please clean the car windows,oos,-1,113,smart_home,0.72552407
+782,vacuum out the car,oos,-1,113,smart_home,0.7425064
+783,schedule an appointment with the credit counselor for tuesday,oos,-1,109,schedule_meeting,0.37551254
+784,find a credit mentoring service number for me please,oos,-1,30,credit_score,0.45301053
+785,how much does it cost to get two jackets dry cleaned,oos,-1,115,spending_history,0.12222881
+786,look up articles on the green dry cleaning industry,oos,-1,102,restaurant_reviews,0.2109059
+787,find a cleaner that specializes in suede,oos,-1,108,schedule_maintenance,0.37699082
+788,when should you use a dry cleaner,oos,-1,79,oil_change_when,0.7467328
+789,create emergency phone numbers list,oos,-1,65,make_call,0.63249373
+790,do sets of 25 set-ups each morning til you have completed your goal,oos,-1,100,reset_settings,0.10006833
+791,keep a note of how many miles you walk a day,oos,-1,69,measurement_conversion,0.25609353
+792,how much weight should i lift to get buff,oos,-1,25,change_volume,0.18467546
+793,what's a good stretch to do to limber up,oos,-1,25,change_volume,0.110213146
+794,look up the most requested famous person for quotes,oos,-1,94,reminder,0.14605959
+795,what is the most famous quote on the internet,oos,-1,96,repeat,0.53021026
+796,make a list of the top 100 famous quotes,oos,-1,118,tell_joke,0.20283085
+797,show me the top 10 quotes by mark twain,oos,-1,46,fun_fact,0.17103547
+798,what do you do if you can't stop vomiting,oos,-1,146,whisper_mode,0.14222634
+799,what should i take for a cold,oos,-1,140,weather,0.36198345
+800,"i have too many credit cards, is there any way you can help me organize them",oos,-1,97,replacement_card_duration,0.17037578
+801,find a credit counseling service for me on the web,oos,-1,53,improve_credit_score,0.33106965
+802,explain how to reduce my debt burden,oos,-1,29,credit_limit_change,0.399585
+803,look up the current auto loan rate at chase bank,oos,-1,59,interest_rate,0.91822875
+804,look up student loan offers on google,oos,-1,3,application_status,0.11108848
+805,check current prime mortgage rate,oos,-1,59,interest_rate,0.95685935
+806,what should you do if you can't be bothered to get out of bed,oos,-1,113,smart_home,0.1414845
+807,send me a quote from a motivational speaker twice a day,oos,-1,96,repeat,0.41945222
+808,find me a book on motivational speaking from amazon,oos,-1,142,what_can_i_ask_you,0.34361482
+809,check to see if i need a pass to use the parking garages downtown,oos,-1,128,traffic,0.27366742
+810,can you check to see which parking garages are open downtown,oos,-1,36,directions,0.81478506
+811,how much does it cost to use the parking garage downtown,oos,-1,37,distance,0.35159853
+812,what's a good way of backing out of a parking spot,oos,-1,36,directions,0.61759317
+813,search the web for monthly parking near my house,oos,-1,36,directions,0.49739343
+814,find out where parking is close to the stadium,oos,-1,36,directions,0.82131904
+815,how do i get perfect alignment with the curb,oos,-1,125,tire_pressure,0.26152328
+816,describe to me how i can learn to make small talk,oos,-1,23,change_speed,0.3145725
+817,explain how small talk helps bind groups together,oos,-1,34,definition,0.118067
+818,what do you do all day while i'm at work,oos,-1,141,what_are_your_hobbies,0.7854737
+819,"so, hang out around this house often",oos,-1,134,travel_suggestion,0.45164877
+820,tell me the best way to freshen the smell in my car,oos,-1,78,oil_change_how,0.40117496
+821,where's the closest car wash my car smells,oos,-1,113,smart_home,0.5529794
+822,how much is auto febreeze on amazon,oos,-1,7,bill_balance,0.18552369
+823,find out how to deodorize a car,oos,-1,48,gas_type,0.68118995
+824,see if you can find a good vegetable wash for me,oos,-1,92,recipe,0.24333297
+825,look up website on container gardening,oos,-1,126,todo_list,0.2785687
+826,are we allowed to wash our cars during the drought,oos,-1,140,weather,0.281523
+827,request a refund on the car wax i bought yesterday,oos,-1,129,transactions,0.10394706
+828,i'd like to hire someone to wash my car,oos,-1,108,schedule_maintenance,0.909918
+829,find out what gentlemen are wearing to weddings these days,oos,-1,111,shopping_list,0.39604202
+830,find me articles on appropriate wedding attire,oos,-1,126,todo_list,0.12431413
+831,zip the back of the brides maid dress,oos,-1,80,order,0.48325416
+832,rent the tuxedo the day before,oos,-1,17,car_rental,0.5904589
+833,find available letter writing classes at the local community college,oos,-1,70,meeting_schedule,0.17001654
+834,find me a graphic tutorial on writing longhand,oos,-1,46,fun_fact,0.2716648
+835,order me a book of stamps and envelopes,oos,-1,80,order,0.38906893
+836,start listening to me dictate a letter,oos,-1,96,repeat,0.19914082
+837,"email my boss, tell him i wont be in today",oos,-1,119,text,0.69522077
+838,are the schools closed,oos,-1,0,accept_reservations,0.23358996
+839,let me know what time the patriots game starts,oos,-1,74,next_holiday,0.18884908
+840,tell me how long until the nascar race begins,oos,-1,74,next_holiday,0.44188648
+841,are there any sales on liquor,oos,-1,129,transactions,0.3715126
+842,what shows are on tonight,oos,-1,86,play_music,0.18305695
+843,are there any new job postings in my area in the last hour for jobs on craigslist,oos,-1,126,todo_list,0.31843206
+844,see if there are any employment agencies hiring managers right now,oos,-1,147,who_do_you_work_for,0.9235319
+845,can you tell me what the best places are to look for a job online,oos,-1,134,travel_suggestion,0.3666314
+846,sign me up for the slack employment forum,oos,-1,73,new_card,0.17651333
+847,please replay the last five minutes,oos,-1,122,timer,0.62465715
+848,can you enable subtitles,oos,-1,20,change_accent,0.14523408
+849,consult the gq website to find what men wear to weddings,oos,-1,111,shopping_list,0.40014312
+850,order me a blue pin stripe suit from saville row,oos,-1,80,order,0.8882765
+851,what's in fashion this month,oos,-1,12,calendar,0.2606824
+852,is it too late to wear white,oos,-1,124,tire_change,0.18526712
+853,how many calories does jumping up and down burn,oos,-1,14,calories,0.9411582
+854,how many push-ups do i need to do to get ripped,oos,-1,25,change_volume,0.19731422
+855,fill up my water bottle for the gym,oos,-1,80,order,0.3110651
+856,pick out an excerise outfit for me,oos,-1,80,order,0.16578056
+857,find out how long a cold should last before i call a doctor,oos,-1,140,weather,0.19487667
+858,what should i take for nausea,oos,-1,56,ingredients_list,0.19065666
+859,how do you relieve a hangover,oos,-1,15,cancel,0.2644108
+860,what is a good home remedy for a rash,oos,-1,78,oil_change_how,0.3196139
+861,"i have a rash, what can i use for it",oos,-1,78,oil_change_how,0.10385498
+862,can you order some ointment for me,oos,-1,80,order,0.9676664
+863,how do i get rid of an itchy rash,oos,-1,78,oil_change_how,0.13164982
+864,forward the text i just got from henry to giselle,oos,-1,119,text,0.97450125
+865,please read the text message i just received,oos,-1,119,text,0.96361345
+866,save my text on my laptop hard drive,oos,-1,119,text,0.9462096
+867,what time does my ex-boss leave the office,oos,-1,70,meeting_schedule,0.18019591
+868,how much does gun ammunition cost,oos,-1,72,mpg,0.24290475
+869,restart my newspaper delivery for monday,oos,-1,13,calendar_update,0.60483164
+870,are there any messages,oos,-1,119,text,0.27939796
+871,what's that smell,oos,-1,140,weather,0.12606819
+872,get me a list of the best savings account rates right now,oos,-1,59,interest_rate,0.9317874
+873,is beer legal in this state,oos,-1,57,insurance,0.22092848
+874,get me articles and pics of different types of household bugs for this area,oos,-1,126,todo_list,0.3691026
+875,what should i do if i saw a cockroach in my house,oos,-1,113,smart_home,0.16747355
+876,look up articles on squealing brakes for ford f-150's,oos,-1,48,gas_type,0.21797313
+877,please answer the phone and put it on speaker on the tv,oos,-1,113,smart_home,0.89444053
+878,can you tell me who's calling me,oos,-1,137,user_name,0.8223385
+879,answer the phone,oos,-1,116,sync_device,0.42012015
+880,ignore call,oos,-1,65,make_call,0.6812462
+881,find out what type of wax is needed for a late model ford sedan,oos,-1,48,gas_type,0.83893377
+882,what's the first thing you should do to wash your car,oos,-1,78,oil_change_how,0.6787275
+883,what supplies do i need to clean my car,oos,-1,78,oil_change_how,0.4156748
+884,look up articles on car washing at home,oos,-1,102,restaurant_reviews,0.45113054
+885,how old is the oldest person that is in the guiness book of world records,oos,-1,52,how_old_are_you,0.74463457
+886,how could i get into the guiness book of world records,oos,-1,111,shopping_list,0.10791074
+887,what person is the heaviest ever recorded,oos,-1,144,what_song,0.4901734
+888,who has the longest hair ever,oos,-1,52,how_old_are_you,0.1544188
+889,can you look at what average reviews say about the new windows phone on amazon for me,oos,-1,102,restaurant_reviews,0.95719796
+890,tell me a summary of reviews that oakley frogskins get on amazon,oos,-1,102,restaurant_reviews,0.9326727
+891,make me a list of the top ten reviewed hiking boots on jetcom,oos,-1,102,restaurant_reviews,0.80072594
+892,show me a tabulation of reviews for lcd tv's on amazon,oos,-1,102,restaurant_reviews,0.9616423
+893,can you tell me what happened to han solo in episode 4,oos,-1,126,todo_list,0.08328829
+894,how many movies are in the star wars series,oos,-1,46,fun_fact,0.38843882
+895,how many star wars movies are there,oos,-1,46,fun_fact,0.41284442
+896,who plays han solo,oos,-1,86,play_music,0.61948323
+897,which movie is it that someone says perfectly balanced as all things should be,oos,-1,118,tell_joke,0.17893498
+898,what movie is the line today is our independence day from,oos,-1,12,calendar,0.35650027
+899,what movie is it that says today is a good day to die,oos,-1,134,travel_suggestion,0.14214887
+900,what movie does it's just a flesh wound come from,oos,-1,144,what_song,0.12464351
+901,is michonne wrong for not working with the kingdom to put on the fair,oos,-1,98,report_fraud,0.12182638
+902,which actors have played more than 1 comic book character,oos,-1,86,play_music,0.09183597
+903,what marvel movie did mark ruffalo first appear in,oos,-1,86,play_music,0.106576875
+904,why did negan return to his jail cell,oos,-1,3,application_status,0.038075827
+905,is there more than one occult that a person can join,oos,-1,142,what_can_i_ask_you,0.1532211
+906,can i summon a demon using just an ouija board,oos,-1,62,jump_start,0.11058407
+907,what's the best way to drown a witch,oos,-1,78,oil_change_how,0.2123761
+908,what does it mean to join the occult,oos,-1,34,definition,0.71392703
+909,did madison really bathe in the potomac naked,oos,-1,134,travel_suggestion,0.19724448
+910,can you explain a good risk strategy to me,oos,-1,59,interest_rate,0.07930978
+911,what are the rules for chess,oos,-1,105,roll_dice,0.19708157
+912,fill out the paperwork for tonys new daycare center,oos,-1,3,application_status,0.3789607
+913,i need to find a new babysitter,oos,-1,108,schedule_maintenance,0.06441708
+914,get me a list of divorce attorneys in the new york area,oos,-1,147,who_do_you_work_for,0.23061515
+915,how long does it take to get a divorce finalized,oos,-1,89,pto_request,0.27676994
+916,where can i find the best divorce lawyer,oos,-1,36,directions,0.20547503
+917,make me a map of all earthquake hotspots in the continental us,oos,-1,140,weather,0.635996
+918,how much damage did the last earthquake here do,oos,-1,140,weather,0.42122304
+919,what was the latest tremor on the richter scale,oos,-1,140,weather,0.20207419
+920,get me articles on earthquake preparedness,oos,-1,126,todo_list,0.24607588
+921,what is appropriate to spend on a bouquet of flowers for mother's day,oos,-1,115,spending_history,0.33144403
+922,get me a list of personal conservation tips that i can use around the house,oos,-1,141,what_are_your_hobbies,0.36377105
+923,look up the average temperature changes over the last 30 years for my area,oos,-1,140,weather,0.9472176
+924,is the polar vortex of 2019 apart of global warming,oos,-1,140,weather,0.9468612
+925,what is global warming,oos,-1,140,weather,0.94659346
+926,can you book me a tee time at cantigny at 2 pm on saturday,oos,-1,101,restaurant_reservation,0.8249852
+927,what's the best golf club to use on the lower nine,oos,-1,105,roll_dice,0.09427624
+928,how do i stop my child from setting small animals on fire for amusement,oos,-1,113,smart_home,0.17013074
+929,review chapter 6 with my son and verify his math homework answers,oos,-1,11,calculator,0.44811845
+930,can you look up how i shoot a time lapse video on my iphone camera or is it even possible,oos,-1,146,whisper_mode,0.11858842
+931,how do i turn up the resolution that i am taking pictures in on my camera phone,oos,-1,25,change_volume,0.2705517
+932,print out the photos i took today,oos,-1,126,todo_list,0.16379336
+933,can you find me sheet music for the beatles white album online,oos,-1,86,play_music,0.8042047
+934,find me a good band instructor or two to compare in my area,oos,-1,147,who_do_you_work_for,0.45119166
+935,can i get a starter course for the trumpet,oos,-1,62,jump_start,0.4695742
+936,how many keys does a xylophone have,oos,-1,25,change_volume,0.18642537
+937,how many polar bears are still alive in the arctic,oos,-1,38,do_you_have_pets,0.62877613
+938,are polar bears on the endangered species list,oos,-1,38,do_you_have_pets,0.19738622
+939,what is the life expectancy of a polar bear,oos,-1,52,how_old_are_you,0.65305
+940,can a polar bear live in alabama,oos,-1,38,do_you_have_pets,0.33564088
+941,when will george rr martin publish the next game of thrones book,oos,-1,12,calendar,0.17385617
+942,show me the new york times most popular book list for this week,oos,-1,111,shopping_list,0.2188334
+943,how many books are in piers anthony virtual mode series,oos,-1,46,fun_fact,0.14690192
+944,"order the new book titled ""ghost work""",oos,-1,80,order,0.8639847
+945,please check if god is really living in a small apartment in brussels,oos,-1,10,book_hotel,0.7451082
+946,what did the mesopotamians call the creator of the universe,oos,-1,148,who_made_you,0.8643674
+947,put on an educational program about buddhism,oos,-1,95,reminder_update,0.15718046
+948,what happens if you're skydiving and your parachute doesn't open,oos,-1,125,tire_pressure,0.4277853
+949,research how many deaths has resulted from skydiving,oos,-1,66,maybe,0.10337319
+950,how many people die each year while skydiving,oos,-1,52,how_old_are_you,0.16851364
+951,google the price of skydiving in florida,oos,-1,72,mpg,0.13478576
+952,in what movie did mrs congeniality feature a contestant championing for world peace,oos,-1,102,restaurant_reviews,0.21384841
+953,"has there ever been total world peace, where no nations in the world are at war",oos,-1,68,meaning_of_life,0.13678321
+954,name the leader from tibet that stands firm for world peace,oos,-1,147,who_do_you_work_for,0.4034412
+955,what will it take to achieve world peace,oos,-1,68,meaning_of_life,0.4358337
+956,was einstein right to be scared of spooky action at a distance,oos,-1,66,maybe,0.22778146
+957,what is the nature of the big bang theory,oos,-1,34,definition,0.5496423
+958,how does the etheric body operate,oos,-1,62,jump_start,0.3052284
+959,do we actually have a soul,oos,-1,5,are_you_a_bot,0.603902
+960,where can i find cheap rental skis nearby,oos,-1,17,car_rental,0.707208
+961,check the nanny cam and send the feed to my phone,oos,-1,116,sync_device,0.5407715
+962,how much should i tip on this bill,oos,-1,7,bill_balance,0.9012255
+963,send me live feed of the pre-game prediction show on my phone,oos,-1,12,calendar,0.09853121
+964,what are the scores of other teams in this division,oos,-1,53,improve_credit_score,0.075307906
+965,look up pitcher stats on jake rooney,oos,-1,102,restaurant_reviews,0.3570452
+966,what teams are playing right now,oos,-1,148,who_made_you,0.14828917
+967,is it too late to upgrade to first class,oos,-1,51,how_busy,0.06393961
+968,"according to my fitness tracker, how many push ups have i done today",oos,-1,115,spending_history,0.13592476
+969,renew gym membership,oos,-1,16,cancel_reservation,0.0981375
+970,what's my budget for today's shopping trip,oos,-1,115,spending_history,0.7275606
+971,can you find my car in the parking lot,oos,-1,108,schedule_maintenance,0.2849766
+972,what's the best hand to have in texas hold em,oos,-1,134,travel_suggestion,0.07328872
+973,is gambling legal in my state,oos,-1,60,international_fees,0.2019077
+974,fold my hand,oos,-1,25,change_volume,0.19712064
+975,what time did i put in my first load of laundry,oos,-1,91,pto_used,0.15506051
+976,how much time is left on my laundry,oos,-1,27,cook_time,0.14272435
+977,report outage to my electric provider,oos,-1,98,report_fraud,0.14186946
+978,power up my generator,oos,-1,113,smart_home,0.65566486
+979,call up instructables website and find article on bike assembly,oos,-1,126,todo_list,0.30732235
+980,find schematics for ikea desk assembly,oos,-1,142,what_can_i_ask_you,0.18055543
+981,search information on how to apply foundation,oos,-1,73,new_card,0.6471071
+982,find instructions on how to play taboo,oos,-1,86,play_music,0.88022035
+983,what casino game has the best odds,oos,-1,105,roll_dice,0.5340508
+984,tell me how much energy i have consumed so far this year,oos,-1,115,spending_history,0.87889653
+985,give me an energy usage breakdown for march,oos,-1,72,mpg,0.817097
+986,how many kilowatts have i used this month,oos,-1,72,mpg,0.41841516
+987,what's my current electric bill,oos,-1,7,bill_balance,0.90283495
+988,can you locate the television remote,oos,-1,113,smart_home,0.91086537
+989,where did i last place my remote,oos,-1,31,current_location,0.1437987
+990,do you know where the remote is,oos,-1,31,current_location,0.41442263
+991,have you seen the remote,oos,-1,113,smart_home,0.6645298
+992,please ping the rfid in my wallet and tell me where it's at right now,oos,-1,32,damaged_card,0.40407965
+993,can you detect where i placed my wallet,oos,-1,99,report_lost_card,0.5799521
+994,give me my wallet location,oos,-1,99,report_lost_card,0.3198831
+995,find my wallet,oos,-1,99,report_lost_card,0.34698448
+996,can you give me the gps location of harvey,oos,-1,110,share_location,0.7725007
+997,where's my buddy steve right this second,oos,-1,110,share_location,0.6728663
+998,locate jenny at her present position,oos,-1,110,share_location,0.755674
+999,let me know where jim is right now,oos,-1,110,share_location,0.95076174

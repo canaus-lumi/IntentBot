@@ -1,0 +1,47 @@
+# Trained models and downloaded checkpoints (never commit)
+/local_models/
+**/checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.bin
+# Keep the original CLINC150 data, encoded arrays and evaluation probabilities
+# as licensed reproducibility artifacts. Do not commit other private data.
+/private_data/
+# Environments / caches
+.venv*/
+venv*/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.DS_Store
+Thumbs.db
+# Archives / local temporary files
+*.zip
+*.rar
+*.7z
+*.tmp
+*.log
+# Secrets and personal course materials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+*VeriGuide*
+*veriguide*
+*Project_Report*
+*Group*Report*
+/Report_Materials/

@@ -1,0 +1,12 @@
+torch
+transformers
+scikit-learn
+pandas
+numpy
+psutil
+joblib
+threadpoolctl
+safetensors
+nbformat
+nbclient
+ipykernel

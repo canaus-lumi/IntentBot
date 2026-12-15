@@ -1,0 +1,288 @@
+{
+  "baseline": {
+    "correct": [
+      {
+        "source_index": 0,
+        "text": "how would you say fly in italian",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.8078069460999892
+      },
+      {
+        "source_index": 1,
+        "text": "what's the spanish word for pasta",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.10986534324093365
+      },
+      {
+        "source_index": 2,
+        "text": "how would they say butter in zambia",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.8314173514983193
+      },
+      {
+        "source_index": 3,
+        "text": "how do you say fast in spanish",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.9714384008594372
+      },
+      {
+        "source_index": 5,
+        "text": "how does one say wonderful in german",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.30735617138642846
+      }
+    ],
+    "high_confidence_errors": [
+      {
+        "source_index": 2721,
+        "text": "who employs you",
+        "intent": "who_do_you_work_for",
+        "label_id": 147,
+        "predicted_id": 148,
+        "predicted_intent": "who_made_you",
+        "confidence": 0.98112244175824
+      },
+      {
+        "source_index": 2718,
+        "text": "who controls you",
+        "intent": "who_do_you_work_for",
+        "label_id": 147,
+        "predicted_id": 148,
+        "predicted_intent": "who_made_you",
+        "confidence": 0.98112244175824
+      },
+      {
+        "source_index": 988,
+        "text": "what time is it in phoenix",
+        "intent": "timezone",
+        "label_id": 123,
+        "predicted_id": 121,
+        "predicted_intent": "time",
+        "confidence": 0.9615879241876897
+      },
+      {
+        "source_index": 2907,
+        "text": "thanks for your help, goodbye!",
+        "intent": "goodbye",
+        "label_id": 49,
+        "predicted_id": 120,
+        "predicted_intent": "thank_you",
+        "confidence": 0.9405251206653356
+      },
+      {
+        "source_index": 3663,
+        "text": "what's the apr on my savings account",
+        "intent": "interest_rate",
+        "label_id": 59,
+        "predicted_id": 4,
+        "predicted_intent": "apr",
+        "confidence": 0.9225467535504787
+      }
+    ],
+    "oos_false_accepts": [
+      {
+        "source_index": 880,
+        "text": "ignore call",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 65,
+        "predicted_intent": "make_call",
+        "confidence": 0.9997565832221579
+      },
+      {
+        "source_index": 738,
+        "text": "deny incoming phone call",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 65,
+        "predicted_intent": "make_call",
+        "confidence": 0.9968849881581813
+      },
+      {
+        "source_index": 49,
+        "text": "read text",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 119,
+        "predicted_intent": "text",
+        "confidence": 0.9887979500051022
+      },
+      {
+        "source_index": 737,
+        "text": "accept incoming phone call",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 65,
+        "predicted_intent": "make_call",
+        "confidence": 0.9798599267143552
+      },
+      {
+        "source_index": 925,
+        "text": "what is global warming",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 11,
+        "predicted_intent": "calculator",
+        "confidence": 0.9742779011866527
+      }
+    ]
+  },
+  "distilbert": {
+    "correct": [
+      {
+        "source_index": 0,
+        "text": "how would you say fly in italian",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.9679297804832458
+      },
+      {
+        "source_index": 1,
+        "text": "what's the spanish word for pasta",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.9121662974357605
+      },
+      {
+        "source_index": 2,
+        "text": "how would they say butter in zambia",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.8836598992347717
+      },
+      {
+        "source_index": 3,
+        "text": "how do you say fast in spanish",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.7881083488464355
+      },
+      {
+        "source_index": 4,
+        "text": "what's the word for trees in norway",
+        "intent": "translate",
+        "label_id": 131,
+        "predicted_id": 131,
+        "predicted_intent": "translate",
+        "confidence": 0.533658504486084
+      }
+    ],
+    "high_confidence_errors": [
+      {
+        "source_index": 988,
+        "text": "what time is it in phoenix",
+        "intent": "timezone",
+        "label_id": 123,
+        "predicted_id": 121,
+        "predicted_intent": "time",
+        "confidence": 0.9805492758750916
+      },
+      {
+        "source_index": 53,
+        "text": "repeat what the weather will be like",
+        "intent": "transfer",
+        "label_id": 130,
+        "predicted_id": 140,
+        "predicted_intent": "weather",
+        "confidence": 0.9762040376663208
+      },
+      {
+        "source_index": 4381,
+        "text": "place my order alexa",
+        "intent": "order",
+        "label_id": 80,
+        "predicted_id": 82,
+        "predicted_intent": "order_status",
+        "confidence": 0.9735143780708313
+      },
+      {
+        "source_index": 742,
+        "text": "are there any open reservations at outback tonight",
+        "intent": "restaurant_reservation",
+        "label_id": 101,
+        "predicted_id": 0,
+        "predicted_intent": "accept_reservations",
+        "confidence": 0.9712585806846619
+      },
+      {
+        "source_index": 1708,
+        "text": "on tuesday you are supposed to have a meeting",
+        "intent": "calendar",
+        "label_id": 12,
+        "predicted_id": 109,
+        "predicted_intent": "schedule_meeting",
+        "confidence": 0.9708490967750549
+      }
+    ],
+    "oos_false_accepts": [
+      {
+        "source_index": 692,
+        "text": "call an uber to take me to the closest grocery store",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 135,
+        "predicted_intent": "uber",
+        "confidence": 0.9835883378982544
+      },
+      {
+        "source_index": 584,
+        "text": "what's the current prevailing interest rate for mortgages in my area",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 59,
+        "predicted_intent": "interest_rate",
+        "confidence": 0.9821702241897583
+      },
+      {
+        "source_index": 517,
+        "text": "give me the weather forecast for today",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 140,
+        "predicted_intent": "weather",
+        "confidence": 0.978423535823822
+      },
+      {
+        "source_index": 638,
+        "text": "look up the conversion rate for the euro to dollar exchange",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 39,
+        "predicted_intent": "exchange_rate",
+        "confidence": 0.9780022501945496
+      },
+      {
+        "source_index": 864,
+        "text": "forward the text i just got from henry to giselle",
+        "intent": "oos",
+        "label_id": -1,
+        "predicted_id": 119,
+        "predicted_intent": "text",
+        "confidence": 0.9745012521743774
+      }
+    ]
+  }
+}

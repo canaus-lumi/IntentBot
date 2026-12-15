@@ -1,0 +1,66 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "selected_C": 4.0,
+  "vectorizer_fit_seconds": 0.0972767909988761,
+  "selected_model_fit_seconds": 7.289052000269294,
+  "total_training_search_seconds": 11.639713792130351,
+  "trials": [
+    {
+      "C": 1.0,
+      "fit_seconds": 4.253385000862181,
+      "iterations": [
+        21
+      ],
+      "warnings": [
+        "'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default."
+      ],
+      "accuracy": 0.8833333333333333,
+      "macro_precision": 0.8948896867102708,
+      "macro_recall": 0.8833333333333333,
+      "macro_f1": 0.8826340782395512
+    },
+    {
+      "C": 4.0,
+      "fit_seconds": 7.289052000269294,
+      "iterations": [
+        35
+      ],
+      "warnings": [
+        "'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default."
+      ],
+      "accuracy": 0.9016666666666666,
+      "macro_precision": 0.9100979643414767,
+      "macro_recall": 0.9016666666666666,
+      "macro_f1": 0.901634886058395
+    }
+  ],
+  "evaluation": {
+    "val": {
+      "metrics": {
+        "accuracy": 0.9016666666666666,
+        "macro_precision": 0.9100979643414767,
+        "macro_recall": 0.9016666666666666,
+        "macro_f1": 0.901634886058395
+      },
+      "inference_seconds": 0.013466749340295792
+    },
+    "test": {
+      "metrics": {
+        "accuracy": 0.9062222222222223,
+        "macro_precision": 0.9106533654758061,
+        "macro_recall": 0.9062222222222223,
+        "macro_f1": 0.9056092504410594
+      },
+      "inference_seconds": 0.021730749867856503
+    },
+    "oos_val": {
+      "metrics": null,
+      "inference_seconds": 0.0011873329058289528
+    },
+    "oos_test": {
+      "metrics": null,
+      "inference_seconds": 0.006144165992736816
+    }
+  },
+  "model_bytes": 37756175
+}

@@ -1,0 +1,16 @@
+{
+  "model_id": "distilbert/distilbert-base-uncased",
+  "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "device": "mps",
+  "seed": 42,
+  "num_labels": 150,
+  "max_length": 64,
+  "batch_size": 16,
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "loss": "CrossEntropyLoss",
+  "smoke": false,
+  "source": "local_models/pretrained"
+}

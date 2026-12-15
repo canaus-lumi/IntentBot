@@ -1,0 +1,6 @@
+source_index,text,intent,label_id,predicted_id,predicted_intent,confidence
+988,what time is it in phoenix,timezone,123,121,time,0.9805492758750916
+53,repeat what the weather will be like,transfer,130,140,weather,0.9762040376663208
+4381,place my order alexa,order,80,82,order_status,0.9735143780708313
+742,are there any open reservations at outback tonight,restaurant_reservation,101,0,accept_reservations,0.9712585806846619
+1708,on tuesday you are supposed to have a meeting,calendar,12,109,schedule_meeting,0.9708490967750549

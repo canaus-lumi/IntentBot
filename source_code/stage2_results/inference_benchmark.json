@@ -1,0 +1,41 @@
+{
+  "protocol": "CPU, 4 threads, batch 16, raw text through probabilities, 4500 official test rows, one 16-row warmup, 3 repeats; excludes disk loading",
+  "environment": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "machine": "arm64",
+    "python": "3.14.6",
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "5.27.1",
+      "scikit-learn": "1.10.0",
+      "pandas": "3.1.2",
+      "numpy": "2.5.5"
+    },
+    "memory_total": 17179869184,
+    "memory_available": 4635803648,
+    "cuda": false,
+    "mps_built": true,
+    "mps_available": false
+  },
+  "results": {
+    "baseline": {
+      "seconds": [
+        0.06443720869719982,
+        0.06183150038123131,
+        0.05854695849120617
+      ],
+      "median_seconds": 0.06183150038123131,
+      "milliseconds_per_sample": 0.013740333418051401
+    },
+    "distilbert": {
+      "seconds": [
+        19.685809374786913,
+        19.352384666912258,
+        19.523625334724784
+      ],
+      "median_seconds": 19.523625334724784,
+      "milliseconds_per_sample": 4.3385834077166185
+    }
+  }
+}

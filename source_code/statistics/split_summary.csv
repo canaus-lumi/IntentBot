@@ -1,0 +1,7 @@
+split,samples,intents
+oos_test,1000,1
+oos_train,100,1
+oos_val,100,1
+test,4500,150
+train,15000,150
+val,3000,150

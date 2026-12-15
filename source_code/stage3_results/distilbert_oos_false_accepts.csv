@@ -1,0 +1,6 @@
+source_index,text,intent,label_id,predicted_id,predicted_intent,confidence
+692,call an uber to take me to the closest grocery store,oos,-1,135,uber,0.9835883378982544
+584,what's the current prevailing interest rate for mortgages in my area,oos,-1,59,interest_rate,0.9821702241897583
+517,give me the weather forecast for today,oos,-1,140,weather,0.978423535823822
+638,look up the conversion rate for the euro to dollar exchange,oos,-1,39,exchange_rate,0.9780022501945496
+864,forward the text i just got from henry to giselle,oos,-1,119,text,0.9745012521743774

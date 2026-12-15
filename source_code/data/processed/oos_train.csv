@@ -1,0 +1,101 @@
+split,source_index,text,intent,is_oos,word_count,character_count,label_id,token_count
+oos_train,0,how much is an overdraft fee for bank,oos,True,8,37,-1,12
+oos_train,1,why are exponents preformed before multiplication in the order of operations,oos,True,11,76,-1,16
+oos_train,2,what size wipers does this car take,oos,True,7,35,-1,10
+oos_train,3,where is the dipstick,oos,True,4,21,-1,7
+oos_train,4,how much is 1 share of aapl,oos,True,7,27,-1,10
+oos_train,5,how is glue made,oos,True,4,16,-1,6
+oos_train,6,any headlines from my area,oos,True,5,26,-1,7
+oos_train,7,what is the largest state in the us,oos,True,8,35,-1,10
+oos_train,8,what is the current market trend,oos,True,6,32,-1,8
+oos_train,9,what is the most popular airline,oos,True,6,32,-1,8
+oos_train,10,what is the formula for the circumference of a circle,oos,True,10,53,-1,15
+oos_train,11,what are some ways to reduce spending,oos,True,7,37,-1,9
+oos_train,12,what time does the louvre open,oos,True,6,30,-1,8
+oos_train,13,are there any local stations covering the moral march in raleigh in februaryu,oos,True,13,77,-1,16
+oos_train,14,how many planets have we discovered,oos,True,6,35,-1,8
+oos_train,15,how do i change my billing address,oos,True,7,34,-1,9
+oos_train,16,how do i open an online line of credit,oos,True,9,38,-1,11
+oos_train,17,how do i remove a coffee blemish,oos,True,7,32,-1,11
+oos_train,18,how expensive is an apple share,oos,True,6,31,-1,8
+oos_train,19,where can i find the cruise control on my kia sportage 2010,oos,True,12,59,-1,15
+oos_train,20,how many sides are in a hexagon,oos,True,7,31,-1,11
+oos_train,21,how fast does an airplane travel,oos,True,6,32,-1,8
+oos_train,22,is it worth investing in target,oos,True,6,31,-1,8
+oos_train,23,i need to speak to customer service regarding my flight,oos,True,10,55,-1,12
+oos_train,24,how long do wire transfers take,oos,True,6,31,-1,8
+oos_train,25,what are some deals on amazon,oos,True,6,29,-1,8
+oos_train,26,what city is the super bowl,oos,True,6,27,-1,8
+oos_train,27,what trees change color in autumn,oos,True,6,33,-1,8
+oos_train,28,do people prefer summer over fall,oos,True,6,33,-1,8
+oos_train,29,how long is winter,oos,True,4,18,-1,6
+oos_train,30,what were some of ben franklin's notable accomplishments,oos,True,8,56,-1,12
+oos_train,31,where was john denver born,oos,True,5,26,-1,7
+oos_train,32,where did abraham lincoln live,oos,True,5,30,-1,7
+oos_train,33,when was kobe bryant born,oos,True,5,25,-1,7
+oos_train,34,who's toledo's starting point guard for the next game,oos,True,9,53,-1,15
+oos_train,35,how many players are on the chicago bulls,oos,True,8,41,-1,10
+oos_train,36,who is the coach of the chicago bulls,oos,True,8,37,-1,10
+oos_train,37,when do the utah jazz play next,oos,True,7,31,-1,9
+oos_train,38,what other nations were involved in the chinese trade war,oos,True,10,57,-1,12
+oos_train,39,what years has korea been at war,oos,True,7,32,-1,9
+oos_train,40,when was the theory of evolution first considered,oos,True,8,49,-1,10
+oos_train,41,who formulated the theory of relativity,oos,True,6,39,-1,8
+oos_train,42,what stage of evolution am i,oos,True,6,28,-1,8
+oos_train,43,what other personality type is most compatible with infjs,oos,True,9,57,-1,13
+oos_train,44,what does my personality mean,oos,True,5,29,-1,7
+oos_train,45,what's the most dominant scale in bluegrass,oos,True,7,43,-1,11
+oos_train,46,what year was saxaphone first played,oos,True,6,36,-1,10
+oos_train,47,which piano is best for classical,oos,True,6,33,-1,8
+oos_train,48,is k-12 education required outside of the united states,oos,True,9,55,-1,13
+oos_train,49,what are the benefits of completing college,oos,True,7,43,-1,9
+oos_train,50,are you able to answer algebra equations,oos,True,7,40,-1,9
+oos_train,51,can you help me study for a history exam,oos,True,9,40,-1,11
+oos_train,52,how many points per game is lebron james averaging this season,oos,True,11,62,-1,14
+oos_train,53,what team does eli mannign play for,oos,True,7,35,-1,10
+oos_train,54,get me dwight howard shooting average,oos,True,6,37,-1,8
+oos_train,55,can you list me tiger wood's stats,oos,True,7,34,-1,11
+oos_train,56,what's the runtime of all the lord of the rings movies combined,oos,True,12,63,-1,17
+oos_train,57,which character is the most famous from titanic,oos,True,8,47,-1,10
+oos_train,58,how many oscars did star wars films win,oos,True,8,39,-1,11
+oos_train,59,what year was shawshank redemption released,oos,True,6,43,-1,10
+oos_train,60,which marvel character has appeared in the most movies,oos,True,9,54,-1,11
+oos_train,61,when's the next movie starring thor set to come out,oos,True,10,51,-1,14
+oos_train,62,who was the first capcom character,oos,True,6,34,-1,8
+oos_train,63,are any justice league movies coming out,oos,True,7,40,-1,9
+oos_train,64,can you tell me something about the nfl,oos,True,8,39,-1,10
+oos_train,65,please explain the catch rule to me,oos,True,7,35,-1,9
+oos_train,66,is there overtime in college football,oos,True,6,37,-1,8
+oos_train,67,when did the mls start,oos,True,5,22,-1,7
+oos_train,68,what's the best price on super smash bros ultimate right now,oos,True,11,60,-1,15
+oos_train,69,what is the highest earning game on atari,oos,True,8,41,-1,10
+oos_train,70,when is the next nintendo direct,oos,True,6,32,-1,8
+oos_train,71,when was nintendo created,oos,True,4,25,-1,6
+oos_train,72,please find the capital of pakistan and its population,oos,True,9,54,-1,11
+oos_train,73,how many people live in taiwan,oos,True,6,30,-1,8
+oos_train,74,what are some of picasso's most famous works,oos,True,8,44,-1,12
+oos_train,75,what are van gogh's best pieces,oos,True,6,31,-1,10
+oos_train,76,where can i see art,oos,True,5,19,-1,7
+oos_train,77,when did camus die,oos,True,4,18,-1,7
+oos_train,78,how much money does radiohead earn a year,oos,True,8,41,-1,11
+oos_train,79,who is radiohead,oos,True,3,16,-1,6
+oos_train,80,what's the biggest saas marketing company in the united states,oos,True,10,62,-1,15
+oos_train,81,how do i start my own marketing firm,oos,True,8,36,-1,10
+oos_train,82,how can i get involved in restaurant marketing,oos,True,8,46,-1,10
+oos_train,83,what is saas marketing,oos,True,4,22,-1,7
+oos_train,84,what do you call someone who was born in segovia,oos,True,10,48,-1,14
+oos_train,85,what is rhineland,oos,True,3,17,-1,5
+oos_train,86,who is the scariest character in start trek,oos,True,8,43,-1,11
+oos_train,87,who is the current captain of this ship,oos,True,8,39,-1,10
+oos_train,88,what year was star trek released,oos,True,6,32,-1,8
+oos_train,89,when was toyota created,oos,True,4,23,-1,6
+oos_train,90,who are some notable alumni of ucsd,oos,True,7,35,-1,10
+oos_train,91,what is the next football game,oos,True,6,30,-1,8
+oos_train,92,how many students attend ucsb,oos,True,5,29,-1,8
+oos_train,93,when do classes start,oos,True,4,21,-1,6
+oos_train,94,how can i become an aerospace engineer,oos,True,7,38,-1,9
+oos_train,95,what percentage of species display cold blooded traits,oos,True,8,54,-1,10
+oos_train,96,what does it mean to be an alpha male,oos,True,9,37,-1,11
+oos_train,97,what animals have alpha males,oos,True,5,29,-1,7
+oos_train,98,why do males want to be alpha,oos,True,7,29,-1,9
+oos_train,99,what's the average battery life of an android phone,oos,True,9,51,-1,13

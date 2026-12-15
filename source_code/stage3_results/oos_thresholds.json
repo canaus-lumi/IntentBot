@@ -1,0 +1,34 @@
+{
+  "method": "maximum_class_probability",
+  "reject_rule": "confidence < threshold",
+  "accept_rule": "confidence >= threshold",
+  "selection_splits": [
+    "val",
+    "oos_val"
+  ],
+  "selection_metric": "binary_balanced_accuracy",
+  "grid_step": 0.001,
+  "tie_break": "smallest_threshold",
+  "models": {
+    "baseline": {
+      "threshold": 0.269,
+      "model_path": "local_models/baseline",
+      "label2id": "local_models/baseline/label2id.json",
+      "id2label": "local_models/baseline/id2label.json",
+      "tokenizer_path": null,
+      "classifier_file": "classifier.joblib",
+      "vectorizer_file": "tfidf.joblib",
+      "max_length": null
+    },
+    "distilbert": {
+      "threshold": 0.844,
+      "model_path": "local_models/distilbert",
+      "label2id": "local_models/distilbert/label2id.json",
+      "id2label": "local_models/distilbert/id2label.json",
+      "tokenizer_path": "local_models/distilbert",
+      "classifier_file": "model.safetensors",
+      "vectorizer_file": null,
+      "max_length": 64
+    }
+  }
+}

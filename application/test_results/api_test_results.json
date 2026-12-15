@@ -1,0 +1,629 @@
+[
+  {
+    "case": "known",
+    "http_status": 200,
+    "response": {
+      "input_text": "Hello, how are you?",
+      "model": "distilbert",
+      "predicted_intent": "greeting",
+      "top3": [
+        {
+          "intent": "greeting",
+          "probability": 0.9724685549736023
+        },
+        {
+          "intent": "goodbye",
+          "probability": 0.004057116340845823
+        },
+        {
+          "intent": "where_are_you_from",
+          "probability": 0.0014856165507808328
+        }
+      ],
+      "confidence": 0.9724685549736023,
+      "threshold": 0.844,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "Hello! I am IntentBot. How can I help you today?",
+      "inference_ms": 816.1014169454575,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "paraphrase",
+    "http_status": 200,
+    "response": {
+      "input_text": "Hi there",
+      "model": "distilbert",
+      "predicted_intent": "greeting",
+      "top3": [
+        {
+          "intent": "greeting",
+          "probability": 0.9676872491836548
+        },
+        {
+          "intent": "goodbye",
+          "probability": 0.009310773573815823
+        },
+        {
+          "intent": "thank_you",
+          "probability": 0.0016721355495974422
+        }
+      ],
+      "confidence": 0.9676872491836548,
+      "threshold": 0.844,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "Hello! I am IntentBot. How can I help you today?",
+      "inference_ms": 19.35629267245531,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "low_confidence",
+    "http_status": 200,
+    "response": {
+      "input_text": "zxqv blorp 9283",
+      "model": "distilbert",
+      "predicted_intent": "calculator",
+      "top3": [
+        {
+          "intent": "calculator",
+          "probability": 0.4029213488101959
+        },
+        {
+          "intent": "w2",
+          "probability": 0.39158326387405396
+        },
+        {
+          "intent": "reset_settings",
+          "probability": 0.01957160048186779
+        }
+      ],
+      "confidence": 0.4029213488101959,
+      "threshold": 0.844,
+      "status": "Rejected",
+      "accepted": false,
+      "reply": "Sorry, I am not confident enough to process this request. Could you please rephrase it?",
+      "inference_ms": 17.90745835751295,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "unknown",
+    "http_status": 200,
+    "response": {
+      "input_text": "Explain quantum entanglement",
+      "model": "distilbert",
+      "predicted_intent": "definition",
+      "top3": [
+        {
+          "intent": "definition",
+          "probability": 0.4876452386379242
+        },
+        {
+          "intent": "calculator",
+          "probability": 0.06383175402879715
+        },
+        {
+          "intent": "maybe",
+          "probability": 0.042160119861364365
+        }
+      ],
+      "confidence": 0.4876452386379242,
+      "threshold": 0.844,
+      "status": "Rejected",
+      "accepted": false,
+      "reply": "Sorry, I am not confident enough to process this request. Could you please rephrase it?",
+      "inference_ms": 20.38854267448187,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "high_confidence_error",
+    "http_status": 200,
+    "response": {
+      "input_text": "what time is it in phoenix",
+      "model": "distilbert",
+      "predicted_intent": "time",
+      "top3": [
+        {
+          "intent": "time",
+          "probability": 0.980549156665802
+        },
+        {
+          "intent": "timezone",
+          "probability": 0.003599446499720216
+        },
+        {
+          "intent": "date",
+          "probability": 0.0026728606317192316
+        }
+      ],
+      "confidence": 0.980549156665802,
+      "threshold": 0.844,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "I recognized the 'time' intent, but this service is not implemented in this demonstration. No action has been performed.",
+      "inference_ms": 20.372499711811543,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "oos_false_accept",
+    "http_status": 200,
+    "response": {
+      "input_text": "give me the weather forecast for today",
+      "model": "distilbert",
+      "predicted_intent": "weather",
+      "top3": [
+        {
+          "intent": "weather",
+          "probability": 0.9784234166145325
+        },
+        {
+          "intent": "traffic",
+          "probability": 0.0023132923524826765
+        },
+        {
+          "intent": "maybe",
+          "probability": 0.0015552735421806574
+        }
+      ],
+      "confidence": 0.9784234166145325,
+      "threshold": 0.844,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "I recognized a weather request. Live weather lookup is not connected in this demo.",
+      "inference_ms": 19.242375157773495,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "long_valid",
+    "http_status": 200,
+    "response": {
+      "input_text": "hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello ",
+      "model": "distilbert",
+      "predicted_intent": "greeting",
+      "top3": [
+        {
+          "intent": "greeting",
+          "probability": 0.9128810167312622
+        },
+        {
+          "intent": "goodbye",
+          "probability": 0.031072039157152176
+        },
+        {
+          "intent": "thank_you",
+          "probability": 0.0040008085779845715
+        }
+      ],
+      "confidence": 0.9128810167312622,
+      "threshold": 0.844,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "Hello! I am IntentBot. How can I help you today?",
+      "inference_ms": 18.716666847467422,
+      "device": "cpu",
+      "truncated": true
+    }
+  },
+  {
+    "case": "known",
+    "http_status": 200,
+    "response": {
+      "input_text": "Hello, how are you?",
+      "model": "baseline",
+      "predicted_intent": "greeting",
+      "top3": [
+        {
+          "intent": "greeting",
+          "probability": 0.9495701279070787
+        },
+        {
+          "intent": "are_you_a_bot",
+          "probability": 0.00805884037121435
+        },
+        {
+          "intent": "how_old_are_you",
+          "probability": 0.002796630484003893
+        }
+      ],
+      "confidence": 0.9495701279070787,
+      "threshold": 0.269,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "Hello! I am IntentBot. How can I help you today?",
+      "inference_ms": 8.476125076413155,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "paraphrase",
+    "http_status": 200,
+    "response": {
+      "input_text": "Hi there",
+      "model": "baseline",
+      "predicted_intent": "greeting",
+      "top3": [
+        {
+          "intent": "greeting",
+          "probability": 0.646162383373442
+        },
+        {
+          "intent": "change_user_name",
+          "probability": 0.006842886177867775
+        },
+        {
+          "intent": "travel_suggestion",
+          "probability": 0.0065414768917310805
+        }
+      ],
+      "confidence": 0.646162383373442,
+      "threshold": 0.269,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "Hello! I am IntentBot. How can I help you today?",
+      "inference_ms": 0.575583428144455,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "low_confidence",
+    "http_status": 200,
+    "response": {
+      "input_text": "zxqv blorp 9283",
+      "model": "baseline",
+      "predicted_intent": "maybe",
+      "top3": [
+        {
+          "intent": "maybe",
+          "probability": 0.01995611499426205
+        },
+        {
+          "intent": "cancel",
+          "probability": 0.018875488926353174
+        },
+        {
+          "intent": "goodbye",
+          "probability": 0.018507765849415075
+        }
+      ],
+      "confidence": 0.01995611499426205,
+      "threshold": 0.269,
+      "status": "Rejected",
+      "accepted": false,
+      "reply": "Sorry, I am not confident enough to process this request. Could you please rephrase it?",
+      "inference_ms": 0.4026666283607483,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "unknown",
+    "http_status": 200,
+    "response": {
+      "input_text": "Explain quantum entanglement",
+      "model": "baseline",
+      "predicted_intent": "maybe",
+      "top3": [
+        {
+          "intent": "maybe",
+          "probability": 0.019211284949702378
+        },
+        {
+          "intent": "cancel",
+          "probability": 0.01798896956374608
+        },
+        {
+          "intent": "goodbye",
+          "probability": 0.017782333784979967
+        }
+      ],
+      "confidence": 0.019211284949702378,
+      "threshold": 0.269,
+      "status": "Rejected",
+      "accepted": false,
+      "reply": "Sorry, I am not confident enough to process this request. Could you please rephrase it?",
+      "inference_ms": 0.49079209566116333,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "high_confidence_error",
+    "http_status": 200,
+    "response": {
+      "input_text": "what time is it in phoenix",
+      "model": "baseline",
+      "predicted_intent": "time",
+      "top3": [
+        {
+          "intent": "time",
+          "probability": 0.9615879241876897
+        },
+        {
+          "intent": "distance",
+          "probability": 0.0033017881814587265
+        },
+        {
+          "intent": "weather",
+          "probability": 0.002444141461322245
+        }
+      ],
+      "confidence": 0.9615879241876897,
+      "threshold": 0.269,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "I recognized the 'time' intent, but this service is not implemented in this demonstration. No action has been performed.",
+      "inference_ms": 0.5398327484726906,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "oos_false_accept",
+    "http_status": 200,
+    "response": {
+      "input_text": "give me the weather forecast for today",
+      "model": "baseline",
+      "predicted_intent": "weather",
+      "top3": [
+        {
+          "intent": "weather",
+          "probability": 0.9645349658555431
+        },
+        {
+          "intent": "meeting_schedule",
+          "probability": 0.004023853345727957
+        },
+        {
+          "intent": "date",
+          "probability": 0.0011399349857004902
+        }
+      ],
+      "confidence": 0.9645349658555431,
+      "threshold": 0.269,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "I recognized a weather request. Live weather lookup is not connected in this demo.",
+      "inference_ms": 0.5211662501096725,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "long_valid",
+    "http_status": 200,
+    "response": {
+      "input_text": "hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello ",
+      "model": "baseline",
+      "predicted_intent": "greeting",
+      "top3": [
+        {
+          "intent": "greeting",
+          "probability": 0.8139701146425184
+        },
+        {
+          "intent": "translate",
+          "probability": 0.07651257193586564
+        },
+        {
+          "intent": "maybe",
+          "probability": 0.0020660454834821604
+        }
+      ],
+      "confidence": 0.8139701146425184,
+      "threshold": 0.269,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "Hello! I am IntentBot. How can I help you today?",
+      "inference_ms": 0.47512538731098175,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "default_model",
+    "http_status": 200,
+    "response": {
+      "input_text": "Hello",
+      "model": "distilbert",
+      "predicted_intent": "greeting",
+      "top3": [
+        {
+          "intent": "greeting",
+          "probability": 0.9699162840843201
+        },
+        {
+          "intent": "goodbye",
+          "probability": 0.007807540707290173
+        },
+        {
+          "intent": "thank_you",
+          "probability": 0.0017636992270126939
+        }
+      ],
+      "confidence": 0.9699162840843201,
+      "threshold": 0.844,
+      "status": "Accepted",
+      "accepted": true,
+      "reply": "Hello! I am IntentBot. How can I help you today?",
+      "inference_ms": 16.88812579959631,
+      "device": "cpu",
+      "truncated": false
+    }
+  },
+  {
+    "case": "invalid_input",
+    "http_status": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "string_too_short",
+          "loc": [
+            "body",
+            "text"
+          ],
+          "msg": "String should have at least 1 character",
+          "input": "",
+          "ctx": {
+            "min_length": 1
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "invalid_input",
+    "http_status": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "value_error",
+          "loc": [
+            "body",
+            "text"
+          ],
+          "msg": "Value error, Text must not be empty or whitespace-only.",
+          "input": "   ",
+          "ctx": {
+            "error": {}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "invalid_input",
+    "http_status": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "string_too_long",
+          "loc": [
+            "body",
+            "text"
+          ],
+          "msg": "String should have at most 2000 characters",
+          "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "ctx": {
+            "max_length": 2000
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "invalid_input",
+    "http_status": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "string_type",
+          "loc": [
+            "body",
+            "text"
+          ],
+          "msg": "Input should be a valid string",
+          "input": 123
+        }
+      ]
+    }
+  },
+  {
+    "case": "invalid_input",
+    "http_status": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "string_type",
+          "loc": [
+            "body",
+            "text"
+          ],
+          "msg": "Input should be a valid string",
+          "input": null
+        }
+      ]
+    }
+  },
+  {
+    "case": "invalid_input",
+    "http_status": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "value_error",
+          "loc": [
+            "body",
+            "text"
+          ],
+          "msg": "Value error, Unsupported control characters.",
+          "input": "hello\u0000",
+          "ctx": {
+            "error": {}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "invalid_model",
+    "http_status": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "literal_error",
+          "loc": [
+            "body",
+            "model"
+          ],
+          "msg": "Input should be 'distilbert' or 'baseline'",
+          "input": "invalid",
+          "ctx": {
+            "expected": "'distilbert' or 'baseline'"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "unexpected_field",
+    "http_status": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "extra_forbidden",
+          "loc": [
+            "body",
+            "history"
+          ],
+          "msg": "Extra inputs are not permitted",
+          "input": []
+        }
+      ]
+    }
+  },
+  {
+    "case": "unavailable_api",
+    "error": "API unavailable. Start FastAPI, check the API URL, then try again."
+  },
+  {
+    "case": "missing_models",
+    "errors": {
+      "distilbert": "FileNotFoundError: model files missing or incompatible. See server log and application/README.md.",
+      "baseline": "FileNotFoundError: model files missing or incompatible. See server log and application/README.md."
+    }
+  }
+]

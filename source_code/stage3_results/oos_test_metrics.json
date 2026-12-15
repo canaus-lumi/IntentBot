@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "threshold": 0.269,
+    "oos_precision": 0.574310692669805,
+    "oos_recall": 0.854,
+    "oos_f1": 0.6867712102935264,
+    "auroc": 0.9206311111111113,
+    "id_acceptance": 0.8593333333333333,
+    "id_false_rejection": 0.14066666666666666,
+    "accepted_id_accuracy": 0.9588828549262994,
+    "combined_accepted_accuracy": 0.9239970097184151,
+    "id_accepted": 3867,
+    "id_rejected": 633,
+    "oos_rejected": 854,
+    "oos_false_accepted": 146
+  },
+  "distilbert": {
+    "threshold": 0.844,
+    "oos_precision": 0.6417910447761194,
+    "oos_recall": 0.903,
+    "oos_f1": 0.7503115911923556,
+    "auroc": 0.9553878888888888,
+    "id_acceptance": 0.888,
+    "id_false_rejection": 0.112,
+    "accepted_id_accuracy": 0.9872372372372372,
+    "combined_accepted_accuracy": 0.9638407036403616,
+    "id_accepted": 3996,
+    "id_rejected": 504,
+    "oos_rejected": 903,
+    "oos_false_accepted": 97
+  }
+}
