@@ -8,7 +8,7 @@ IntentBot 是一个非生成式英文任务型 Chatbot，使用 CLINC150 数据�
 
 **95.24%** 已知意图测试准确率 · **95.23%** Macro-F1 · **90.30%** OOS Recall（未知意图正确拒绝率）
 
-> 本项目是本地教学演示，不执行真实转账、预订或其他外部业务。模型可能高置信度误判。训练好的模型需单独下载；发布地址尚未提供。
+> 本项目是本地教学演示，不执行真实转账、预订或其他外部业务。模型可能高置信度误判。训练好的模型需单独下载；[私有模型仓库](https://huggingface.co/canaus821/IntentBot)。
 
 ![Chatbot 实际运行截图](docs/screenshots/01_Chatbot.jpg)
 
@@ -213,7 +213,7 @@ IntentBot/
 在 GitHub 仓库创建后，把下列 URL 替换为真实地址：
 
 ```bash
-git clone <YOUR_GITHUB_REPO_URL>
+git clone https://github.com/canaus-lumi/IntentBot-CUHK.git IntentBot
 cd IntentBot
 ```
 
@@ -235,16 +235,15 @@ py -3.14 -m venv .venv
 <a id="download"></a>
 ## 9. Model Download｜模型下载
 
-**TODO：待项目成员上传训练好的模型到 Hugging Face，并填写真实 repo ID 与固定 revision。** 不要将原始预训练 DistilBERT 当成已微调模型。
-
-上传两个目录 `distilbert/` 和 `baseline/`（不要上传 pretrained 或 smoke checkpoint）。获得可信链接后：
+已上传 [两个正式模型](https://huggingface.co/canaus821/IntentBot/tree/476a07cb076398331b1dbdfa1706cc2560f5b325)。需要具备该私有仓库的读取权限。请在虚拟环境中执行以下命令。
 
 ```bash
 python -m pip install huggingface_hub
-python download_models.py --repo-id OWNER/REPO --revision COMMIT_SHA
+hf auth login
+python download_models.py
 ```
 
-脚本下载至临时目录，检查必需文件后复制到 `local_models/`；拒绝覆盖已有目录。尚未上传时，队友也可以从项目所有者安全获取模型文件，手动恢复如下结构：
+脚本下载至临时目录，检查必需文件后复制到 `local_models/`；拒绝覆盖已有目录。没有仓库访问权限时，队友也可以从项目所有者安全获取模型文件，手动恢复如下结构：
 
 ```text
 local_models/
