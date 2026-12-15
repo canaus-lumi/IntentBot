@@ -1,0 +1,108 @@
+[
+  {
+    "input_text": "Add milk to my shopping list.",
+    "model": "baseline",
+    "predicted_intent": "shopping_list_update",
+    "top3": [
+      {
+        "intent": "shopping_list_update",
+        "probability": 0.9085532151180349
+      },
+      {
+        "intent": "shopping_list",
+        "probability": 0.08542156333406468
+      },
+      {
+        "intent": "todo_list_update",
+        "probability": 0.0010838402954807488
+      }
+    ],
+    "confidence": 0.9085532151180349,
+    "threshold": 0.773,
+    "status": "Accepted",
+    "accepted": true,
+    "reply": "I recognized the 'shopping_list_update' intent, but this service is not implemented in this demonstration. No action has been performed.",
+    "inference_ms": 3.9980000001378357,
+    "device": "cpu",
+    "truncated": false,
+    "mode": "adaptive",
+    "routing_path": [
+      "baseline"
+    ],
+    "classification_ms": 4.0313339995918795,
+    "generation_ms": 841.9283340044785,
+    "response_source": "template",
+    "prediction_available": true,
+    "api_calls": 1,
+    "api_failures": 1,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "cached_tokens": null,
+    "reasoning_tokens": null,
+    "api_cost": null,
+    "llm_model": null,
+    "llm_ms": 841.9283340044785,
+    "usage_complete": false,
+    "api_error": "LLM request failed (HTTP 403).",
+    "end_to_end_ms": 847.6857499990729
+  },
+  {
+    "mode": "pure_llm",
+    "model": "spark-x2.6",
+    "predicted_intent": null,
+    "accepted": false,
+    "status": "Error",
+    "routing_path": [
+      "pure_llm"
+    ],
+    "classification_ms": null,
+    "generation_ms": null,
+    "reply": "LLM connection failed or timed out.",
+    "response_source": "error",
+    "prediction_available": false,
+    "api_calls": 1,
+    "api_failures": 1,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "cached_tokens": null,
+    "reasoning_tokens": null,
+    "api_cost": null,
+    "llm_model": null,
+    "llm_ms": 5009.801583000808,
+    "usage_complete": false,
+    "input_text": "Add milk to my shopping list.",
+    "api_error": "LLM connection failed or timed out.",
+    "end_to_end_ms": 5009.927625003911
+  },
+  {
+    "mode": "pure_llm",
+    "model": "spark-x2.6",
+    "predicted_intent": null,
+    "accepted": false,
+    "status": "Error",
+    "routing_path": [
+      "pure_llm"
+    ],
+    "classification_ms": 1018.2199999981094,
+    "generation_ms": null,
+    "reply": "LLM request failed (HTTP 403).",
+    "response_source": "error",
+    "prediction_available": false,
+    "api_calls": 1,
+    "api_failures": 1,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "cached_tokens": null,
+    "reasoning_tokens": null,
+    "api_cost": null,
+    "llm_model": null,
+    "llm_ms": 1018.2199999981094,
+    "usage_complete": false,
+    "input_text": "Add milk to my shopping list.",
+    "api_error": "LLM request failed (HTTP 403).",
+    "end_to_end_ms": 1019.7084159954102
+  }
+]

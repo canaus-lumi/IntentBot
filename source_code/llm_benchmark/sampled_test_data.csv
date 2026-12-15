@@ -1,0 +1,551 @@
+split,source_index,text,intent,is_oos,word_count,character_count,label_id,token_count,sample_id
+test,2817,does osteria francescana take reservations,accept_reservations,False,5,42,0,10,test:2817
+test,2805,do you think they'll let me reserve a table at the olive garden,accept_reservations,False,13,63,0,17,test:2805
+test,2813,do you know if taco bell takes reservations,accept_reservations,False,8,43,0,11,test:2813
+test,2937,is there a reason you put a hold on my chase account,account_blocked,False,12,52,1,14,test:2937
+test,2925,why is my checking account not working,account_blocked,False,7,38,1,9,test:2925
+test,2933,"what is up with my account, why is it blocked",account_blocked,False,10,45,1,13,test:2933
+test,2217,set the alarm now,alarm,False,4,17,2,6,test:2217
+test,2205,don't forget to set an alarm for noon,alarm,False,8,37,2,12,test:2205
+test,2213,set an alarm for 5am,alarm,False,5,20,2,8,test:2213
+test,477,has my application for my visa card gone through,application_status,False,9,48,3,11,test:477
+test,465,can you please let me know the status of my capital one application,application_status,False,13,67,3,15,test:465
+test,473,how far has my application for the hsbc card proceeded till now,application_status,False,12,63,3,15,test:473
+test,1647,can you find me the apr listed on the statement for my citi mastercard,apr,False,14,70,4,18,test:1647
+test,1635,what's the apr on my credit card,apr,False,7,32,4,11,test:1635
+test,1643,tell me my apr rate,apr,False,5,19,4,7,test:1643
+test,4017,are you a person or artificial intelligence,are_you_a_bot,False,7,43,5,9,test:4017
+test,4005,could you be human,are_you_a_bot,False,4,18,5,6,test:4005
+test,4013,are you real or a computer,are_you_a_bot,False,6,26,5,8,test:4013
+test,777,how much do i have left in my checking account,balance,False,10,46,6,12,test:777
+test,765,how much money is there in my bank accounts,balance,False,9,43,6,11,test:765
+test,773,what the numerical number inside my bank accounts,balance,False,8,49,6,10,test:773
+test,3867,whens my insurance due and how much does it cost,bill_balance,False,10,48,7,13,test:3867
+test,3855,what are my bills this month,bill_balance,False,6,28,7,8,test:3855
+test,3863,how much is due for my water bill,bill_balance,False,8,33,7,10,test:3863
+test,2337,i need to know the next billing date of my american express card,bill_due,False,13,64,8,15,test:2337
+test,2325,please tell me how to find out when my rent is due,bill_due,False,12,50,8,14,test:2325
+test,2333,i want to know when the deadline is to pay my car loan,bill_due,False,13,54,8,15,test:2333
+test,3777,schedule a flight from pittsburgh to arizona on delta,book_flight,False,9,53,9,11,test:3777
+test,3765,book me a flight from midway to jfk for less than 200 dollars,book_flight,False,13,61,9,16,test:3765
+test,3773,what roundtrip flights from orlando to vegas are available from thursday to monday,book_flight,False,13,82,9,16,test:3773
+test,3207,get me a hotel room big enough for 4 people from may 3 to may 5 in boston,book_hotel,False,18,73,10,20,test:3207
+test,3195,i really gotta book a place to stay in phoenix from the 5th to the 9th of march,book_hotel,False,18,79,10,20,test:3195
+test,3203,find me a place to stay in jacksonville near the stadium from january 1st through 3rd,book_hotel,False,16,85,10,18,test:3203
+test,1767,what is the sum of eleven and ten,calculator,False,8,33,11,10,test:1767
+test,1755,"if something is 15% off $35, how much is it",calculator,False,10,43,11,15,test:1755
+test,1763,i need to know what 25 times 38 is,calculator,False,9,34,11,11,test:1763
+test,1707,is bowling on my calendar,calendar,False,5,25,12,7,test:1707
+test,1695,have i added my doctor's appointment to my calendar,calendar,False,9,51,12,13,test:1695
+test,1703,what's on my calendar on march 10th,calendar,False,7,35,12,11,test:1703
+test,3987,what can i do to get rid of this event,calendar_update,False,10,38,13,12,test:3987
+test,3975,i need buy a birthday gift for sue taken off my calendar  it is on monday or tuesday last week,calendar_update,False,20,94,13,22,test:3975
+test,3983,clear my calendar for february 29th,calendar_update,False,6,35,13,8,test:3983
+test,2367,hoq many calories does pasta have,calories,False,6,33,14,10,test:2367
+test,2355,i need to know the calorie content of spaghetti,calories,False,9,47,14,13,test:2355
+test,2363,how many calories are in a taco,calories,False,7,31,14,11,test:2363
+test,3387,stop processing,cancel,False,2,15,15,4,test:3387
+test,3375,stop talking,cancel,False,2,12,15,4,test:3375
+test,3383,be quiet,cancel,False,2,8,15,4,test:3383
+test,4137,i have to cancel my reservation,cancel_reservation,False,6,31,16,8,test:4137
+test,4125,i want a cancellation of the dinner reservation for phillips at bernardin's,cancel_reservation,False,12,75,16,17,test:4125
+test,4133,"cancel my reservation for dinner this saturday, please",cancel_reservation,False,8,54,16,11,test:4133
+test,4257,i need to rent a car for may 10th to may 15th in lizton and i'd like a bmw,car_rental,False,19,74,17,24,test:4257
+test,4245,where can i rent a car in singapore,car_rental,False,8,35,17,10,test:4245
+test,4253,i need to rent a car from traveler's rent a car downtown and make it from friday the 6th to monday the 9th cheapest available,car_rental,False,25,125,17,30,test:4253
+test,4497,why did i get rejected on my card,card_declined,False,8,33,18,10,test:4497
+test,4485,my card declined,card_declined,False,3,16,18,5,test:4485
+test,4493,my credit card was turned down at target and i'd like to know why,card_declined,False,14,65,18,18,test:4493
+test,1827,i must know the the carry-on restrictions for american airlines,carry_on,False,10,63,19,14,test:1827
+test,1815,how many carry ons can i take on a flight with delta to seattle,carry_on,False,14,63,19,17,test:1815
+test,1823,what is the carry-on policy for flights on transaero,carry_on,False,9,52,19,15,test:1823
+test,2277,"i like the female voice, switch please",change_accent,False,7,38,20,10,test:2277
+test,2265,i would like you to change your accent,change_accent,False,8,38,20,10,test:2265
+test,2273,use the female voice,change_accent,False,4,20,20,6,test:2273
+test,4197,i'm changing your name to goliath,change_ai_name,False,6,33,21,12,test:4197
+test,4185,i want to rename you joe,change_ai_name,False,6,24,21,9,test:4185
+test,4193,i'd like to start calling you lover,change_ai_name,False,7,35,21,11,test:4193
+test,357,we have to speak in english,change_language,False,6,27,22,8,test:357
+test,345,can you make the default language swedish,change_language,False,7,41,22,9,test:345
+test,353,please make your language setting norwegian,change_language,False,6,43,22,8,test:353
+test,1557,change speaking speed to 50 percent faster,change_speed,False,7,42,23,9,test:1557
+test,1545,talk faster,change_speed,False,2,11,23,4,test:1545
+test,1553,you talk too slow,change_speed,False,4,17,23,6,test:1553
+test,567,i want you to call me sheldon,change_user_name,False,7,29,24,9,test:567
+test,555,"ai, my name is deb please use my name when you talk to me",change_user_name,False,14,57,24,18,test:555
+test,563,change name for me,change_user_name,False,4,18,24,6,test:563
+test,2697,turn up your speaker volume,change_volume,False,5,27,25,7,test:2697
+test,2685,turn up the volume,change_volume,False,4,18,25,6,test:2685
+test,2693,turn volume to 4,change_volume,False,4,16,25,6,test:2693
+test,807,i need to confirm the reservation for frank at chili's,confirm_reservation,False,10,54,26,14,test:807
+test,795,will you call and check on my reservation for john at bardenay,confirm_reservation,False,12,62,26,15,test:795
+test,803,i'd like to confirm the josh reservation at moe's,confirm_reservation,False,9,49,26,15,test:803
+test,2067,how long does it take to make mashed potatoes,cook_time,False,9,45,27,12,test:2067
+test,2055,i want to cook a lasagna please tell me how long it will take,cook_time,False,14,61,27,18,test:2055
+test,2063,how long does it take to bake a cake,cook_time,False,9,36,27,12,test:2063
+test,2757,i need you to tell me the credit limit for my republic bank card,credit_limit,False,14,64,28,16,test:2757
+test,2745,what's my spending limit on my discover,credit_limit,False,7,39,28,11,test:2745
+test,2753,what is my state bank of india card credit limit,credit_limit,False,10,48,28,12,test:2753
+test,3717,can my credit limit be increased to $1000,credit_limit_change,False,8,41,29,11,test:3717
+test,3705,can i increase the credit limit on my visa card,credit_limit_change,False,10,47,29,12,test:3705
+test,3713,can i get my limit increased on my discover card,credit_limit_change,False,10,48,29,12,test:3713
+test,1227,let me know what my credit score is today,credit_score,False,9,41,30,11,test:1227
+test,1215,how's my credit score,credit_score,False,4,21,30,8,test:1215
+test,1223,tell me my credit raing,credit_score,False,5,23,30,8,test:1223
+test,3237,what could help me locate myself,current_location,False,6,32,31,8,test:3237
+test,3225,tell me where i am,current_location,False,5,18,31,7,test:3225
+test,3233,where am i on the map,current_location,False,6,21,31,8,test:3233
+test,2397,i would like to report a damaged card that was burnt,damaged_card,False,11,52,32,13,test:2397
+test,2385,my dog swallowed my credit card and i need a new one,damaged_card,False,12,52,32,14,test:2385
+test,2393,i can't use my card because i damaged it,damaged_card,False,9,40,32,13,test:2393
+test,1797,what's the date,date,False,3,15,33,7,test:1797
+test,1785,what is the date in 5 days,date,False,7,26,33,9,test:1785
+test,1793,what's tomorrow's date,date,False,3,22,33,9,test:1793
+test,117,what does peer-to-peer actually mean,definition,False,5,36,34,11,test:117
+test,105,what does yolo mean,definition,False,4,19,34,7,test:105
+test,113,can you tell me what obsolescence means,definition,False,7,39,34,11,test:113
+test,3657,"i'd like my checks to be deposited into my account directly, how do i do that",direct_deposit,False,16,77,35,21,test:3657
+test,3645,setting up direct deposit,direct_deposit,False,4,25,35,6,test:3645
+test,3653,what is the process of setting up direct deposit,direct_deposit,False,9,48,35,11,test:3653
+test,3507,i need to know where the hospital closest to me is,directions,False,11,50,36,13,test:3507
+test,3495,where is the nearest k mart,directions,False,6,27,36,8,test:3495
+test,3503,where is the closest hospital to madison square garden,directions,False,9,54,36,11,test:3503
+test,927,do i have a ways to go or am i close to getting to penn station,distance,False,16,63,37,18,test:927
+test,915,how long will it take me to get to walmart,distance,False,10,42,37,13,test:915
+test,923,give me an eta on when i will arrive at my destination,distance,False,12,54,37,14,test:923
+test,2487,which kinds of pets do you have,do_you_have_pets,False,7,31,38,9,test:2487
+test,2475,please tell me the types of pets you have,do_you_have_pets,False,9,41,38,11,test:2475
+test,2483,do you like cats or dogs more,do_you_have_pets,False,7,29,38,9,test:2483
+test,2637,what is the conversion of $30 in canadian dollars,exchange_rate,False,9,49,39,12,test:2637
+test,2625,look up the rate of exchange between pesos and usd,exchange_rate,False,10,50,39,13,test:2625
+test,2633,20 yen is how many dollars,exchange_rate,False,6,26,39,8,test:2633
+test,4077,show me the expiration date for my visa card,expiration_date,False,9,44,40,12,test:4077
+test,4065,what is the expiration date on my chase card,expiration_date,False,9,44,40,12,test:4065
+test,4073,what month does my credit card expire,expiration_date,False,7,37,40,10,test:4073
+test,207,would you know where to find my phone,find_phone,False,8,37,41,10,test:207
+test,195,where's my phone at,find_phone,False,4,19,41,8,test:195
+test,203,my phone isn't where i left it,find_phone,False,7,30,41,11,test:203
+test,507,what time is boarding for my flight,flight_status,False,7,35,42,9,test:507
+test,495,tell me what the status is for my aa flight,flight_status,False,10,43,42,12,test:495
+test,503,how far out is flight dl123,flight_status,False,6,27,42,10,test:503
+test,537,"flip a coin, you're tails and i'm heads",flip_coin,False,8,39,43,15,test:537
+test,525,just flip a coin,flip_coin,False,4,16,43,6,test:525
+test,533,can you flip a coin i call heads,flip_coin,False,8,32,43,10,test:533
+test,2037,what is the amount of time to keep milk refrigerated,food_last,False,10,52,44,15,test:2037
+test,2025,how many days later is it okay to eat curry that was in the fridge,food_last,False,15,66,44,17,test:2025
+test,2033,roughly how long can i leave bananas in the freezer before i have to throw them out,food_last,False,17,83,44,20,test:2033
+test,837,i need my bank account frozen,freeze_account,False,6,29,45,8,test:837
+test,825,block my american saving bank for now,freeze_account,False,7,37,45,9,test:825
+test,833,are you able to put a stop on my bank account,freeze_account,False,11,45,45,13,test:833
+test,327,tell me fun facts on science topics,fun_fact,False,7,35,46,9,test:327
+test,315,what is the interesting trivia about human bodies,fun_fact,False,8,49,46,11,test:315
+test,323,i would you like to learn something interesting about bees,fun_fact,False,10,58,46,12,test:323
+test,4047,tell me my gas tank levels,gas,False,6,26,47,8,test:4047
+test,4035,what percentage full is my gas tank,gas,False,7,35,47,9,test:4035
+test,4043,how much of the gas do i have left,gas,False,9,34,47,11,test:4043
+test,2547,i need gas what type do i need for this car,gas_type,False,11,43,48,13,test:2547
+test,2535,what type of gas do i put in this new car,gas_type,False,11,41,48,13,test:2535
+test,2543,the car you are driving uses what kind of gas,gas_type,False,10,45,48,12,test:2543
+test,2907,"thanks for your help, goodbye!",goodbye,False,5,30,49,9,test:2907
+test,2895,thank you goodbye,goodbye,False,3,17,49,5,test:2895
+test,2903,ok good chatting goodbye,goodbye,False,4,24,49,6,test:2903
+test,3567,will you tell me how the ai is doing,greeting,False,9,36,50,11,test:3567
+test,3555,hey there,greeting,False,2,9,50,4,test:3555
+test,3563,well hi there,greeting,False,3,13,50,5,test:3563
+test,2787,is cheesecake factory busy right now,how_busy,False,6,36,51,9,test:2787
+test,2775,i wanna know how busy denny's is at 5 am,how_busy,False,10,40,51,14,test:2775
+test,2783,what's the typical wait time for mr joes pizza,how_busy,False,9,46,51,14,test:2783
+test,4227,how old,how_old_are_you,False,2,7,52,4,test:4227
+test,4215,how many years have you been alive,how_old_are_you,False,7,34,52,9,test:4215
+test,4223,how young are you,how_old_are_you,False,4,17,52,6,test:4223
+test,297,if i lose my job will my credit score go down,improve_credit_score,False,11,45,53,13,test:297
+test,285,give me tips on improving my credit score,improve_credit_score,False,8,41,53,10,test:285
+test,293,"""where is improve the credit score",improve_credit_score,False,6,34,53,9,test:293
+test,4377,i want to know my income,income,False,6,24,54,8,test:4377
+test,4365,how much am i paid,income,False,5,18,54,7,test:4365
+test,4373,what's my salary for this year,income,False,6,30,54,10,test:4373
+test,2157,can i substitute butter for oil,ingredient_substitution,False,6,31,55,8,test:2157
+test,2145,is it possible to use starch instead of flour,ingredient_substitution,False,9,45,55,12,test:2145
+test,2153,will it still work if i use applesauce instead of oil,ingredient_substitution,False,11,53,55,15,test:2153
+test,3087,pull up everything i need to make a pasta dish,ingredients_list,False,10,46,56,12,test:3087
+test,3075,tell me the ingredients to make an apple pie,ingredients_list,False,9,44,56,11,test:3075
+test,3083,what ingredients are in filet mignon,ingredients_list,False,6,36,56,10,test:3083
+test,1467,what are my benefits on the insurance,insurance,False,7,37,57,9,test:1467
+test,1455,what are my health insurance benefits,insurance,False,6,37,57,8,test:1455
+test,1463,could you please inform me what health plan i am currently on,insurance,False,12,61,57,14,test:1463
+test,177,i want to switch to a new insurance plan,insurance_change,False,9,40,58,11,test:177
+test,165,what do i need to do to get new insurance,insurance_change,False,10,41,58,12,test:165
+test,173,i want to change to a new allstate insurance plan,insurance_change,False,10,49,58,14,test:173
+test,3687,what amount of interest does my checking account at chase earn,interest_rate,False,11,62,59,13,test:3687
+test,3675,for my savings account i would like to know the interest rate,interest_rate,False,12,61,59,14,test:3675
+test,3683,what's my savings account interest rate,interest_rate,False,6,39,59,10,test:3683
+test,2997,"in x, what is the charge if i use my card",international_fees,False,11,41,60,14,test:2997
+test,2985,are there transaction fees using my discover if i'm in cuba,international_fees,False,11,59,60,15,test:2985
+test,2993,is there an international charge for using my card in france,international_fees,False,11,60,60,13,test:2993
+test,3417,do i need a visa to travel outside of the us,international_visa,False,11,44,61,13,test:3417
+test,3405,is a travel visa required to visit paraguay,international_visa,False,8,43,61,10,test:3405
+test,3413,do i need a states visa to get to cuba,international_visa,False,10,38,61,12,test:3413
+test,4287,what shall i do now that my battery is dead,jump_start,False,10,43,62,12,test:4287
+test,4275,what do i do if i suspect my car battery is dead,jump_start,False,12,48,62,14,test:4275
+test,4283,i really need to jump start my car,jump_start,False,8,34,62,10,test:4283
+test,3027,what day did i last have the oil in my car changed,last_maintenance,False,12,50,63,14,test:3027
+test,3015,how long ago did i take my car to the shop,last_maintenance,False,11,42,63,13,test:3015
+test,3023,what was the date of the last time i took my car to the shop,last_maintenance,False,15,60,63,17,test:3023
+test,1287,i lost all my stuff that i had packed,lost_luggage,False,9,37,64,11,test:1287
+test,1275,i think my luggage has been misplaced,lost_luggage,False,7,37,64,10,test:1275
+test,1283,what should i do about losing my luggage,lost_luggage,False,8,40,64,10,test:1283
+test,2187,call to mom,make_call,False,3,11,65,5,test:2187
+test,2175,call alexa at home,make_call,False,4,18,65,6,test:2175
+test,2183,i have to use the phone to make a call,make_call,False,10,38,65,12,test:2183
+test,687,that might be the case,maybe,False,5,22,66,7,test:687
+test,675,i am unable to say,maybe,False,5,18,66,7,test:675
+test,683,"um, i'm not totally sure",maybe,False,5,24,66,10,test:683
+test,4317,can you give me a american dinner suggestion,meal_suggestion,False,8,44,67,10,test:4317
+test,4305,i need options or italian tonight,meal_suggestion,False,6,33,67,8,test:4305
+test,4313,i want to eat something from turkey,meal_suggestion,False,7,35,67,9,test:4313
+test,147,what is the answer to life,meaning_of_life,False,6,26,68,8,test:147
+test,135,can you tell me about the meaning of life,meaning_of_life,False,9,41,68,11,test:135
+test,143,is there a reason beyond biology about why humans are alive,meaning_of_life,False,11,59,68,13,test:143
+test,3147,how many millimeters are in 21 centimeters,measurement_conversion,False,7,42,69,10,test:3147
+test,3135,how can i convert centimeters to inches,measurement_conversion,False,7,39,69,9,test:3135
+test,3143,how many ounces are in 4 pounds,measurement_conversion,False,7,31,69,10,test:3143
+test,3057,what time is today's meeting,meeting_schedule,False,5,28,70,9,test:3057
+test,3045,is there any meetings from 5 to 6 pm,meeting_schedule,False,9,36,70,11,test:3045
+test,3053,i need to know if i have meetings from 3 to 6 pm,meeting_schedule,False,13,48,70,15,test:3053
+test,3327,what is the minimum payable amount for my rent bill this month,min_payment,False,12,62,71,15,test:3327
+test,3315,what is the minimum i can pay on my insurance bill,min_payment,False,11,50,71,13,test:3315
+test,3323,tell me the minimum i can pay on my utilities bill,min_payment,False,11,50,71,13,test:3323
+test,1347,mpg for this car please,mpg,False,5,23,72,8,test:1347
+test,1335,can i have more information about this car's highway mpg,mpg,False,10,56,72,15,test:1335
+test,1343,what the mpg,mpg,False,3,12,72,6,test:1343
+test,1257,help me apply for a visa card,new_card,False,7,29,73,9,test:1257
+test,1245,can i apply here for a new card,new_card,False,8,31,73,10,test:1245
+test,1253,what's it take to get a mastercard,new_card,False,7,34,73,12,test:1253
+test,2667,i would like to know the next holiday,next_holiday,False,8,37,74,10,test:2667
+test,2655,how long do i have to wait to get a day off,next_holiday,False,12,43,74,14,test:2655
+test,2663,i wanna know the next holiday,next_holiday,False,6,29,74,8,test:2663
+test,1017,i want you to play the next song,next_song,False,8,32,75,10,test:1017
+test,1005,can you go to the next song,next_song,False,7,27,75,9,test:1005
+test,1013,skip this track,next_song,False,3,15,75,5,test:1013
+test,1617,you got that wrong,no,False,4,18,76,6,test:1617
+test,1605,it is no,no,False,3,8,76,5,test:1605
+test,1613,nope not it,no,False,3,11,76,5,test:1613
+test,1677,i would like nutrition facts for spaghetti carbonara,nutrition_info,False,8,52,77,11,test:1677
+test,1665,what are the nutrition facts for peanut butter,nutrition_info,False,8,46,77,10,test:1665
+test,1673,what's the nutrition info for a cucumber,nutrition_info,False,7,40,77,13,test:1673
+test,717,how do i change my oil,oil_change_how,False,6,22,78,8,test:717
+test,705,can you teach me how to change my oil in my car,oil_change_how,False,12,47,78,14,test:705
+test,713,how would i replace my oil and what sort of oil should i use,oil_change_how,False,14,60,78,16,test:713
+test,1377,is my oil change coming up soon,oil_change_when,False,7,31,79,9,test:1377
+test,1365,can you recommend for me when to next get my oil changed,oil_change_when,False,12,56,79,14,test:1365
+test,1373,when will i need my next oil change,oil_change_when,False,8,35,79,10,test:1373
+test,4407,where can i find bluetooth speakers,order,False,6,35,80,9,test:4407
+test,4395,can you buy something,order,False,4,21,80,6,test:4395
+test,4403,i'm out of milk so you will order me some more,order,False,11,46,80,15,test:4403
+test,4467,what do i do to order new checkbooks for my well's fargo account,order_checks,False,13,64,81,18,test:4467
+test,4455,how do i order some more checks for my bank of the west account,order_checks,False,14,63,81,16,test:4455
+test,4463,"i need to order some new checks, i'm all out of them",order_checks,False,12,52,81,17,test:4463
+test,2847,what's up with my order,order_status,False,5,23,82,9,test:2847
+test,2835,i need a delivery tracked,order_status,False,5,25,82,7,test:2835
+test,2843,i want to track a package i should be getting,order_status,False,10,45,82,12,test:2843
+test,1137,i need to pay my visa,pay_bill,False,6,21,83,8,test:1137
+test,1125,"pull up my electric bill, i want to pay it",pay_bill,False,10,42,83,13,test:1125
+test,1133,i know i should pay my electric bill,pay_bill,False,8,36,83,10,test:1133
+test,387,is it payday,payday,False,3,12,84,6,test:387
+test,375,what day's my pay coming next,payday,False,6,29,84,10,test:375
+test,383,what day can i expect to receive payment on,payday,False,9,43,84,11,test:383
+test,2877,what exactly is my pin,pin_change,False,5,22,85,7,test:2877
+test,2865,make my pin 1234 for my checking account,pin_change,False,8,40,85,11,test:2865
+test,2873,does my checking account have a pin number,pin_change,False,8,42,85,10,test:2873
+test,3957,can you play music by led zepplin,play_music,False,7,33,86,11,test:3957
+test,3945,drop some beats,play_music,False,3,15,86,5,test:3945
+test,3953,play ludacris hits,play_music,False,3,18,86,8,test:3953
+test,2577,does sweden use the same kind of socket or do i need a converter,plug_type,False,14,64,87,17,test:2577
+test,2565,what do i need for a plug in wales,plug_type,False,9,34,87,11,test:2565
+test,2573,is a socket converter necessary if i'm travelling to london,plug_type,False,10,59,87,15,test:2573
+test,3477,so i have any vacation days left,pto_balance,False,7,32,88,9,test:3477
+test,3465,what day am i on on vacation and how much do i got left,pto_balance,False,14,55,88,16,test:3465
+test,3473,how many weeks of vacation time do i have,pto_balance,False,9,41,88,11,test:3473
+test,267,i need to request a vacation,pto_request,False,6,28,89,8,test:267
+test,255,can i take pto from the end of the month to the 5th of the next month,pto_request,False,17,69,89,20,test:255
+test,263,can i purchase a vacation using this,pto_request,False,7,36,89,9,test:263
+test,1197,i want to know the status of my vacation request,pto_request_status,False,10,48,90,12,test:1197
+test,1185,is there a status update on my vacation approval,pto_request_status,False,9,48,90,11,test:1185
+test,1193,what is the day off request status if you would tell me,pto_request_status,False,12,55,90,14,test:1193
+test,1857,so far how much pto have i used,pto_used,False,8,31,91,11,test:1857
+test,1845,how much of my pto is gone,pto_used,False,7,26,91,10,test:1845
+test,1853,how much so far pto have i used,pto_used,False,8,31,91,11,test:1853
+test,4347,what is in a burrito recipe,recipe,False,6,27,92,9,test:4347
+test,4335,show me ideas for hamburger,recipe,False,5,27,92,7,test:4335
+test,4343,can you find me a salsa recipe,recipe,False,7,30,92,9,test:4343
+test,3927,how do i cash in my amex reward points,redeem_rewards,False,9,38,93,12,test:3927
+test,3915,how can i cash out my rewards for a visa card,redeem_rewards,False,11,45,93,13,test:3915
+test,3923,i need to use my credit points,redeem_rewards,False,7,30,93,9,test:3923
+test,1527,"i'd like to just confirm all of the reminders currently on my list of reminders, please",reminder,False,16,87,94,23,test:1527
+test,1515,what kinds of things are you supposed to remind me of,reminder,False,11,53,94,13,test:1515
+test,1523,what were the things i want to recall,reminder,False,8,37,94,10,test:1523
+test,2097,i would like to set a reminder to bring the plants in tonight,reminder_update,False,13,61,95,15,test:2097
+test,2085,i need to be reminded to do something,reminder_update,False,8,37,95,10,test:2085
+test,2093,are you able to remind me about something,reminder_update,False,8,41,95,10,test:2093
+test,1317,what were you just saying,repeat,False,5,25,96,7,test:1317
+test,1305,i need you to repeat that please,repeat,False,7,32,96,9,test:1305
+test,1313,what'd you say,repeat,False,3,14,96,7,test:1313
+test,417,let me know the wait on a replacement credit card,replacement_card_duration,False,10,49,97,12,test:417
+test,405,how long before my new card is mailed to me,replacement_card_duration,False,10,43,97,13,test:405
+test,413,how much longer before the card is mailed to me,replacement_card_duration,False,10,47,97,13,test:413
+test,3117,i have a false charge on my account from mcdonald's,report_fraud,False,10,51,98,14,test:3117
+test,3105,i don't remember buying this,report_fraud,False,5,28,98,9,test:3105
+test,3113,i saw suspicious activity on my bank account,report_fraud,False,8,44,98,10,test:3113
+test,2127,"lost report card, need new one",report_lost_card,False,6,30,99,9,test:2127
+test,2115,my bank of america visa platinum was swiped from my belongings,report_lost_card,False,11,62,99,13,test:2115
+test,2123,how do i report that i actually lost my card,report_lost_card,False,10,44,99,12,test:2123
+test,3597,go back to factory settings,reset_settings,False,5,27,100,7,test:3597
+test,3585,your factory settings need to be reset,reset_settings,False,7,38,100,9,test:3585
+test,3593,revert to original settings,reset_settings,False,4,27,100,7,test:3593
+test,747,get reservations at olive garden for two at 7:00pm under michael,restaurant_reservation,False,11,64,101,15,test:747
+test,735,book me a table for three at rainforest cafe at seven,restaurant_reservation,False,11,53,101,13,test:735
+test,743,make a reservation for 2 tonight at 7:00 at outback steakhouse,restaurant_reservation,False,11,62,101,17,test:743
+test,2427,oliver garden reviews,restaurant_reviews,False,3,21,102,5,test:2427
+test,2415,how is gramercy tavern rated,restaurant_reviews,False,5,28,102,9,test:2415
+test,2423,does acero have good or bad ratings,restaurant_reviews,False,7,35,102,10,test:2423
+test,1077,i need reviews for places serving tacos in chicago,restaurant_suggestion,False,9,50,103,12,test:1077
+test,1065,"can you suggest a french restaurant, please",restaurant_suggestion,False,7,43,103,10,test:1065
+test,1073,where should i go for food tonight,restaurant_suggestion,False,7,34,103,9,test:1073
+test,1107,give me the point total on my visa card,rewards_balance,False,9,39,104,11,test:1107
+test,1095,i wanna check my rewards for my credit card,rewards_balance,False,9,43,104,11,test:1095
+test,1103,"have i earned points with my venture card, and how many",rewards_balance,False,11,55,104,14,test:1103
+test,2007,can you fake roll a die for me,roll_dice,False,8,30,105,10,test:2007
+test,1995,ai roll the dice,roll_dice,False,4,16,105,6,test:1995
+test,2003,can you roll a ten sided die and tell me the number,roll_dice,False,12,51,105,14,test:2003
+test,867,my 401k needs to rollover and i need your help,rollover_401k,False,10,46,106,14,test:867
+test,855,how do i do a 401(k) rollover,rollover_401k,False,7,29,106,13,test:855
+test,863,"i want to rollover my 401k , can i",rollover_401k,False,9,34,106,13,test:863
+test,2457,where would the routing number for first utah be located,routing,False,10,56,107,12,test:2457
+test,2445,what is the bank's routing number,routing,False,6,33,107,10,test:2445
+test,2453,i need x's routing number,routing,False,5,25,107,9,test:2453
+test,1887,may i schedule a car maintenance,schedule_maintenance,False,6,32,108,8,test:1887
+test,1875,can i get someone to check my check engine light,schedule_maintenance,False,10,48,108,12,test:1875
+test,1883,can i get someone to look at my check engine light that is on,schedule_maintenance,False,14,61,108,16,test:1883
+test,2517,please reserve a meeting room for 1:00 pm on tuesday,schedule_meeting,False,10,52,109,14,test:2517
+test,2505,meeting rooms open between one and three pm,schedule_meeting,False,8,43,109,10,test:2505
+test,2513,reserve a meeting room for 5pm on friday,schedule_meeting,False,8,40,109,11,test:2513
+test,3897,share my current location with kristen,share_location,False,6,38,110,8,test:3897
+test,3885,let ann and scott know where i am,share_location,False,8,33,110,10,test:3885
+test,3893,show allison how to get to me,share_location,False,7,29,110,9,test:3893
+test,3807,what is on the shopping list,shopping_list,False,6,28,111,8,test:3807
+test,3795,is milk one of the things i need to buy,shopping_list,False,10,39,111,12,test:3795
+test,3803,what things are on my shopping list today,shopping_list,False,8,41,111,10,test:3803
+test,627,"throw eggs on my shopping list, please",shopping_list_update,False,7,38,112,10,test:627
+test,615,"is milk in my shopping list if not, add it",shopping_list_update,False,10,42,112,13,test:615
+test,623,"i don't need eggs anymore, but i do need milk",shopping_list_update,False,10,45,112,15,test:623
+test,3177,set the oven temperature to 350,smart_home,False,6,31,113,8,test:3177
+test,3165,turn the oven to 350,smart_home,False,5,20,113,7,test:3165
+test,3173,i want the light less bright please,smart_home,False,7,35,113,9,test:3173
+test,3537,"how do you spell ""exactly",spelling,False,5,25,114,8,test:3537
+test,3525,do you know how to spell curiosity,spelling,False,7,34,114,9,test:3525
+test,3533,"can you spell out ""wonderful",spelling,False,5,28,114,8,test:3533
+test,1167,do i spend too much on beer,spending_history,False,7,27,115,9,test:1167
+test,1155,have i gone over my entertainment budget,spending_history,False,7,40,115,9,test:1155
+test,1163,tell me how much i have been buying as of late,spending_history,False,11,46,115,13,test:1163
+test,1947,don't be connected to my phone anymore,sync_device,False,7,38,116,11,test:1947
+test,1935,can you link up with my phone,sync_device,False,7,29,116,9,test:1935
+test,1943,please unsync from my phone right now,sync_device,False,7,37,116,11,test:1943
+test,3297,what is the price of my state taxes that i owe,taxes,False,11,46,117,13,test:3297
+test,3285,what am i paying in taxes,taxes,False,6,25,117,8,test:3285
+test,3293,how much is my state taxes,taxes,False,6,26,117,8,test:3293
+test,4167,let's hear a joke from you please,tell_joke,False,7,33,118,11,test:4167
+test,4155,i would like to hear a joke,tell_joke,False,7,27,118,9,test:4155
+test,4163,tell me something funny about horses,tell_joke,False,6,36,118,8,test:4163
+test,3837,can you text dave and tell him i like his paper,text,False,11,47,119,13,test:3837
+test,3825,text courtney and inform her about the detour,text,False,8,45,119,11,test:3825
+test,3833,text mark and tell him to leave now,text,False,8,35,119,10,test:3833
+test,1977,thanks for the reply,thank_you,False,4,20,120,6,test:1977
+test,1965,i would like to thank you ai,thank_you,False,7,28,120,9,test:1965
+test,1973,thanks for your help!,thank_you,False,4,21,120,7,test:1973
+test,447,what time is it in california,time,False,6,29,121,8,test:447
+test,435,what time is it in dallas,time,False,6,25,121,8,test:435
+test,443,what is the time in est,time,False,6,23,121,8,test:443
+test,87,set a timer for 5 minutes from now,timer,False,8,34,122,10,test:87
+test,75,will you create a timer for me,timer,False,7,30,122,9,test:75
+test,83,i need a timer for 45 minutes,timer,False,7,29,122,9,test:83
+test,987,timezone currently in mobile,timezone,False,4,28,123,7,test:987
+test,975,what is the timezone for new york,timezone,False,7,33,123,10,test:975
+test,983,in which time zone does denver reside,timezone,False,7,37,123,9,test:983
+test,2607,what is the timeframe for getting my tires changed,tire_change,False,9,50,124,12,test:2607
+test,2595,on feb 3rd i changed my tires are they still good,tire_change,False,11,49,124,13,test:2595
+test,2603,what is the time for a tire change,tire_change,False,8,34,124,10,test:2603
+test,1587,what is the air pressure of my tires,tire_pressure,False,8,36,125,10,test:1587
+test,1575,how can i find out what my tire pressure is,tire_pressure,False,10,43,125,12,test:1575
+test,1583,are my tires filled properly,tire_pressure,False,5,28,125,7,test:1583
+test,2247,what must i do today,todo_list,False,5,20,126,7,test:2247
+test,2235,what items are on my list of to-dos,todo_list,False,8,35,126,12,test:2235
+test,2243,tell me my to-do list,todo_list,False,5,21,126,9,test:2243
+test,1497,you can take laundry off my todo list,todo_list_update,False,8,37,127,11,test:1497
+test,1485,get rid of my to do list,todo_list_update,False,7,24,127,9,test:1485
+test,1493,insert mowing on the chore list,todo_list_update,False,6,31,127,10,test:1493
+test,4437,will i encounter traffic,traffic,False,4,24,128,6,test:4437
+test,4425,is traffic good or bad at 9:00 on the way to detroit,traffic,False,12,52,128,16,test:4425
+test,4433,is there traffic expected,traffic,False,4,25,128,6,test:4433
+test,1047,what transactions did i make on electronics this morning after 6am,transactions,False,11,66,129,14,test:1047
+test,1035,show my transactions,transactions,False,3,20,129,5,test:1035
+test,1043,what is the last transaction on my visa card,transactions,False,9,44,129,11,test:1043
+test,57,make an immediate transfer of ten thousand from money market to checking,transfer,False,12,72,130,14,test:57
+test,45,"transfer seventeen dollars from rbs to woodforest account, please",transfer,False,9,65,130,15,test:45
+test,53,repeat what the weather will be like,transfer,False,7,36,130,9,test:53
+test,27,how do you say dog in spanish,translate,False,7,29,131,9,test:27
+test,15,how would i say what is your name if i were french,translate,False,12,50,131,14,test:15
+test,23,how would i say i need directions if i were french,translate,False,11,50,131,13,test:23
+test,237,is travel to monterrey safe now,travel_alert,False,6,31,132,8,test:237
+test,225,which countries have travel alerts,travel_alert,False,5,34,132,8,test:225
+test,233,is it safe for me to go to turkey,travel_alert,False,9,33,132,11,test:233
+test,1917,my bank needs to know about my traveling to georgia in europe,travel_notification,False,12,61,133,14,test:1917
+test,1905,i'll be travelling to russia from april 1 through april 20 and need my financial institute apprised of it,travel_notification,False,19,105,133,25,test:1905
+test,1913,i need you to make my bank aware that i will be visiting taiwan from the 22nd of february until the 3rd of march,travel_notification,False,24,112,133,26,test:1913
+test,1437,what are some fun local experiences in canada,travel_suggestion,False,8,45,134,10,test:1437
+test,1425,what sorts of activities should i get up to while i am in dublin,travel_suggestion,False,14,64,134,16,test:1425
+test,1433,i would like to do some things in phoenix,travel_suggestion,False,9,41,134,11,test:1433
+test,1737,have an uber sent to take me to the courthouse,uber,False,10,46,135,12,test:1737
+test,1725,get a uber for two to go to a romantic dinner at mcdonalds,uber,False,13,58,135,16,test:1725
+test,1733,is it possible to take an uber to burger king,uber,False,10,45,135,12,test:1733
+test,4107,i want what i'm listening to to be added to my chill playlist,update_playlist,False,13,61,136,18,test:4107
+test,4095,add this to my rock playlist,update_playlist,False,6,28,136,9,test:4095
+test,4103,can you add this song to my country music playlist,update_playlist,False,10,50,136,13,test:4103
+test,957,what do you know me by,user_name,False,6,22,137,8,test:957
+test,945,what did i tell you to call me,user_name,False,8,30,137,10,test:945
+test,953,do you have a name for me,user_name,False,7,25,137,9,test:953
+test,3447,"if i travel abroad, do i need vaccinations",vaccines,False,8,42,138,14,test:3447
+test,3435,"do you think my shots would be needed, before traveling to columbia",vaccines,False,12,67,138,15,test:3435
+test,3443,do i need a vaccine for the congo,vaccines,False,8,33,138,10,test:3443
+test,2307,i wanna know where the w2 is,w2,False,7,28,139,10,test:2307
+test,2295,i need a w2 form from,w2,False,6,21,139,9,test:2295
+test,2303,"i need a w2, so where is it",w2,False,8,27,139,12,test:2303
+test,3267,tell me the weather for today,weather,False,6,29,140,8,test:3267
+test,3255,how is the weather,weather,False,4,18,140,6,test:3255
+test,3263,how does the weather feel,weather,False,5,25,140,7,test:3263
+test,3747,what kind of hobbies are you interested in,what_are_your_hobbies,False,8,42,141,11,test:3747
+test,3735,does the ai have hobbies,what_are_your_hobbies,False,5,24,141,8,test:3735
+test,3743,how to you spend your free time,what_are_your_hobbies,False,7,31,141,9,test:3743
+test,657,what are you programmed to do for me,what_can_i_ask_you,False,8,36,142,10,test:657
+test,645,what subjects are you experienced in,what_can_i_ask_you,False,6,36,142,8,test:645
+test,653,what can you do to make yourself useful,what_can_i_ask_you,False,8,39,142,10,test:653
+test,3627,what should i call you,what_is_your_name,False,5,22,143,7,test:3627
+test,3615,what name do you go by,what_is_your_name,False,6,22,143,8,test:3615
+test,3623,"what do they call you, ai",what_is_your_name,False,6,25,143,9,test:3623
+test,2967,what is playing on the speaker at the moment,what_song,False,9,44,144,11,test:2967
+test,2955,tell me the song that is currently playing,what_song,False,8,42,144,10,test:2955
+test,2963,on the speaker do you know what song is on,what_song,False,10,42,144,12,test:2963
+test,597,are you from around here,where_are_you_from,False,5,24,145,7,test:597
+test,585,what location were you born,where_are_you_from,False,5,27,145,7,test:585
+test,593,where were you processed,where_are_you_from,False,4,24,145,6,test:593
+test,3357,get out of whisper mode,whisper_mode,False,5,23,146,7,test:3357
+test,3345,go to whisper mode until this movie is over,whisper_mode,False,9,43,146,11,test:3345
+test,3353,i want to only use the whisper sound,whisper_mode,False,8,36,146,10,test:3353
+test,2727,what is the name of the place you work at,who_do_you_work_for,False,10,41,147,12,test:2727
+test,2715,who do you take your orders from,who_do_you_work_for,False,7,32,147,9,test:2715
+test,2723,who is it that you work for,who_do_you_work_for,False,7,27,147,9,test:2723
+test,897,what company designed this,who_made_you,False,4,26,148,6,test:897
+test,885,what was the company that designed you,who_made_you,False,7,38,148,9,test:885
+test,893,whats the name of the person who made you,who_made_you,False,9,41,148,12,test:893
+test,1407,ya,yes,False,1,2,149,3,test:1407
+test,1395,okay,yes,False,1,4,149,3,test:1395
+test,1403,yes please,yes,False,2,10,149,4,test:1403
+oos_test,521,can you colorize a black and white photo,oos,True,8,40,-1,11,oos_test:521
+oos_test,737,accept incoming phone call,oos,True,4,26,-1,6,oos_test:737
+oos_test,740,what do i put on my feet,oos,True,7,24,-1,9,oos_test:740
+oos_test,660,"do a job search on monstercom for jobs in the tech field in arlington, va",oos,True,15,73,-1,19,oos_test:660
+oos_test,411,can you check how many miles i walked today when i was out get the info from my phone,oos,True,19,85,-1,21,oos_test:411
+oos_test,678,what's the best price on a gray xl ll bean men's parka,oos,True,12,54,-1,19,oos_test:678
+oos_test,626,find articles that can help me advance my position in my work field,oos,True,13,67,-1,15,oos_test:626
+oos_test,513,is the movie avatar culturally insensitive,oos,True,6,42,-1,10,oos_test:513
+oos_test,859,how do you relieve a hangover,oos,True,6,29,-1,9,oos_test:859
+oos_test,136,sell three calls of of nvda,oos,True,6,27,-1,10,oos_test:136
+oos_test,811,how much does it cost to use the parking garage downtown,oos,True,11,56,-1,13,oos_test:811
+oos_test,76,what is my checking account number,oos,True,6,34,-1,8,oos_test:76
+oos_test,636,how many dvds do i currently have on file,oos,True,9,41,-1,11,oos_test:636
+oos_test,973,is gambling legal in my state,oos,True,6,29,-1,8,oos_test:973
+oos_test,938,are polar bears on the endangered species list,oos,True,8,46,-1,10,oos_test:938
+oos_test,899,what movie is it that says today is a good day to die,oos,True,13,53,-1,15,oos_test:899
+oos_test,280,what is the warranty on my microwave,oos,True,7,36,-1,10,oos_test:280
+oos_test,883,what supplies do i need to clean my car,oos,True,9,39,-1,11,oos_test:883
+oos_test,761,how many hits have i done today,oos,True,7,31,-1,9,oos_test:761
+oos_test,319,what causes dyslexia,oos,True,3,20,-1,8,oos_test:319
+oos_test,549,scan my photos and tell me which hair style is most suiting for my face,oos,True,15,71,-1,18,oos_test:549
+oos_test,174,what is the extra digits that are sometimes included on my zip code,oos,True,13,67,-1,15,oos_test:174
+oos_test,371,how much is the new nikon camera,oos,True,7,32,-1,10,oos_test:371
+oos_test,527,look up which animal is represented in this year's chinese new year,oos,True,12,67,-1,16,oos_test:527
+oos_test,210,what channel is cw on,oos,True,5,21,-1,7,oos_test:210
+oos_test,235,what does water taste like,oos,True,5,26,-1,7,oos_test:235
+oos_test,101,how can i get a better rate on my card,oos,True,10,38,-1,12,oos_test:101
+oos_test,986,how many kilowatts have i used this month,oos,True,8,41,-1,13,oos_test:986
+oos_test,902,which actors have played more than 1 comic book character,oos,True,10,57,-1,12,oos_test:902
+oos_test,947,put on an educational program about buddhism,oos,True,7,44,-1,9,oos_test:947
+oos_test,346,what is the safest model of airplane to fly in,oos,True,10,46,-1,13,oos_test:346
+oos_test,139,how do i add someone to my account,oos,True,8,34,-1,10,oos_test:139
+oos_test,621,give me a list of the biographies written by nyu professors after 2001,oos,True,13,70,-1,15,oos_test:621
+oos_test,499,how long does it take to call an ambulance,oos,True,9,42,-1,11,oos_test:499
+oos_test,370,tell me about that kind of cameras,oos,True,7,34,-1,9,oos_test:370
+oos_test,198,which element on the periodic table is k,oos,True,8,40,-1,10,oos_test:198
+oos_test,687,what is the lifespan of a border collie,oos,True,8,39,-1,11,oos_test:687
+oos_test,584,what's the current prevailing interest rate for mortgages in my area,oos,True,11,68,-1,16,oos_test:584
+oos_test,901,is michonne wrong for not working with the kingdom to put on the fair,oos,True,14,69,-1,18,oos_test:901
+oos_test,59,can you tell me how to clean a fish tank,oos,True,10,40,-1,12,oos_test:59
+oos_test,328,where does jiu jitsu originate,oos,True,5,30,-1,9,oos_test:328
+oos_test,96,can you tell me today's headlines pleasei,oos,True,7,41,-1,12,oos_test:96
+oos_test,312,how many homeless people are there,oos,True,6,34,-1,8,oos_test:312
+oos_test,974,fold my hand,oos,True,3,12,-1,5,oos_test:974
+oos_test,299,fun gift ideas to give to grandparents,oos,True,7,38,-1,9,oos_test:299
+oos_test,277,how do you unclog a toilet,oos,True,6,26,-1,10,oos_test:277
+oos_test,924,is the polar vortex of 2019 apart of global warming,oos,True,10,51,-1,12,oos_test:924
+oos_test,601,start a portfolio on venture capital funding for me to look over,oos,True,12,64,-1,14,oos_test:601
+oos_test,439,what's the newspaper today,oos,True,4,26,-1,8,oos_test:439
+oos_test,837,"email my boss, tell him i wont be in today",oos,True,10,42,-1,14,oos_test:837
+oos_test,570,can you tell me what key frank zappa's keep it greasy is in,oos,True,13,59,-1,18,oos_test:570
+oos_test,879,answer the phone,oos,True,3,16,-1,5,oos_test:879
+oos_test,261,what color is water,oos,True,4,19,-1,6,oos_test:261
+oos_test,578,look up the top 3 selling post modern artists in the united states,oos,True,13,66,-1,15,oos_test:578
+oos_test,23,what's at movies,oos,True,3,16,-1,7,oos_test:23
+oos_test,30,what is the population of south africa,oos,True,7,38,-1,9,oos_test:30
+oos_test,617,pull up the classifieds and read the career section to me,oos,True,11,57,-1,14,oos_test:617
+oos_test,10,how do i get red wine out of a couch cushion,oos,True,11,44,-1,13,oos_test:10
+oos_test,221,how do i best deal with the airport,oos,True,8,35,-1,10,oos_test:221
+oos_test,820,tell me the best way to freshen the smell in my car,oos,True,12,51,-1,15,oos_test:820
+oos_test,296,are your step-parent's parents considered your grandparents,oos,True,7,59,-1,13,oos_test:296
+oos_test,54,can you delete my saved credit card,oos,True,7,35,-1,10,oos_test:54
+oos_test,542,where is the best place to mine for gold,oos,True,9,40,-1,11,oos_test:542
+oos_test,209,i want to find new cyberpunk fiction books,oos,True,8,42,-1,12,oos_test:209
+oos_test,604,i'd like to hire a wedding planner and need help finding one,oos,True,12,60,-1,16,oos_test:604
+oos_test,692,call an uber to take me to the closest grocery store,oos,True,11,52,-1,13,oos_test:692
+oos_test,662,detail a list of possible job openings in the miami public school system,oos,True,13,72,-1,15,oos_test:662
+oos_test,866,save my text on my laptop hard drive,oos,True,8,36,-1,10,oos_test:866
+oos_test,70,am i too old to be a sugar babyo,oos,True,9,32,-1,12,oos_test:70
+oos_test,543,when was the gold rush,oos,True,5,22,-1,7,oos_test:543
+oos_test,107,what are the highest-rated android phones,oos,True,6,41,-1,10,oos_test:107
+oos_test,493,can you tell me the purpose of a safe deposit box,oos,True,11,49,-1,13,oos_test:493
+oos_test,590,can a robot really travel back in time,oos,True,8,38,-1,10,oos_test:590
+oos_test,741,what are the words to the chorus for this song,oos,True,10,46,-1,12,oos_test:741
+oos_test,292,what's the average score on a round of golf,oos,True,9,43,-1,13,oos_test:292
+oos_test,289,can you really get arrested for yelling fire in a crowded theater,oos,True,12,65,-1,14,oos_test:289
+oos_test,652,tell me how i can file a pleading in circuit court,oos,True,11,50,-1,13,oos_test:652
+oos_test,39,is anything being newscasted about the threat of famine in chadu,oos,True,11,64,-1,15,oos_test:39
+oos_test,589,finish the final touches on my newest robotic creation,oos,True,9,54,-1,11,oos_test:589
+oos_test,307,how do you repel a bear when you're out on a hike,oos,True,12,49,-1,17,oos_test:307
+oos_test,679,tell me who has the cheapest watch bands on ebay,oos,True,10,48,-1,14,oos_test:679
+oos_test,66,can you list all channels of a certain category,oos,True,9,47,-1,11,oos_test:66
+oos_test,275,is it ok to feed dogs people food,oos,True,8,33,-1,10,oos_test:275
+oos_test,67,where does jelly come from,oos,True,5,26,-1,7,oos_test:67
+oos_test,318,how many people have insomnia,oos,True,5,29,-1,9,oos_test:318
+oos_test,548,how many people still live on greenland,oos,True,7,39,-1,9,oos_test:548
+oos_test,998,locate jenny at her present position,oos,True,6,36,-1,8,oos_test:998
+oos_test,714,what kinds of cereal are gluten free,oos,True,7,36,-1,11,oos_test:714
+oos_test,753,aquire the soundtracks from the movie if i stay and add them to my ipod,oos,True,15,71,-1,19,oos_test:753
+oos_test,327,what is the highest belt in karate,oos,True,7,34,-1,9,oos_test:327
+oos_test,382,how many calories does doing 20 situps burn,oos,True,8,43,-1,12,oos_test:382
+oos_test,451,what's the cost of a good pegboard,oos,True,7,34,-1,12,oos_test:451
+oos_test,522,add color to the black and white photos,oos,True,8,39,-1,10,oos_test:522
+oos_test,218,give me information about the element carbon and its reactions with hydrogen,oos,True,12,76,-1,14,oos_test:218
+oos_test,787,find a cleaner that specializes in suede,oos,True,7,40,-1,10,oos_test:787
+oos_test,436,who won in the gsw vs suns game last night,oos,True,10,42,-1,13,oos_test:436
+oos_test,764,can you group my photos by location,oos,True,7,35,-1,9,oos_test:764
+oos_test,88,can you mark this note as important,oos,True,7,35,-1,9,oos_test:88
+oos_test,63,what is that crunchy stuff on creme bruleo,oos,True,8,42,-1,14,oos_test:63
+oos_test,826,are we allowed to wash our cars during the drought,oos,True,10,50,-1,12,oos_test:826

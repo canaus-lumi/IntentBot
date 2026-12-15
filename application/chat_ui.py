@@ -15,7 +15,7 @@ DOMAIN = {
     label: domain for domain, labels in json.loads((ASSETS / "domains.json").read_text()).items()
     for label in labels
 }
-MODELS = {"distilbert": "DistilBERT", "baseline": "TF-IDF + Logistic Regression"}
+MODELS = {"adaptive": "Adaptive", "baseline": "Traditional ML", "distilbert": "DistilBERT", "pure_llm": "Pure LLM"}
 EXAMPLES = ("Add milk to my shopping list.", "What is the weather in London?",
             "Remind me about my meeting at 3 pm.", "Explain quantum entanglement.")
 
@@ -37,27 +37,42 @@ def markup(message):
     avatar = icon("user" if user else "bot", "ib-avatar")
     content = f'<div class="ib-copy">{escape(str(message["content"]))}</div>'
     if result:
-        label = result["predicted_intent"]
-        rejected = not result["accepted"]
+        label = result.get("predicted_intent")
+        known = result.get("prediction_available", bool(label))
+        rejected = known and not result["accepted"]
         domain = "rejected" if rejected else DOMAIN.get(label, "neutral")
         theme = escape(domain.replace(" ", "-"), quote=True)
-        status = "Rejected · OOS" if rejected else "Accepted"
+        confidence = result.get("confidence")
         model = escape(MODELS.get(result["model"], result["model"]))
-        content += (
-            f'<div class="ib-meta {theme}"><span class="ib-pill">{escape(label)}</span>'
-            f'<span>Confidence {result["confidence"]:.2%}</span>'
-            f'<span>{model}</span><span>{result["inference_ms"]:.1f} ms</span>'
-            + ('<strong>Rejected · OOS</strong>' if rejected else '') + '</div>'
-            f'<details class="ib-details {theme}"><summary>Prediction Details</summary>'
-            f'<p class="ib-decision"><strong>{status}</strong> · Threshold {result["threshold"]:.3f}</p>'
-            '<p class="ib-top-label">Top 3 predicted intents</p>'
-        )
-        for candidate in result["top3"]:
+        content += f'<div class="ib-meta {theme}">'
+        if known and label:
+            content += f'<span class="ib-pill">{escape(label)}</span>'
+        if confidence is not None:
+            content += f'<span>Confidence {confidence:.2%}</span>'
+        content += f'<span>{model}</span></div><details class="ib-details {theme}"><summary>Prediction Details</summary>'
+        content += f'<p><strong>{escape(result["status"])}</strong></p>'
+        fields = {
+            "Routing": " → ".join(result.get("routing_path", [])) or None,
+            "Classification": result.get("classification_ms"),
+            "Generation": result.get("generation_ms"),
+            "End-to-end": result.get("end_to_end_ms"),
+            "Input tokens": result.get("input_tokens"),
+            "Output tokens": result.get("output_tokens"),
+            "Total tokens": result.get("total_tokens"),
+            "API calls": result.get("api_calls"),
+            "API cost": result.get("api_cost"),
+        }
+        for name, value in fields.items():
+            rendered = ("N/A" if value is None else
+                        f"{value:.1f} ms" if name in ("Classification","Generation","End-to-end")
+                        else str(value))
+            content += f'<p>{name}: {escape(rendered)}</p>'
+        if result.get("api_error"):
+            content += f'<p>{escape(result["api_error"])}</p>'
+        for candidate in result.get("top3", []):
             p = min(1.0, max(0.0, float(candidate["probability"])))
             content += (f'<div class="ib-prob"><span>{escape(candidate["intent"])}</span><span>{p:.2%}</span>'
                         f'<progress max="1" value="{p}" aria-label="{escape(candidate["intent"], quote=True)}"></progress></div>')
-        if result.get("truncated"):
-            content += '<p>Input truncated to 64 tokens.</p>'
         content += '</details>'
     side = "user" if user else "bot"
     return (f'<article class="ib-turn ib-{side}" aria-label="{author}">{avatar}'
@@ -99,3 +114,29 @@ def render_chat():
                 reply = {"role": "assistant", "content": error or result["reply"], "result": result}
                 history.append(reply)
                 st.html(markup(reply))
+
+
+def compare():
+    with st.form("ib_compare"):
+        text = st.text_input("English request", max_chars=2000)
+        submit = st.form_submit_button("Compare")
+    if submit and text.strip():
+        from concurrent.futures import ThreadPoolExecutor
+        api = os.environ.get("INTENTBOT_API_URL", "http://127.0.0.1:8000")
+        with st.spinner("Running both methods…"), ThreadPoolExecutor(2) as executor:
+            futures = [executor.submit(chat, api, text.strip(), mode) for mode in ("adaptive","pure_llm")]
+            st.session_state.ib_comparison = [future.result() for future in futures]
+    comparison = st.session_state.get("ib_comparison")
+    if comparison:
+        for column, title, (result,error) in zip(st.columns(2),("Adaptive + LLM","Pure LLM"),comparison):
+            with column:
+                st.subheader(title)
+                st.html(markup({"role":"assistant","content":error or result["reply"],"result":result}))
+                if result:
+                    for key in ("end_to_end_ms","input_tokens","output_tokens","total_tokens","api_calls","api_cost"):
+                        st.write(key.replace("_"," ").capitalize(),result.get(key) if result.get(key) is not None else "N/A")
+        left,right = (x[0] for x in comparison)
+        if left and right and left["prediction_available"] and right["prediction_available"] and not (left["api_error"] or right["api_error"]):
+            st.caption(f'Adaptive minus Pure LLM: {left["end_to_end_ms"]-right["end_to_end_ms"]:+.1f} ms.')
+            if left["usage_complete"] and right["usage_complete"]:
+                st.caption(f'Total tokens difference: {left["total_tokens"]-right["total_tokens"]:+d}.')

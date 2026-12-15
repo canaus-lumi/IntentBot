@@ -1,0 +1,51 @@
+split,source_index,text,intent,is_oos,word_count,character_count,label_id,token_count,sample_id
+test,1047,what transactions did i make on electronics this morning after 6am,transactions,False,11,66,129,14,test:1047
+test,1125,"pull up my electric bill, i want to pay it",pay_bill,False,10,42,83,13,test:1125
+test,1133,i know i should pay my electric bill,pay_bill,False,8,36,83,10,test:1133
+test,45,"transfer seventeen dollars from rbs to woodforest account, please",transfer,False,9,65,130,15,test:45
+test,2127,"lost report card, need new one",report_lost_card,False,6,30,99,9,test:2127
+test,285,give me tips on improving my credit score,improve_credit_score,False,8,41,53,10,test:285
+test,293,"""where is improve the credit score",improve_credit_score,False,6,34,53,9,test:293
+test,1095,i wanna check my rewards for my credit card,rewards_balance,False,9,43,104,11,test:1095
+test,2427,oliver garden reviews,restaurant_reviews,False,3,21,102,5,test:2427
+test,3075,tell me the ingredients to make an apple pie,ingredients_list,False,9,44,56,11,test:3075
+test,3083,what ingredients are in filet mignon,ingredients_list,False,6,36,56,10,test:3083
+test,1065,"can you suggest a french restaurant, please",restaurant_suggestion,False,7,43,103,10,test:1065
+test,4107,i want what i'm listening to to be added to my chill playlist,update_playlist,False,13,61,136,18,test:4107
+test,3795,is milk one of the things i need to buy,shopping_list,False,10,39,111,12,test:3795
+test,3803,what things are on my shopping list today,shopping_list,False,8,41,111,10,test:3803
+test,2955,tell me the song that is currently playing,what_song,False,8,42,144,10,test:2955
+test,4437,will i encounter traffic,traffic,False,4,24,128,6,test:4437
+test,705,can you teach me how to change my oil in my car,oil_change_how,False,12,47,78,14,test:705
+test,713,how would i replace my oil and what sort of oil should i use,oil_change_how,False,14,60,78,16,test:713
+test,1725,get a uber for two to go to a romantic dinner at mcdonalds,uber,False,13,58,135,16,test:1725
+test,1437,what are some fun local experiences in canada,travel_suggestion,False,8,45,134,10,test:1437
+test,2565,what do i need for a plug in wales,plug_type,False,9,34,87,11,test:2565
+test,2573,is a socket converter necessary if i'm travelling to london,plug_type,False,10,59,87,15,test:2573
+test,3435,"do you think my shots would be needed, before traveling to columbia",vaccines,False,12,67,138,15,test:3435
+test,87,set a timer for 5 minutes from now,timer,False,8,34,122,10,test:87
+test,1995,ai roll the dice,roll_dice,False,4,16,105,6,test:1995
+test,2003,can you roll a ten sided die and tell me the number,roll_dice,False,12,51,105,14,test:2003
+test,3255,how is the weather,weather,False,4,18,140,6,test:3255
+test,3297,what is the price of my state taxes that i owe,taxes,False,11,46,117,13,test:3297
+test,255,can i take pto from the end of the month to the 5th of the next month,pto_request,False,17,69,89,20,test:255
+test,263,can i purchase a vacation using this,pto_request,False,7,36,89,9,test:263
+test,2295,i need a w2 form from,w2,False,6,21,139,9,test:2295
+test,2727,what is the name of the place you work at,who_do_you_work_for,False,10,41,147,12,test:2727
+test,1965,i would like to thank you ai,thank_you,False,7,28,120,9,test:1965
+test,1973,thanks for your help!,thank_you,False,4,21,120,7,test:1973
+test,885,what was the company that designed you,who_made_you,False,7,38,148,9,test:885
+test,3357,get out of whisper mode,whisper_mode,False,5,23,146,7,test:3357
+test,1605,it is no,no,False,3,8,76,5,test:1605
+test,1613,nope not it,no,False,3,11,76,5,test:1613
+test,1395,okay,yes,False,1,4,149,3,test:1395
+oos_test,67,where does jelly come from,oos,True,5,26,-1,7,oos_test:67
+oos_test,578,look up the top 3 selling post modern artists in the united states,oos,True,13,66,-1,15,oos_test:578
+oos_test,107,what are the highest-rated android phones,oos,True,6,41,-1,10,oos_test:107
+oos_test,277,how do you unclog a toilet,oos,True,6,26,-1,10,oos_test:277
+oos_test,299,fun gift ideas to give to grandparents,oos,True,7,38,-1,9,oos_test:299
+oos_test,59,can you tell me how to clean a fish tank,oos,True,10,40,-1,12,oos_test:59
+oos_test,371,how much is the new nikon camera,oos,True,7,32,-1,10,oos_test:371
+oos_test,679,tell me who has the cheapest watch bands on ebay,oos,True,10,48,-1,14,oos_test:679
+oos_test,811,how much does it cost to use the parking garage downtown,oos,True,11,56,-1,13,oos_test:811
+oos_test,521,can you colorize a black and white photo,oos,True,8,40,-1,11,oos_test:521

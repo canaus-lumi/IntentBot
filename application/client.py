@@ -5,7 +5,7 @@ import requests
 def chat(base_url, text, model):
     start=time.perf_counter()
     try:
-        response=requests.post(base_url.rstrip('/')+'/chat',json={'text':text,'model':model},timeout=(3,30))
+        response=requests.post(base_url.rstrip('/')+'/chat',json={'text':text,'model':model},timeout=(3,110))
         if response.status_code != 200:
             return None, f'API request failed (HTTP {response.status_code}). Check the input or model availability.'
         result=response.json()
