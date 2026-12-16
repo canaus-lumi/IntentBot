@@ -56,7 +56,7 @@ turn pairs can be sent to the provider. Do not enter sensitive information or pa
 
 **Custom local provider** · Copy `.env.example` to `.env` in the project root. Set all three fields
 using the same provider, including the HTTPS base URL (up to /v1 if applicable) and exact model ID.
-Restart the backend. Never commit that file. Hosted mode ignores these shared credentials.
+Restart the backend. Never commit that file.
 HTTP 401/403 usually means key or region issues, 400/404 model or format issues, and 429 quota limits.
 If a provider cannot stream or return valid JSON, select a compatible model.
 
@@ -64,4 +64,4 @@ If a provider cannot stream or return valid JSON, select a compatible model.
 
 Run `python launch_intentbot.py --check` in the installed environment for a temporary local health and
 calculator test. Run `python -m unittest discover -s tests -v` for the offline test suite.
-Keep the backend on loopback. Only Streamlit should be public. See the [project guide](../README.md) for Docker.
+Keep the backend on loopback. Run both services locally. See the [project guide](../README.md) for evaluation and setup.

@@ -5,8 +5,8 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
 ROOT_FILES = {"README.md", "THIRD_PARTY_NOTICES.md", "download_models.py", ".env.example",
-              "Dockerfile", ".dockerignore", "Start_IntentBot.bat", "launch_intentbot.py",
-              "publish_space.py", ".gitignore"}
+              "Start_IntentBot.bat", "launch_intentbot.py",
+              ".gitignore"}
 BLOCK = {".joblib", ".safetensors", ".pt", ".pth", ".bin", ".pkl", ".onnx", ".ckpt",
          ".mp4", ".m4a", ".key", ".pem", ".log", ".zip", ".sqlite3", ".pyc"}
 
@@ -17,7 +17,7 @@ def build():
     members = []
     for name in paths:
         path = ROOT / name
-        if not (name.startswith(("source_code/", "application/", "tests/", "docs/", "licenses/", "web/"))
+        if not (name.startswith(("source_code/", "application/", "tests/", "docs/", "licenses/"))
                 or name in ROOT_FILES or (name.startswith("STAGE") and name.endswith("_RESULTS.md"))):
             continue
         if (path.suffix.lower() in BLOCK or path.is_symlink() or ROOT not in path.resolve().parents

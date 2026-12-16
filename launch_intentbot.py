@@ -70,16 +70,8 @@ def wait_ready(process, url):
 def main():
     os.chdir(ROOT)
     models()
-    if "--models-only" in sys.argv:
-        return
-    hosted = "--hosted" in sys.argv
-    if hosted:
-        # Shared demos only use the visitor's explicit session connection.
-        for name in ("LLM_API_KEY", "LLM_BASE_URL", "LLM_MODEL"):
-            os.environ.pop(name, None)
-        os.environ["INTENTBOT_HOSTED"] = "1"
     print("[4/4] Starting IntentBot...", flush=True)
-    api, ui = (8000, 7860) if hosted else (port(8000), port(8501))
+    api, ui = (port(8000), port(8501))
     base, page = f"http://{HOST}:{api}", f"http://{HOST}:{ui}"
     os.environ.update(INTENTBOT_API_URL=base, HF_HUB_OFFLINE="1", NO_PROXY=HOST + ",localhost")
     processes = []
@@ -90,7 +82,7 @@ def main():
         if health["status"] != "ok":
             raise RuntimeError(health["errors"])
         processes.append(subprocess.Popen([sys.executable, "-m", "streamlit", "run",
-            "application/app.py", "--server.address", "0.0.0.0" if hosted else HOST, "--server.port", str(ui),
+            "application/app.py", "--server.address", HOST, "--server.port", str(ui),
             "--server.headless", "true", "--browser.gatherUsageStats", "false",
             "--theme.base", "light", "--theme.primaryColor", "#D95787"]))
         wait_ready(processes[1], page + "/_stcore/health")
@@ -102,8 +94,7 @@ def main():
             print("PASS: both models loaded, UI ready, calculator returned 49.")
             return
         print(f"Open {page} | Keep this window open. Press Ctrl+C to stop.", flush=True)
-        if not hosted:
-            webbrowser.open(page)
+        webbrowser.open(page)
         while all(p.poll() is None for p in processes):
             time.sleep(1)
         raise RuntimeError("A service stopped unexpectedly.")
