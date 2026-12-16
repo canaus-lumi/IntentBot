@@ -19,7 +19,7 @@ def main():
     args = parser.parse_args()
     if args.repo_id == 'OWNER/REPO' or args.revision == 'COMMIT_SHA':
         parser.error('Model has not been configured. Supply the real repository and revision.')
-    root = Path(__file__).resolve().parent / 'local_models'
+    root = Path(__file__).resolve().parents[1] / 'local_models'
     if any((root / name).exists() for name in REQUIRED):
         parser.error('Existing model directory detected. Back up/move it manually; nothing was overwritten.')
     from huggingface_hub import snapshot_download

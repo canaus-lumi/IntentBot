@@ -37,6 +37,7 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+!application/.env.example
 .streamlit/secrets.toml
 *.pem
 *.key

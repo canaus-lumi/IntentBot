@@ -1,6 +1,6 @@
 @echo off
 setlocal
-cd /d "%~dp0"
+cd /d "%~dp0.."
 set "PYTHONUTF8=1"
 set "UV_CACHE_DIR=%CD%\.intentbot\cache"
 set "UV_PYTHON_INSTALL_DIR=%CD%\.intentbot\python"
@@ -30,7 +30,7 @@ if not errorlevel 1 goto run
 if errorlevel 1 goto fail
 copy /y application\requirements.txt .intentbot\installed.txt >nul
 :run
-"%PY%" launch_intentbot.py %*
+"%PY%" application\launch_intentbot.py %*
 if errorlevel 1 goto fail
 exit /b 0
 :fail

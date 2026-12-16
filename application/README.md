@@ -1,7 +1,7 @@
 # IntentBot | Running the application
 
 **Windows 10/11 x64** · Extract the complete archive to a writable folder. Double-click
-`Start_IntentBot.bat` in the project root. Keep the console open. Allow at least 5 GB of
+`Start_IntentBot.bat` inside application. Keep the console open. Allow at least 5 GB of
 free space and an internet connection on first launch. Use Ctrl+C to stop.
 The console prints the actual URL if port 8501 was already occupied.
 
@@ -11,7 +11,7 @@ The console prints the actual URL if port 8501 was already occupied.
 python3.14 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r application/requirements.txt
-python launch_intentbot.py
+python application/launch_intentbot.py
 ```
 
 The launcher retrieves [both trained model bundles](https://huggingface.co/canaus821/IntentBot/tree/476a07cb076398331b1dbdfa1706cc2560f5b325) and verifies the ten files against
@@ -54,7 +54,7 @@ private FastAPI process, and is forwarded to the selected provider. It is held i
 The app does not save it to disk or include it in chat history. Prompts and up to four accepted
 turn pairs can be sent to the provider. Do not enter sensitive information or paste keys into chat.
 
-**Custom local provider** · Copy `.env.example` to `.env` in the project root. Set all three fields
+**Custom local provider** · Copy `application/.env.example` to `.env` in the project root. Set all three fields
 using the same provider, including the HTTPS base URL (up to /v1 if applicable) and exact model ID.
 Restart the backend. Never commit that file.
 HTTP 401/403 usually means key or region issues, 400/404 model or format issues, and 429 quota limits.
@@ -62,6 +62,6 @@ If a provider cannot stream or return valid JSON, select a compatible model.
 
 ## Verification
 
-Run `python launch_intentbot.py --check` in the installed environment for a temporary local health and
-calculator test. Run `python -m unittest discover -s tests -v` for the offline test suite.
-Keep the backend on loopback. Run both services locally. See the [project guide](../README.md) for evaluation and setup.
+Run `python application/launch_intentbot.py --check` in the installed environment for a temporary local health and
+calculator test. Run `python -m unittest discover -s application/tests -v` for the offline test suite.
+Keep the backend on loopback. Run both services locally. See the [project guide](PROJECT.md) for evaluation and setup.

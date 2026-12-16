@@ -11,7 +11,7 @@ import webbrowser
 
 import requests
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 REV = "476a07cb076398331b1dbdfa1706cc2560f5b325"
 HOST = "127.0.0.1"
 

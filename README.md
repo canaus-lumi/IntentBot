@@ -17,7 +17,7 @@ CUHK · IERG4320 / IEMS5726A · Data Science in Practice
 ## Try IntentBot on Windows
 
 1. Download the ZIP from **Code → Download ZIP** and extract it to a short, writable path such as `D:\Demo`. Allow at least 5 GB of free space.
-2. Double-click **Start_IntentBot.bat** in the extracted folder. Keep the window open. The browser opens once both models and the web app are ready.
+2. Double-click **application/Start_IntentBot.bat** in the extracted folder. Keep the window open. The browser opens once both models and the web app are ready.
 3. In **Chat**, choose **Adaptive Routing** and try **What is 7 x 7?** (expected answer **49**). Then try **Add milk to my shopping list.** followed by **What is on my shopping list?**
 
 Windows 10/11 x64 with PowerShell is required for this shortcut. First launch needs internet access to PyPI, GitHub (if Python 3.14 is missing) and [Hugging Face](https://huggingface.co/canaus821/IntentBot/tree/476a07cb076398331b1dbdfa1706cc2560f5b325). Allow several minutes. The launcher checks the installer and model hashes, stores its environment under `.intentbot` and saves weights under `local_models`. No training, Git, administrator access or API key is required. If a download fails, check connectivity and run the launcher again.
@@ -36,7 +36,7 @@ The project investigates three related questions: how accurately lightweight cla
 
 The accuracy and timing figures refer to the offline experiments described below, not to end-to-end LLM response performance.
 
-![Earlier V2 chat interface](docs/screenshots/01-chat.png)
+![Earlier V2 chat interface](application/docs/screenshots/01-chat.png)
 
 ## Application Demo
 
@@ -48,14 +48,14 @@ The Streamlit interface provides four views: **Chat**, **Model Arena**, **Intent
 
 | Service routing | Working shopping list |
 | :---: | :---: |
-| ![External service routing card](docs/screenshots/02-service-card.png) | ![SQLite shopping list](docs/screenshots/03-shopping-list.png) |
+| ![External service routing card](application/docs/screenshots/02-service-card.png) | ![SQLite shopping list](application/docs/screenshots/03-shopping-list.png) |
 | **Intent Explorer** | **Model Arena** |
-| ![Intent Explorer](docs/screenshots/04-intent-explorer.png) | ![Model Arena](docs/screenshots/06-model-arena.png) |
+| ![Intent Explorer](application/docs/screenshots/04-intent-explorer.png) | ![Model Arena](application/docs/screenshots/06-model-arena.png) |
 
 <details>
 <summary>Model Evaluation dashboard</summary>
 
-![Model Evaluation](docs/screenshots/05-model-evaluation.png)
+![Model Evaluation](application/docs/screenshots/05-model-evaluation.png)
 
 </details>
 
@@ -106,7 +106,7 @@ The project uses [CLINC150](https://github.com/clinc/oos-eval), introduced by La
 - Encode text for DistilBERT using input IDs, attention masks and a maximum length of 64 tokens. No original dataset examples required truncation under the recorded tokenizer.
 - Use normalized, attention-mask mean-pooled DistilBERT representations for the offline semantic detector. Class references are computed from the 15,000 known training examples only.
 
-[Preprocessing notebook](source_code/01_data_preprocessing.ipynb) · [Quality audit](source_code/statistics/quality_checks.json) · [Stage 1 report](STAGE1_RESULTS.md)
+[Preprocessing notebook](source_code/01_data_preprocessing.ipynb) · [Quality audit](source_code/statistics/quality_checks.json) · [Stage 1 report](source_code/STAGE1_RESULTS.md)
 
 ## Methodology
 
@@ -132,7 +132,7 @@ flowchart LR
     E --> F[150 logits and softmax]
 ```
 
-[Baseline notebook](source_code/02_baseline.ipynb) · [DistilBERT notebook](source_code/03_distilbert.ipynb) · [Training report](STAGE2_RESULTS.md)
+[Baseline notebook](source_code/02_baseline.ipynb) · [DistilBERT notebook](source_code/03_distilbert.ipynb) · [Training report](source_code/STAGE2_RESULTS.md)
 
 ### Rejection and adaptive routing
 
@@ -171,7 +171,7 @@ flowchart TD
 
 FastAPI loads saved classifiers once. Rejected local requests never reach generation or tools. Pure LLM incurs its initial provider call even if the result is OOS. Shopping-list state is scoped by conversation; Arena uses separate namespaces for each model to avoid duplicate mutations.
 
-[Service routing architecture](docs/SERVICE_ROUTING.md)
+[Service routing architecture](application/docs/SERVICE_ROUTING.md)
 
 ## Experimental Results
 
@@ -243,7 +243,7 @@ Use the [Windows shortcut](#try-intentbot-on-windows) or run the commands below 
 python3.14 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r application/requirements.txt
-python launch_intentbot.py
+python application/launch_intentbot.py
 ~~~
 
 The launcher checks the [pinned model snapshot](https://huggingface.co/canaus821/IntentBot/tree/476a07cb076398331b1dbdfa1706cc2560f5b325) against the SHA-256 manifest, fetches missing files and starts both services. FastAPI and Streamlit default to 8000 and 8501 on loopback. Busy ports are replaced automatically. Use the printed URL. Leave the console open.
@@ -257,8 +257,8 @@ The launcher checks the [pinned model snapshot](https://huggingface.co/canaus821
 Run these in the installed Python environment. On Windows use .intentbot\env\Scripts\python.exe instead of python. The first command runs a temporary instance. The final command needs a running key-free backend, with INTENTBOT_API_URL set if the port differs from 8000.
 
 ~~~sh
-python launch_intentbot.py --check
-python -m unittest discover -s tests -v
+python application/launch_intentbot.py --check
+python -m unittest discover -s application/tests -v
 python application/test_application.py
 ~~~
 
@@ -266,48 +266,12 @@ The release suite covers the real local classifiers, all 17 prompts, fallback, r
 
 ### Course archive
 
-From a clean Git checkout run **python application/package_stage4.py** to produce **IntentBot-Submission.zip**. The archive includes the pipeline in source_code and the deployable app and model link in application, plus launch scripts, documentation and tests. Submit the report and demonstration video separately. No model weights, real keys or local environments belong in the ZIP.
+Download the ZIP from GitHub and extract the entire project. Open **application/Start_IntentBot.bat** on Windows. Keep the two directories together.
 
-## Repository Structure
+- **source_code/** contains the data, notebooks, training and evaluation code, plots and historical stage reports.
+- **application/** contains the launcher, FastAPI and Streamlit code, model download instructions, deployment tests and documentation. See [MODEL_LINK.md](application/MODEL_LINK.md).
 
-```text
-IntentBot/
-├── README.md
-├── Start_IntentBot.bat
-├── launch_intentbot.py
-├── download_models.py
-├── .env.example
-├── STAGE1_RESULTS.md ... STAGE4_RESULTS.md
-├── application/
-│   ├── app.py                  # Streamlit entry point
-│   ├── main.py                 # FastAPI entry point
-│   ├── inference.py            # Saved classifier inference
-│   ├── routing.py              # Adaptive routing
-│   ├── service_dispatch.py     # Tool and service dispatch
-│   ├── intent_registry.json    # 150-label service registry
-│   ├── llm_client.py            # Remote generation
-│   ├── chat_ui.py               # Chat interface
-│   └── requirements.txt
-├── source_code/
-│   ├── 01_data_preprocessing.ipynb
-│   ├── 02_baseline.ipynb
-│   ├── 03_distilbert.ipynb
-│   ├── 04_evaluation.ipynb
-│   ├── adaptive_routing/
-│   ├── uncertainty_analysis/
-│   ├── llm_benchmark/
-│   ├── data/
-│   ├── statistics/
-│   └── figures/
-├── docs/
-│   ├── SERVICE_ROUTING.md
-│   └── screenshots/
-└── tests/
-    ├── test_oos_gate.py
-    └── test_service_dispatch.py
-```
-
-Model weights are downloaded separately into `local_models/`. Experiment directories retain prediction records, evaluation metrics and figures. Earlier stage reports describe historical versions of the application; this guide describes the current release.
+Submit the signed report and video separately. The downloaded archive excludes trained weights and private credentials.
 
 ## Limitations
 
@@ -326,7 +290,7 @@ Model weights are downloaded separately into `local_models/`. Experiment directo
 - Zaera et al. (2025). [Efficient Out-of-Scope Detection in Dialogue Systems via Uncertainty-Driven LLM Routing](https://aclanthology.org/2025.acl-industry.25/). Routing inspiration; not a reproduction.
 - Arora, Jain and Merugu (2024). [Intent Detection in the Age of LLMs](https://aclanthology.org/2024.emnlp-industry.114/). Semantic-scoring inspiration.
 
-[CLINC150 dataset and license](https://github.com/clinc/oos-eval/blob/master/LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Hosted model artifacts](https://huggingface.co/canaus821/IntentBot)
+[CLINC150 dataset and license](https://github.com/clinc/oos-eval/blob/master/LICENSE) · [Third-party notices](application/THIRD_PARTY_NOTICES.md) · [Hosted model artifacts](https://huggingface.co/canaus821/IntentBot)
 
 ## Acknowledgements
 
