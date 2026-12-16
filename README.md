@@ -36,7 +36,7 @@ The project investigates three related questions: how accurately lightweight cla
 
 The accuracy and timing figures refer to the offline experiments described below, not to end-to-end LLM response performance.
 
-![Earlier V2 chat interface](application/docs/screenshots/01-chat.png)
+![Adaptive Routing with the calculator and Intent Inspector](application/docs/screenshots/01-chat.png)
 
 ## Application Demo
 
@@ -44,9 +44,13 @@ Pure LLM in Chat answers general questions without invoking tools. An OOS label 
 
 **Chat → Quick prompts** has 77 examples in 15 groups, including 60 distinct intents across all 10 domains. Pick **Local tools** for calculation or time zones, **Shopping list** for a multi-step task, **Service cards** for unconnected integrations, **Language** for generation or template fallback, and **Rejection** for the limits of the classifier. The inspector shows the route, confidence, latency and actual API calls.
 
-**Model Arena** compares Traditional ML, Deep Learning and Adaptive Routing without a key. After a provider is connected, Pure LLM replaces Traditional ML. Connecting is optional. Follow the [provider and privacy guide](application/README.md#llm-settings) before sending requests. The repository screenshots show the earlier V2 layout; the current release adds session settings and grouped prompts.
+**Model Arena** compares Traditional ML, Deep Learning and Adaptive Routing without a key. After a provider is connected, Pure LLM replaces Traditional ML. Connecting is optional. Follow the [provider and privacy guide](application/README.md#llm-settings) before sending requests. Screenshots below show local inference and the Qwen setup dialog before connecting.
 
 The Streamlit interface provides four views: **Chat**, **Model Arena**, **Intent Explorer** and **Model Evaluation**. Chat supports session-local conversation history, Markdown, model switching, prediction inspection and streaming responses in the local classification modes. Arena compares predictions and responses across three modes; correctness is displayed only when a reference label is available.
+
+| Quick prompts | Qwen connection settings |
+| :---: | :---: |
+| ![Prompt groups](application/docs/screenshots/07-quick-prompts.png) | ![Qwen settings](application/docs/screenshots/08-qwen-settings.png) |
 
 | Service routing | Working shopping list |
 | :---: | :---: |
