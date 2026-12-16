@@ -1,0 +1,2792 @@
+{
+  "provenance": "Intent definitions and routing metadata curated for this application. Examples are the first three original training rows per intent.",
+  "intents": {
+    "freeze_account": {
+      "intent": "freeze_account",
+      "domain": "banking",
+      "display_name": "Freeze Account",
+      "description": "Handle a request about freeze account in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Freeze Account Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "can you block my chase account right away please",
+        "i want my chase account blocked immediately",
+        "i need you to block my chase account immediately"
+      ]
+    },
+    "routing": {
+      "intent": "routing",
+      "domain": "banking",
+      "display_name": "Routing",
+      "description": "Handle a request about routing in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Routing Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "where can i see the routing number for bmo",
+        "i need to know what my wife's account's routing number is",
+        "how do i locate my routing number for tax reasons"
+      ]
+    },
+    "pin_change": {
+      "intent": "pin_change",
+      "domain": "banking",
+      "display_name": "Pin Change",
+      "description": "Handle a request about pin change in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Pin Change Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "how do i change my pin for number for my abc bank account",
+        "what do i need to do to change my abc bank account pin number",
+        "i have no idea what the pin is for my checking account"
+      ]
+    },
+    "bill_due": {
+      "intent": "bill_due",
+      "domain": "banking",
+      "display_name": "Bill Due",
+      "description": "Handle a request about bill due in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Bill Due Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "when should i pay my bill by",
+        "when is my car insurance due",
+        "when's the gas bill due"
+      ]
+    },
+    "pay_bill": {
+      "intent": "pay_bill",
+      "domain": "banking",
+      "display_name": "Pay Bill",
+      "description": "Handle a request about pay bill in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Pay Bill Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "i want to pay my bill, please",
+        "pay my water bill with my charles schwab account",
+        "i'd like to pay my bill"
+      ]
+    },
+    "account_blocked": {
+      "intent": "account_blocked",
+      "domain": "banking",
+      "display_name": "Account Blocked",
+      "description": "Handle a request about account blocked in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Account Blocked Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "why is there a hold on my american saving bank account",
+        "i am nost sure why my account is blocked",
+        "why is there a hold on my capital one checking account"
+      ]
+    },
+    "interest_rate": {
+      "intent": "interest_rate",
+      "domain": "banking",
+      "display_name": "Interest Rate",
+      "description": "Handle a request about interest rate in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Interest Rate Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "i want to know my interest rate",
+        "tell me my interest rate",
+        "what interest rate am i paying"
+      ]
+    },
+    "min_payment": {
+      "intent": "min_payment",
+      "domain": "banking",
+      "display_name": "Min Payment",
+      "description": "Handle a request about min payment in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Min Payment Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "what's the minimum i owe on the car payment",
+        "what's the least amount i need to pay on the electric bill",
+        "what's the smallest amount i can pay on the water bill"
+      ]
+    },
+    "bill_balance": {
+      "intent": "bill_balance",
+      "domain": "banking",
+      "display_name": "Bill Balance",
+      "description": "Handle a request about bill balance in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Bill Balance Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "the bill for water and electricity is how much",
+        "what's my bill for water and electricity",
+        "for my water and electricity, how much is the bill"
+      ]
+    },
+    "transfer": {
+      "intent": "transfer",
+      "domain": "banking",
+      "display_name": "Fund Transfer",
+      "description": "Move money between accounts.",
+      "response_type": "service_card",
+      "service_name": "Bank Transfer Service",
+      "required_parameters": [
+        "Source",
+        "Recipient",
+        "Amount"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "i need $20000 transferred from my savings to my checking",
+        "complete a transaction from savings to checking of $20000",
+        "transfer $20000 from my savings account to checking account"
+      ]
+    },
+    "order_checks": {
+      "intent": "order_checks",
+      "domain": "banking",
+      "display_name": "Order Checks",
+      "description": "Handle a request about order checks in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Order Checks Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "what is the process to get some more checkbooks mailed to me",
+        "how do i get more checkbooks mailed to me",
+        "if i need more checkbooks maild to me what should i do"
+      ]
+    },
+    "balance": {
+      "intent": "balance",
+      "domain": "banking",
+      "display_name": "Account Balance",
+      "description": "View the balance of a bank account.",
+      "response_type": "service_card",
+      "service_name": "Account Query API",
+      "required_parameters": [
+        "Bank",
+        "Account"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "savings account balance at chase bank please",
+        "check chase bank for my checking balance",
+        "what is my checking account balance at chase"
+      ]
+    },
+    "spending_history": {
+      "intent": "spending_history",
+      "domain": "banking",
+      "display_name": "Spending History",
+      "description": "Handle a request about spending history in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Spending History Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "how much did i spend at restaurants last week",
+        "how much have i spent lately on eating out",
+        "what did i spend at the grocery store yesterday"
+      ]
+    },
+    "transactions": {
+      "intent": "transactions",
+      "domain": "banking",
+      "display_name": "Transactions",
+      "description": "Handle a request about transactions in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Transactions Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "before i make my mastercard payment can you tell me what i've recently charged on it",
+        "please tell me all of my recent transactions",
+        "i want to pay my amazon credit card but i need to know the last few transactions"
+      ]
+    },
+    "report_fraud": {
+      "intent": "report_fraud",
+      "domain": "banking",
+      "display_name": "Report Fraud",
+      "description": "Handle a request about report fraud in the banking domain.",
+      "response_type": "service_card",
+      "service_name": "Report Fraud Service",
+      "required_parameters": [
+        "Bank or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dcf2e7",
+      "examples": [
+        "i'm afraid this charge on my account is fraud",
+        "i think there's fraud on my account",
+        "i think i have fraud on my account from walmart"
+      ]
+    },
+    "replacement_card_duration": {
+      "intent": "replacement_card_duration",
+      "domain": "credit_cards",
+      "display_name": "Replacement Card Duration",
+      "description": "Handle a request about replacement card duration in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Replacement Card Duration Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "tell me about today weather",
+        "can my debit card be replaced quickly",
+        "how long does visa take to get me a new card"
+      ]
+    },
+    "expiration_date": {
+      "intent": "expiration_date",
+      "domain": "credit_cards",
+      "display_name": "Expiration Date",
+      "description": "Handle a request about expiration date in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Expiration Date Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "how long til my visa card expires",
+        "on what date does my visa card expires",
+        "on what month and year does my card expire"
+      ]
+    },
+    "damaged_card": {
+      "intent": "damaged_card",
+      "domain": "credit_cards",
+      "display_name": "Damaged Card",
+      "description": "Handle a request about damaged card in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Damaged Card Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "let my credit card company know that my card split in half",
+        "how do you report a burned debit card",
+        "my card split in half, how do i report it"
+      ]
+    },
+    "improve_credit_score": {
+      "intent": "improve_credit_score",
+      "domain": "credit_cards",
+      "display_name": "Improve Credit Score",
+      "description": "Provide a conversational response for improve credit score.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#ede4fa",
+      "examples": [
+        "what steps should i take to improve my credit score",
+        "give me a recommendation to improve my credit score",
+        "what can i do to raise my credit score"
+      ]
+    },
+    "report_lost_card": {
+      "intent": "report_lost_card",
+      "domain": "credit_cards",
+      "display_name": "Lost Card Report",
+      "description": "Report a missing payment card to its issuer.",
+      "response_type": "service_card",
+      "service_name": "Card Issuer Service",
+      "required_parameters": [
+        "Card issuer",
+        "Card identification"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "immediately the credit card company must be told that i lost my card from them",
+        "i lost my debit card and need it reported as lost",
+        "i can't seem to find my gold card and want it reported as lost"
+      ]
+    },
+    "card_declined": {
+      "intent": "card_declined",
+      "domain": "credit_cards",
+      "display_name": "Card Declined",
+      "description": "Handle a request about card declined in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Card Declined Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "why did my card not get accepted",
+        "why did my card not get accepted there",
+        "please tell me why did my card not get accepted"
+      ]
+    },
+    "credit_limit_change": {
+      "intent": "credit_limit_change",
+      "domain": "credit_cards",
+      "display_name": "Credit Limit Change",
+      "description": "Handle a request about credit limit change in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Credit Limit Change Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "can you see if i can get a higher limit on my discovery card",
+        "can my credit limit on my discovery card go up",
+        "may i have a higher limit on my mastercard"
+      ]
+    },
+    "apr": {
+      "intent": "apr",
+      "domain": "credit_cards",
+      "display_name": "Apr",
+      "description": "Handle a request about apr in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Apr Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "is the apr on my credit card good",
+        "how good is the apr on my credit card",
+        "do i have a good apr on my credit card"
+      ]
+    },
+    "redeem_rewards": {
+      "intent": "redeem_rewards",
+      "domain": "credit_cards",
+      "display_name": "Redeem Rewards",
+      "description": "Handle a request about redeem rewards in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Redeem Rewards Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "i am ready now to cash in on the many credit card points i have saved up",
+        "i have credit card points but don't know how to use them",
+        "walk me through the best ways to use my credit card points"
+      ]
+    },
+    "credit_limit": {
+      "intent": "credit_limit",
+      "domain": "credit_cards",
+      "display_name": "Credit Limit",
+      "description": "Handle a request about credit limit in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Credit Limit Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "how high is my credit limit for my old navy card",
+        "how high is my credit limit for my target card",
+        "what is the credit limit for my usaa card"
+      ]
+    },
+    "rewards_balance": {
+      "intent": "rewards_balance",
+      "domain": "credit_cards",
+      "display_name": "Rewards Balance",
+      "description": "Handle a request about rewards balance in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Rewards Balance Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "how high are the rewards on my discover card",
+        "how many rewards do i now have on my hy-vee card",
+        "what's the current reward amount on my mastercard"
+      ]
+    },
+    "application_status": {
+      "intent": "application_status",
+      "domain": "credit_cards",
+      "display_name": "Application Status",
+      "description": "Handle a request about application status in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Application Status Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "when will my application for my credit card be processed",
+        "has the discover card approved my app",
+        "do you know if my amex card app went through"
+      ]
+    },
+    "credit_score": {
+      "intent": "credit_score",
+      "domain": "credit_cards",
+      "display_name": "Credit Score",
+      "description": "Handle a request about credit score in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "Credit Score Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "how do i look up my credit score",
+        "please look up my credit score",
+        "can you figure out how to find my credit score"
+      ]
+    },
+    "new_card": {
+      "intent": "new_card",
+      "domain": "credit_cards",
+      "display_name": "New Card",
+      "description": "Handle a request about new card in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "New Card Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "how can i apply for a discover card",
+        "can i apply for a discover card",
+        "how do applications for discover cards work"
+      ]
+    },
+    "international_fees": {
+      "intent": "international_fees",
+      "domain": "credit_cards",
+      "display_name": "International Fees",
+      "description": "Handle a request about international fees in the credit cards domain.",
+      "response_type": "service_card",
+      "service_name": "International Fees Service",
+      "required_parameters": [
+        "Card issuer or account reference"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ede4fa",
+      "examples": [
+        "are there any transaction fees associated with my chase card if i am in tokyo",
+        "does my usaa card have international transaction fees",
+        "does my bank of the west card have international transaction fees"
+      ]
+    },
+    "food_last": {
+      "intent": "food_last",
+      "domain": "kitchen_and_dining",
+      "display_name": "Food Last",
+      "description": "Handle a request about food last in the kitchen and dining domain.",
+      "response_type": "service_card",
+      "service_name": "Food Last Service",
+      "required_parameters": [
+        "Restaurant or location",
+        "Date and time if relevant"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce8d7",
+      "examples": [
+        "jello should stay in the fridge for how long",
+        "when will my milk be no good",
+        "when will my eggs go bad"
+      ]
+    },
+    "confirm_reservation": {
+      "intent": "confirm_reservation",
+      "domain": "kitchen_and_dining",
+      "display_name": "Confirm Reservation",
+      "description": "Handle a request about confirm reservation in the kitchen and dining domain.",
+      "response_type": "service_card",
+      "service_name": "Confirm Reservation Service",
+      "required_parameters": [
+        "Restaurant or location",
+        "Date and time if relevant"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce8d7",
+      "examples": [
+        "verify that i have reservations at chilis for john doe",
+        "can you check my reservations for mortons under david winters",
+        "can you check for reservations at wongs chinese for john acer"
+      ]
+    },
+    "how_busy": {
+      "intent": "how_busy",
+      "domain": "kitchen_and_dining",
+      "display_name": "How Busy",
+      "description": "Handle a request about how busy in the kitchen and dining domain.",
+      "response_type": "service_card",
+      "service_name": "How Busy Service",
+      "required_parameters": [
+        "Restaurant or location",
+        "Date and time if relevant"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce8d7",
+      "examples": [
+        "do you know how long of a wait it will be",
+        "how long is the restaurant line before we go",
+        "how long will it take to get seated at needham's"
+      ]
+    },
+    "ingredients_list": {
+      "intent": "ingredients_list",
+      "domain": "kitchen_and_dining",
+      "display_name": "Ingredients List",
+      "description": "Provide a conversational response for ingredients list.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fce8d7",
+      "examples": [
+        "what do you put in chicken noodle casserole",
+        "what goes into chicken noodle casserole",
+        "what do i need to make chicken noodle casserole"
+      ]
+    },
+    "calories": {
+      "intent": "calories",
+      "domain": "kitchen_and_dining",
+      "display_name": "Calories",
+      "description": "Provide a conversational response for calories.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fce8d7",
+      "examples": [
+        "can you provide me the calories in the smoothie",
+        "can you tell me the calories for the cheeseburger",
+        "i'd like the calories for this chicken breast"
+      ]
+    },
+    "nutrition_info": {
+      "intent": "nutrition_info",
+      "domain": "kitchen_and_dining",
+      "display_name": "Nutrition Info",
+      "description": "Provide a conversational response for nutrition info.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fce8d7",
+      "examples": [
+        "what's the nutritional info for spaghetti",
+        "what's the nutritional info for pizza",
+        "how healthy are potato skins"
+      ]
+    },
+    "recipe": {
+      "intent": "recipe",
+      "domain": "kitchen_and_dining",
+      "display_name": "Recipe",
+      "description": "Provide a conversational response for recipe.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fce8d7",
+      "examples": [
+        "whats the best way to roast a chicken",
+        "how do i make pie crust",
+        "find a recipe for german chocolate cake"
+      ]
+    },
+    "restaurant_reviews": {
+      "intent": "restaurant_reviews",
+      "domain": "kitchen_and_dining",
+      "display_name": "Restaurant Reviews",
+      "description": "Handle a request about restaurant reviews in the kitchen and dining domain.",
+      "response_type": "service_card",
+      "service_name": "Restaurant Reviews Service",
+      "required_parameters": [
+        "Restaurant or location",
+        "Date and time if relevant"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce8d7",
+      "examples": [
+        "do people like the donuts at tgi",
+        "are the donuts at tgi well reviewed",
+        "how are the donuts reviews at tgi"
+      ]
+    },
+    "restaurant_reservation": {
+      "intent": "restaurant_reservation",
+      "domain": "kitchen_and_dining",
+      "display_name": "Restaurant Reservation",
+      "description": "Handle a request about restaurant reservation in the kitchen and dining domain.",
+      "response_type": "service_card",
+      "service_name": "Restaurant Reservation Service",
+      "required_parameters": [
+        "Restaurant or location",
+        "Date and time if relevant"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce8d7",
+      "examples": [
+        "you need to call the melt in lakewood for a table for at 2:00, monday, the first week in march",
+        "hey computer, make a reservation for 2 for my parents at red lobster on wednseday next, 2:00pm if possible",
+        "i think we should reserve dad's regular table friday for 6 people, use his name, make that close to 4:00 pm at the club"
+      ]
+    },
+    "meal_suggestion": {
+      "intent": "meal_suggestion",
+      "domain": "kitchen_and_dining",
+      "display_name": "Meal Suggestion",
+      "description": "Provide a conversational response for meal suggestion.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fce8d7",
+      "examples": [
+        "can you give me a french dinner suggestion",
+        "suggest a meal from laos to me, please",
+        "can you give me a vietnamese meal suggestion"
+      ]
+    },
+    "restaurant_suggestion": {
+      "intent": "restaurant_suggestion",
+      "domain": "kitchen_and_dining",
+      "display_name": "Restaurant Suggestion",
+      "description": "Provide a conversational response for restaurant suggestion.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fce8d7",
+      "examples": [
+        "can you suggest a restaurant for me to eat tonight",
+        "tell me where to go since i want to eat out tonight",
+        "i'm craving for italian food, where should i go"
+      ]
+    },
+    "cancel_reservation": {
+      "intent": "cancel_reservation",
+      "domain": "kitchen_and_dining",
+      "display_name": "Cancel Reservation",
+      "description": "Handle a request about cancel reservation in the kitchen and dining domain.",
+      "response_type": "service_card",
+      "service_name": "Cancel Reservation Service",
+      "required_parameters": [
+        "Restaurant or location",
+        "Date and time if relevant"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce8d7",
+      "examples": [
+        "remove my reservation at outback for timmy",
+        "can you cancel the reservation for kyle's party at red lobster",
+        "cancel my party reservation for brad at longhorn"
+      ]
+    },
+    "ingredient_substitution": {
+      "intent": "ingredient_substitution",
+      "domain": "kitchen_and_dining",
+      "display_name": "Ingredient Substitution",
+      "description": "Provide a conversational response for ingredient substitution.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fce8d7",
+      "examples": [
+        "what about changing the sugar for baking soda",
+        "can i swap sugar for salt",
+        "would it be possible to replace the salt with baking soda"
+      ]
+    },
+    "cook_time": {
+      "intent": "cook_time",
+      "domain": "kitchen_and_dining",
+      "display_name": "Cook Time",
+      "description": "Provide a conversational response for cook time.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fce8d7",
+      "examples": [
+        "how long will the turkey take to cook",
+        "so how long do you think the chicken will take",
+        "how long does pizza take to cook"
+      ]
+    },
+    "accept_reservations": {
+      "intent": "accept_reservations",
+      "domain": "kitchen_and_dining",
+      "display_name": "Accept Reservations",
+      "description": "Handle a request about accept reservations in the kitchen and dining domain.",
+      "response_type": "service_card",
+      "service_name": "Accept Reservations Service",
+      "required_parameters": [
+        "Restaurant or location",
+        "Date and time if relevant"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce8d7",
+      "examples": [
+        "can i make a reservation for redrobin",
+        "is it possible to make a reservation at redrobin",
+        "does redrobin take reservations"
+      ]
+    },
+    "what_song": {
+      "intent": "what_song",
+      "domain": "home",
+      "display_name": "What Song",
+      "description": "Handle a request about what song in the home domain.",
+      "response_type": "service_card",
+      "service_name": "What Song Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "which song is playing",
+        "what's this song called",
+        "what song is this"
+      ]
+    },
+    "play_music": {
+      "intent": "play_music",
+      "domain": "home",
+      "display_name": "Play Music",
+      "description": "Handle a request about play music in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Play Music Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "can i get some music by three six mafia in here",
+        "what does x’s music sound like",
+        "may i hear some music by fleet foxes"
+      ]
+    },
+    "todo_list_update": {
+      "intent": "todo_list_update",
+      "domain": "home",
+      "display_name": "Todo List Update",
+      "description": "Handle a request about todo list update in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Todo List Update Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "i need to add the chore of vacuuming to my task list",
+        "put wash the counters down on my list of pending tasks",
+        "take doing the dishes off my todo list"
+      ]
+    },
+    "reminder": {
+      "intent": "reminder",
+      "domain": "home",
+      "display_name": "Reminder",
+      "description": "Create a reminder.",
+      "response_type": "service_card",
+      "service_name": "Reminder Service",
+      "required_parameters": [
+        "Reminder text",
+        "Time"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "tell me my reminders",
+        "tell me my current reminders list",
+        "please read my reminders"
+      ]
+    },
+    "reminder_update": {
+      "intent": "reminder_update",
+      "domain": "home",
+      "display_name": "Reminder Update",
+      "description": "Handle a request about reminder update in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Reminder Update Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "remind me to call my mother saturday morning",
+        "please set up a reminder i need to remember to ask about work",
+        "make a reminder for me to do my resume"
+      ]
+    },
+    "calendar_update": {
+      "intent": "calendar_update",
+      "domain": "home",
+      "display_name": "Calendar Update",
+      "description": "Handle a request about calendar update in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Calendar Update Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "add my dentist appointment to the calendar",
+        "add a vet appointment for 5 pm on saturday",
+        "i need to edit this event out of my calendar"
+      ]
+    },
+    "order_status": {
+      "intent": "order_status",
+      "domain": "home",
+      "display_name": "Order Status",
+      "description": "Handle a request about order status in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Order Status Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "can you find my package in transit",
+        "track my package please",
+        "help me find my package"
+      ]
+    },
+    "update_playlist": {
+      "intent": "update_playlist",
+      "domain": "home",
+      "display_name": "Update Playlist",
+      "description": "Handle a request about update playlist in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Update Playlist Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "insert what i am listening to into my jazz playlist",
+        "add this tune to my jazz playlist",
+        "can you add this song to my jazz playlist"
+      ]
+    },
+    "shopping_list": {
+      "intent": "shopping_list",
+      "domain": "home",
+      "display_name": "Shopping List",
+      "description": "View the shopping list for this conversation.",
+      "response_type": "local_tool",
+      "service_name": "Shopping List",
+      "required_parameters": [],
+      "tool_available": true,
+      "icon": "▤",
+      "color": "#fce3ed",
+      "examples": [
+        "would you let me know what is on my shopping list",
+        "list out what is on my shopping list",
+        "i need for you to tell me what is on my shopping list"
+      ]
+    },
+    "calendar": {
+      "intent": "calendar",
+      "domain": "home",
+      "display_name": "Calendar",
+      "description": "Handle a request about calendar in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Calendar Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "does my calendar have anything for january 1st",
+        "what is there on january 1st on my calendar",
+        "are there any events on my calendar for january 1st"
+      ]
+    },
+    "next_song": {
+      "intent": "next_song",
+      "domain": "home",
+      "display_name": "Next Song",
+      "description": "Handle a request about next song in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Next Song Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "go past this song",
+        "put on the next song",
+        "please play the next song"
+      ]
+    },
+    "order": {
+      "intent": "order",
+      "domain": "home",
+      "display_name": "Order",
+      "description": "Handle a request about order in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Order Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "can you please order me more plastic bags",
+        "i need you to order some more lysol for me,please",
+        "i need some more lysol, could you order me some"
+      ]
+    },
+    "todo_list": {
+      "intent": "todo_list",
+      "domain": "home",
+      "display_name": "Todo List",
+      "description": "Handle a request about todo list in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Todo List Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "what are the things that i have for today",
+        "what is left to do today",
+        "what do i have to do today"
+      ]
+    },
+    "shopping_list_update": {
+      "intent": "shopping_list_update",
+      "domain": "home",
+      "display_name": "Shopping List",
+      "description": "Add or remove one explicitly named item.",
+      "response_type": "local_tool",
+      "service_name": "Shopping List",
+      "required_parameters": [
+        "Add or remove",
+        "Item name"
+      ],
+      "tool_available": true,
+      "icon": "▤",
+      "color": "#fce3ed",
+      "examples": [
+        "delete fries from shopping list",
+        "take off fries from the shopping list",
+        "please take away the fries from the shopping list"
+      ]
+    },
+    "smart_home": {
+      "intent": "smart_home",
+      "domain": "home",
+      "display_name": "Smart Home",
+      "description": "Handle a request about smart home in the home domain.",
+      "response_type": "service_card",
+      "service_name": "Smart Home Service",
+      "required_parameters": [
+        "Target list, event, order or device"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#fce3ed",
+      "examples": [
+        "can you please turn on my furnace",
+        "oven should be set to 350 now",
+        "what temp is the ac at"
+      ]
+    },
+    "current_location": {
+      "intent": "current_location",
+      "domain": "auto_and_commute",
+      "display_name": "Current Location",
+      "description": "Handle a request about current location in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Current Location Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "check maps for my location",
+        "i'm lost, can you tell me where i am",
+        "how can i go about finding my location right now"
+      ]
+    },
+    "oil_change_when": {
+      "intent": "oil_change_when",
+      "domain": "auto_and_commute",
+      "display_name": "Oil Change When",
+      "description": "Handle a request about oil change when in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Oil Change When Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "when should i change my car oil",
+        "do i need to change my oil",
+        "how often do you have to change your oil"
+      ]
+    },
+    "oil_change_how": {
+      "intent": "oil_change_how",
+      "domain": "auto_and_commute",
+      "display_name": "Oil Change How",
+      "description": "Provide a conversational response for oil change how.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#e2eafb",
+      "examples": [
+        "how do i change a car's oil",
+        "can you find instructions on how to change oil in a car",
+        "what do i need to change my oil"
+      ]
+    },
+    "uber": {
+      "intent": "uber",
+      "domain": "auto_and_commute",
+      "display_name": "Uber",
+      "description": "Handle a request about uber in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Uber Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "book an uber for 6 people to go to the movies",
+        "i need an uber for 6 people to the movies",
+        "book a 6 person uber to the movies"
+      ]
+    },
+    "traffic": {
+      "intent": "traffic",
+      "domain": "auto_and_commute",
+      "display_name": "Traffic",
+      "description": "Handle a request about traffic in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Traffic Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "is there any traffic congestion on my way to the closest whole foods",
+        "how bad is traffic to the closet atm machine",
+        "is traffic bad on my way to the next mcdonalds"
+      ]
+    },
+    "tire_pressure": {
+      "intent": "tire_pressure",
+      "domain": "auto_and_commute",
+      "display_name": "Tire Pressure",
+      "description": "Handle a request about tire pressure in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Tire Pressure Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "how's the air pressure in my tires",
+        "what's my tires current air pressure",
+        "what's the amount of air in my tires right now"
+      ]
+    },
+    "schedule_maintenance": {
+      "intent": "schedule_maintenance",
+      "domain": "auto_and_commute",
+      "display_name": "Schedule Maintenance",
+      "description": "Handle a request about schedule maintenance in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Schedule Maintenance Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "my car needs to be brought for maintenance",
+        "could you schedule car maintenance for me",
+        "i need someone to look at my car because my check engine light is on"
+      ]
+    },
+    "gas": {
+      "intent": "gas",
+      "domain": "auto_and_commute",
+      "display_name": "Gas",
+      "description": "Handle a request about gas in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Gas Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "what level is my gas tank at",
+        "where's the gas tank level at",
+        "how does my gas tank look"
+      ]
+    },
+    "mpg": {
+      "intent": "mpg",
+      "domain": "auto_and_commute",
+      "display_name": "Mpg",
+      "description": "Handle a request about mpg in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Mpg Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "what kind of mileage do i get out of gas",
+        "what's the fuel economy of my car",
+        "how many miles per gallon do i get in my car"
+      ]
+    },
+    "distance": {
+      "intent": "distance",
+      "domain": "auto_and_commute",
+      "display_name": "Distance",
+      "description": "Handle a request about distance in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Distance Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "estimated time to airport from current location, la",
+        "how long to get to the airport in la",
+        "how early should i leave to the airport in la"
+      ]
+    },
+    "directions": {
+      "intent": "directions",
+      "domain": "auto_and_commute",
+      "display_name": "Directions",
+      "description": "Handle a request about directions in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Directions Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "i'm at home, so where is the closest starbucks",
+        "what's the distance between home and the closest starbucks",
+        "is there a starbucks close to home"
+      ]
+    },
+    "last_maintenance": {
+      "intent": "last_maintenance",
+      "domain": "auto_and_commute",
+      "display_name": "Last Maintenance",
+      "description": "Handle a request about last maintenance in the auto and commute domain.",
+      "response_type": "service_card",
+      "service_name": "Last Maintenance Service",
+      "required_parameters": [
+        "Vehicle or location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e2eafb",
+      "examples": [
+        "tell me when my car last had its oil changed",
+        "when did i last do maintenance on my car",
+        "when did i last take my car in for maintenance"
+      ]
+    },
+    "gas_type": {
+      "intent": "gas_type",
+      "domain": "auto_and_commute",
+      "display_name": "Gas Type",
+      "description": "Provide a conversational response for gas type.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#e2eafb",
+      "examples": [
+        "what kind of gasoline can this car take",
+        "is there a certain type of gas i need to use",
+        "i need to know what kind of gas i can use on this car"
+      ]
+    },
+    "tire_change": {
+      "intent": "tire_change",
+      "domain": "auto_and_commute",
+      "display_name": "Tire Change",
+      "description": "Provide a conversational response for tire change.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#e2eafb",
+      "examples": [
+        "tell me the status of my tires and when i need to replace them",
+        "how many more miles can i drive before changing my tires",
+        "how many miles can i drive before changing my tires"
+      ]
+    },
+    "jump_start": {
+      "intent": "jump_start",
+      "domain": "auto_and_commute",
+      "display_name": "Jump Start",
+      "description": "Provide a conversational response for jump start.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#e2eafb",
+      "examples": [
+        "what do i do if my car battery is dead",
+        "show me the way to jump start a battery",
+        "how can i replace my car battery"
+      ]
+    },
+    "plug_type": {
+      "intent": "plug_type",
+      "domain": "travel",
+      "display_name": "Plug Type",
+      "description": "Provide a conversational response for plug type.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#ddf0fa",
+      "examples": [
+        "do i need a socket converter if i'm going to mexico",
+        "does england have a different plug type and if so what is it",
+        "is there a conversion plug if you travel to australia"
+      ]
+    },
+    "travel_notification": {
+      "intent": "travel_notification",
+      "domain": "travel",
+      "display_name": "Travel Notification",
+      "description": "Handle a request about travel notification in the travel domain.",
+      "response_type": "service_card",
+      "service_name": "Travel Notification Service",
+      "required_parameters": [
+        "Location, itinerary or destination"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "im going to be in canada from august 10th until august 12th",
+        "im going to be in slovakia from january 16th until january 19th",
+        "im going to be in paraguay from january 7th until january 10th"
+      ]
+    },
+    "translate": {
+      "intent": "translate",
+      "domain": "travel",
+      "display_name": "Translate",
+      "description": "Provide a conversational response for translate.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#ddf0fa",
+      "examples": [
+        "what expression would i use to say i love you if i were an italian",
+        "can you tell me how to say 'i do not speak much spanish', in spanish",
+        "what is the equivalent of, 'life is good' in french"
+      ]
+    },
+    "flight_status": {
+      "intent": "flight_status",
+      "domain": "travel",
+      "display_name": "Flight Status",
+      "description": "Handle a request about flight status in the travel domain.",
+      "response_type": "service_card",
+      "service_name": "Flight Status Service",
+      "required_parameters": [
+        "Location, itinerary or destination"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "what is the projected time frame for the flight to land",
+        "is there any news on flight dl123",
+        "what is the word on flight dl123"
+      ]
+    },
+    "international_visa": {
+      "intent": "international_visa",
+      "domain": "travel",
+      "display_name": "International Visa",
+      "description": "Handle a request about international visa in the travel domain.",
+      "response_type": "service_card",
+      "service_name": "International Visa Service",
+      "required_parameters": [
+        "Location, itinerary or destination"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "to visit cambodia, do i need an international visa",
+        "do i need to get a visa to visit canada",
+        "will i need a visa to visit ireland"
+      ]
+    },
+    "timezone": {
+      "intent": "timezone",
+      "domain": "travel",
+      "display_name": "Time Zone Lookup",
+      "description": "Look up the time zone associated with a location.",
+      "response_type": "service_card",
+      "service_name": "Location Time Zone Service",
+      "required_parameters": [
+        "Location"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "timezone of cuba",
+        "what is the time zone of france",
+        "french time zone"
+      ]
+    },
+    "exchange_rate": {
+      "intent": "exchange_rate",
+      "domain": "travel",
+      "display_name": "Exchange Rate",
+      "description": "Handle a request about exchange rate in the travel domain.",
+      "response_type": "service_card",
+      "service_name": "Exchange Rate Service",
+      "required_parameters": [
+        "Location, itinerary or destination"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "how many pesos can i get for one dollar",
+        "what is the current going rate for exchanging dollars for pesos",
+        "tell me the exchange rate between dollars and pesos"
+      ]
+    },
+    "travel_suggestion": {
+      "intent": "travel_suggestion",
+      "domain": "travel",
+      "display_name": "Travel Suggestion",
+      "description": "Provide a conversational response for travel suggestion.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#ddf0fa",
+      "examples": [
+        "can you give me some suggestions to go site seeing when i get there",
+        "can you get me any recommendations for the place i'm traveling to",
+        "please suggest some fun tourist activities in tokyo"
+      ]
+    },
+    "travel_alert": {
+      "intent": "travel_alert",
+      "domain": "travel",
+      "display_name": "Travel Alert",
+      "description": "Handle a request about travel alert in the travel domain.",
+      "response_type": "service_card",
+      "service_name": "Travel Alert Service",
+      "required_parameters": [
+        "Location, itinerary or destination"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "does ireland have any travel alerts i should be aware of",
+        "does north korea have any travel alerts i should be aware of",
+        "are there any travel alerts for russia"
+      ]
+    },
+    "vaccines": {
+      "intent": "vaccines",
+      "domain": "travel",
+      "display_name": "Vaccines",
+      "description": "Handle a request about vaccines in the travel domain.",
+      "response_type": "service_card",
+      "service_name": "Vaccines Service",
+      "required_parameters": [
+        "Location, itinerary or destination"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "are there any specific shots i should get before traveling to england",
+        "what are the recommended shots to get before i travel to south korea",
+        "what are the recommended shots to get before i travel to england"
+      ]
+    },
+    "lost_luggage": {
+      "intent": "lost_luggage",
+      "domain": "travel",
+      "display_name": "Lost Luggage",
+      "description": "Handle a request about lost luggage in the travel domain.",
+      "response_type": "service_card",
+      "service_name": "Lost Luggage Service",
+      "required_parameters": [
+        "Location, itinerary or destination"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "locate lost luggage from flight america airlines in o'hare",
+        "on flight america airlines in o'hare lost luggage",
+        "in o'hare lost luggage on flight america airlines"
+      ]
+    },
+    "book_flight": {
+      "intent": "book_flight",
+      "domain": "travel",
+      "display_name": "Flight Booking",
+      "description": "Search for or reserve a flight.",
+      "response_type": "service_card",
+      "service_name": "Flight Booking API",
+      "required_parameters": [
+        "Departure city",
+        "Destination",
+        "Travel date"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "what's the cheapest fares from lax to sfo for round trip flights leaving april 1st and returning april 7th",
+        "for the dates april 1st to the 7th, find me round trip air tickets from la to sfo",
+        "what southwest flights are there for lax to sfo arriving april 1st and returning april 7th"
+      ]
+    },
+    "book_hotel": {
+      "intent": "book_hotel",
+      "domain": "travel",
+      "display_name": "Book Hotel",
+      "description": "Handle a request about book hotel in the travel domain.",
+      "response_type": "service_card",
+      "service_name": "Book Hotel Service",
+      "required_parameters": [
+        "Location, itinerary or destination"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "i need a bed in brownsburg near walmart from apil 4th until the 5th",
+        "i need a room in indianapolis near the track from may 2nd through the 5th",
+        "i need lodging in lizton near the ice cream parlor from may 3rd until the 8th"
+      ]
+    },
+    "carry_on": {
+      "intent": "carry_on",
+      "domain": "travel",
+      "display_name": "Carry On",
+      "description": "Provide a conversational response for carry on.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#ddf0fa",
+      "examples": [
+        "if i fly american to los angeles, how many carry ons am i allowed",
+        "how many carry ons will american let me take for a flight to los vegas",
+        "if i take a flight on pan am to denver, how many carry ons are included"
+      ]
+    },
+    "car_rental": {
+      "intent": "car_rental",
+      "domain": "travel",
+      "display_name": "Car Rental",
+      "description": "Handle a request about car rental in the travel domain.",
+      "response_type": "service_card",
+      "service_name": "Car Rental Service",
+      "required_parameters": [
+        "Location, itinerary or destination"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#ddf0fa",
+      "examples": [
+        "i want to reserve a convertible from july 2nd through july 18th for los angeles",
+        "i'd like to rent a vehicle from nov 1st to nov 15th in san antonio and i need a 15 passenger van",
+        "i want to rent the cheapest car for charlottesville, virginia for march 7th through 10th, that's monday, tuesday, wednesday and thursday"
+      ]
+    },
+    "weather": {
+      "intent": "weather",
+      "domain": "utility",
+      "display_name": "Weather",
+      "description": "Retrieve current weather or a forecast.",
+      "response_type": "service_card",
+      "service_name": "Weather API",
+      "required_parameters": [
+        "Location",
+        "Date or time"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "what are the conditions like in orlando",
+        "what's the temperature like in tampa",
+        "what's the forecast like for pittsburgh"
+      ]
+    },
+    "alarm": {
+      "intent": "alarm",
+      "domain": "utility",
+      "display_name": "Alarm",
+      "description": "Set or manage an alarm.",
+      "response_type": "service_card",
+      "service_name": "Device Alarm Service",
+      "required_parameters": [
+        "Time",
+        "Repeat schedule (optional)"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "wake me up at noon tomorrow",
+        "set my alarm for getting up",
+        "make sure my alarm is set for three thirty in the morning"
+      ]
+    },
+    "date": {
+      "intent": "date",
+      "domain": "utility",
+      "display_name": "Date",
+      "description": "Handle a request about date in the utility domain.",
+      "response_type": "service_card",
+      "service_name": "Date Service",
+      "required_parameters": [
+        "Requested action and relevant details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "i would like to know what today's date is",
+        "i need information on today's date",
+        "tell me what date it is please"
+      ]
+    },
+    "find_phone": {
+      "intent": "find_phone",
+      "domain": "utility",
+      "display_name": "Find Phone",
+      "description": "Handle a request about find phone in the utility domain.",
+      "response_type": "service_card",
+      "service_name": "Find Phone Service",
+      "required_parameters": [
+        "Requested action and relevant details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "i need help finding my mobile phone",
+        "help me figure out where my cell phone is",
+        "give me a hand finding my mobile device"
+      ]
+    },
+    "share_location": {
+      "intent": "share_location",
+      "domain": "utility",
+      "display_name": "Share Location",
+      "description": "Handle a request about share location in the utility domain.",
+      "response_type": "service_card",
+      "service_name": "Share Location Service",
+      "required_parameters": [
+        "Requested action and relevant details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "tell lydia and laura where i am located",
+        "share my location with brad and terry",
+        "tell john and sam where i am"
+      ]
+    },
+    "timer": {
+      "intent": "timer",
+      "domain": "utility",
+      "display_name": "Timer",
+      "description": "Handle a request about timer in the utility domain.",
+      "response_type": "service_card",
+      "service_name": "Timer Service",
+      "required_parameters": [
+        "Requested action and relevant details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "please set a 4 minute timer",
+        "please set a timer for 6 minutes",
+        "set a timer for 5 minutes"
+      ]
+    },
+    "make_call": {
+      "intent": "make_call",
+      "domain": "utility",
+      "display_name": "Make Call",
+      "description": "Handle a request about make call in the utility domain.",
+      "response_type": "service_card",
+      "service_name": "Make Call Service",
+      "required_parameters": [
+        "Requested action and relevant details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "place a phone call to yiming",
+        "phone lobby",
+        "can you call dominos pizza"
+      ]
+    },
+    "calculator": {
+      "intent": "calculator",
+      "domain": "utility",
+      "display_name": "Calculator",
+      "description": "Evaluate a basic arithmetic expression.",
+      "response_type": "local_tool",
+      "service_name": "Calculator",
+      "required_parameters": [
+        "Arithmetic expression"
+      ],
+      "tool_available": true,
+      "icon": "＋",
+      "color": "#dff2f0",
+      "examples": [
+        "what is 7 x 7",
+        "please add 456 and 781 for me",
+        "what is 8 factorial"
+      ]
+    },
+    "definition": {
+      "intent": "definition",
+      "domain": "utility",
+      "display_name": "Definition",
+      "description": "Provide a conversational response for definition.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#dff2f0",
+      "examples": [
+        "what is the meaning of realism",
+        "what is regard mean",
+        "what is the meaning of interorganizational"
+      ]
+    },
+    "measurement_conversion": {
+      "intent": "measurement_conversion",
+      "domain": "utility",
+      "display_name": "Measurement Conversion",
+      "description": "Provide a conversational response for measurement conversion.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#dff2f0",
+      "examples": [
+        "how many centimeters are in an inch",
+        "whats 5 feet in inches",
+        "what's 32 degrees fahrenheit in celsisus"
+      ]
+    },
+    "flip_coin": {
+      "intent": "flip_coin",
+      "domain": "utility",
+      "display_name": "Flip Coin",
+      "description": "Handle a request about flip coin in the utility domain.",
+      "response_type": "service_card",
+      "service_name": "Flip Coin Service",
+      "required_parameters": [
+        "Requested action and relevant details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "please flip a coin and tell me what side it lands on",
+        "will you flip a coin so i can make a choice",
+        "flip a two sided coin and tell me what it lands on"
+      ]
+    },
+    "spelling": {
+      "intent": "spelling",
+      "domain": "utility",
+      "display_name": "Spelling",
+      "description": "Provide a conversational response for spelling.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#dff2f0",
+      "examples": [
+        "what is the spelling of potato",
+        "spell potato",
+        "give me the spelling of potato"
+      ]
+    },
+    "time": {
+      "intent": "time",
+      "domain": "utility",
+      "display_name": "Current Time",
+      "description": "Show the current wall-clock time in a supported time zone.",
+      "response_type": "local_tool",
+      "service_name": "Current Time",
+      "required_parameters": [
+        "Time zone (optional)"
+      ],
+      "tool_available": true,
+      "icon": "◷",
+      "color": "#dff2f0",
+      "examples": [
+        "what time is it in punta gorda, florida",
+        "what time is it in glenwood springs, co",
+        "what time is it in fredericksburg, tx"
+      ]
+    },
+    "roll_dice": {
+      "intent": "roll_dice",
+      "domain": "utility",
+      "display_name": "Roll Dice",
+      "description": "Handle a request about roll dice in the utility domain.",
+      "response_type": "service_card",
+      "service_name": "Roll Dice Service",
+      "required_parameters": [
+        "Requested action and relevant details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "will you roll a d20",
+        "will you roll a 12 sided dice",
+        "will you roll a 10 sided dice"
+      ]
+    },
+    "text": {
+      "intent": "text",
+      "domain": "utility",
+      "display_name": "Text",
+      "description": "Handle a request about text in the utility domain.",
+      "response_type": "service_card",
+      "service_name": "Text Service",
+      "required_parameters": [
+        "Requested action and relevant details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#dff2f0",
+      "examples": [
+        "can you text elizabeth and tell them i forgot to bring drinks",
+        "text wenona and tell her we will be there tomorrow",
+        "text christopher and tell him i will stop by"
+      ]
+    },
+    "pto_request_status": {
+      "intent": "pto_request_status",
+      "domain": "work",
+      "display_name": "Pto Request Status",
+      "description": "Handle a request about pto request status in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Pto Request Status Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "have they approved my vacation request yet",
+        "give me the status of my vacation request",
+        "am i going to be able to get my vacation request"
+      ]
+    },
+    "next_holiday": {
+      "intent": "next_holiday",
+      "domain": "work",
+      "display_name": "Next Holiday",
+      "description": "Handle a request about next holiday in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Next Holiday Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "when is the upcoming holiday, please",
+        "when is the upcoming holiday",
+        "what day is our next free day"
+      ]
+    },
+    "insurance_change": {
+      "intent": "insurance_change",
+      "domain": "work",
+      "display_name": "Insurance Change",
+      "description": "Handle a request about insurance change in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Insurance Change Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "how to create a new aaa insurance plan",
+        "website to start aaa new insurance plan",
+        "aaa insurance start new plan"
+      ]
+    },
+    "insurance": {
+      "intent": "insurance",
+      "domain": "work",
+      "display_name": "Insurance",
+      "description": "Handle a request about insurance in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Insurance Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "what do my health benefits consist of",
+        "what health benefits are available to me",
+        "what health benefits can i use"
+      ]
+    },
+    "meeting_schedule": {
+      "intent": "meeting_schedule",
+      "domain": "work",
+      "display_name": "Meeting Schedule",
+      "description": "Handle a request about meeting schedule in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Meeting Schedule Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "when is today's meeting with john",
+        "when is my meeting with dan scheduled for",
+        "when is the meeting with homer scheduled for"
+      ]
+    },
+    "payday": {
+      "intent": "payday",
+      "domain": "work",
+      "display_name": "Payday",
+      "description": "Handle a request about payday in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Payday Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "on what date do i get paid",
+        "what day do i get my paycheck",
+        "i need to know when to expect my next paycheck"
+      ]
+    },
+    "taxes": {
+      "intent": "taxes",
+      "domain": "work",
+      "display_name": "Taxes",
+      "description": "Handle a request about taxes in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Taxes Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "how much are my state taxes",
+        "what will my state taxes cost",
+        "how much are taxes in my state"
+      ]
+    },
+    "income": {
+      "intent": "income",
+      "domain": "work",
+      "display_name": "Income",
+      "description": "Handle a request about income in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Income Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "can you tell me what my total income is for the pay period",
+        "please give me my salary figure",
+        "i need you to tell me my salary"
+      ]
+    },
+    "rollover_401k": {
+      "intent": "rollover_401k",
+      "domain": "work",
+      "display_name": "Rollover 401K",
+      "description": "Handle a request about rollover 401k in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Rollover 401K Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "ways to transfer my 401k",
+        "where do i go the transfer my 401k",
+        "who do i go to, to transfer my 401k"
+      ]
+    },
+    "pto_balance": {
+      "intent": "pto_balance",
+      "domain": "work",
+      "display_name": "Pto Balance",
+      "description": "Handle a request about pto balance in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Pto Balance Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "what is my vacation schedule look like",
+        "can you explain to me what type of vacation days i have still",
+        "what type of vacation schedule do i have left"
+      ]
+    },
+    "pto_request": {
+      "intent": "pto_request",
+      "domain": "work",
+      "display_name": "Pto Request",
+      "description": "Handle a request about pto request in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Pto Request Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "how do i put in a pto request for the first to the ninth",
+        "am i allowed to put in a pto request for now to april",
+        "is there a time i can put in a pto request for dec 2 to new years"
+      ]
+    },
+    "w2": {
+      "intent": "w2",
+      "domain": "work",
+      "display_name": "W2",
+      "description": "Handle a request about w2 in the work domain.",
+      "response_type": "service_card",
+      "service_name": "W2 Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "where can i locate my w2 so i can do my taxes",
+        "where is the w-2 form located",
+        "where can i locate my w-2 form"
+      ]
+    },
+    "schedule_meeting": {
+      "intent": "schedule_meeting",
+      "domain": "work",
+      "display_name": "Schedule Meeting",
+      "description": "Handle a request about schedule meeting in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Schedule Meeting Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "i want to know if there is meeting room available at 8",
+        "meeting room availability from 8:00 please",
+        "are there any meetings room available between 8:00 and 9:00 am"
+      ]
+    },
+    "direct_deposit": {
+      "intent": "direct_deposit",
+      "domain": "work",
+      "display_name": "Direct Deposit",
+      "description": "Handle a request about direct deposit in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Direct Deposit Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "do a websearch for direct deposit set up",
+        "search google for how to set up direct deposit",
+        "info on setting up direct deposit"
+      ]
+    },
+    "pto_used": {
+      "intent": "pto_used",
+      "domain": "work",
+      "display_name": "Pto Used",
+      "description": "Handle a request about pto used in the work domain.",
+      "response_type": "service_card",
+      "service_name": "Pto Used Service",
+      "required_parameters": [
+        "Employer, benefit or scheduling details"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#e8e5f8",
+      "examples": [
+        "have i used half of my days off yet",
+        "go to my job portal, i'd like to know how many days off i have used",
+        "what amount of days off have i already utilized"
+      ]
+    },
+    "who_made_you": {
+      "intent": "who_made_you",
+      "domain": "small_talk",
+      "display_name": "Who Made You",
+      "description": "Provide a conversational response for who made you.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "who formed you",
+        "who constructed you",
+        "what's your design company"
+      ]
+    },
+    "meaning_of_life": {
+      "intent": "meaning_of_life",
+      "domain": "small_talk",
+      "display_name": "Meaning Of Life",
+      "description": "Provide a conversational response for meaning of life.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "does life have meaning",
+        "is being alive the meaning of life",
+        "what is the real meaning of life"
+      ]
+    },
+    "who_do_you_work_for": {
+      "intent": "who_do_you_work_for",
+      "domain": "small_talk",
+      "display_name": "Who Do You Work For",
+      "description": "Provide a conversational response for who do you work for.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "who is your employeer",
+        "who is the boss of you",
+        "i gotta know who is your boss"
+      ]
+    },
+    "do_you_have_pets": {
+      "intent": "do_you_have_pets",
+      "domain": "small_talk",
+      "display_name": "Do You Have Pets",
+      "description": "Provide a conversational response for do you have pets.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "what type of pet do you have",
+        "share some information about your pets with me",
+        "do you have any type of pet"
+      ]
+    },
+    "what_are_your_hobbies": {
+      "intent": "what_are_your_hobbies",
+      "domain": "small_talk",
+      "display_name": "What Are Your Hobbies",
+      "description": "Provide a conversational response for what are your hobbies.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "what kinds of things are you into",
+        "what's your favorite hobby",
+        "what do you like to do in your spare time"
+      ]
+    },
+    "fun_fact": {
+      "intent": "fun_fact",
+      "domain": "small_talk",
+      "display_name": "Fun Fact",
+      "description": "Provide a conversational response for fun fact.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "lets hear an interesting fact about funko pops",
+        "know any interesting facts",
+        "what is one fun fact"
+      ]
+    },
+    "what_is_your_name": {
+      "intent": "what_is_your_name",
+      "domain": "small_talk",
+      "display_name": "What Is Your Name",
+      "description": "Provide a conversational response for what is your name.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "what's your full name",
+        "i didn't get your name",
+        "what's should i call you by"
+      ]
+    },
+    "where_are_you_from": {
+      "intent": "where_are_you_from",
+      "domain": "small_talk",
+      "display_name": "Where Are You From",
+      "description": "Provide a conversational response for where are you from.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "where is your place of origin",
+        "what is your place of origin",
+        "what is your country of origin"
+      ]
+    },
+    "goodbye": {
+      "intent": "goodbye",
+      "domain": "small_talk",
+      "display_name": "Goodbye",
+      "description": "Provide a conversational response for goodbye.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "syonara, ai device!",
+        "goodbye, helpful ai device!",
+        "bye-bye"
+      ]
+    },
+    "thank_you": {
+      "intent": "thank_you",
+      "domain": "small_talk",
+      "display_name": "Thank You",
+      "description": "Provide a conversational response for thank you.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "you have been a big help, thank you so much",
+        "i appreciate your help, thank you",
+        "i really appreciate your help, thank you"
+      ]
+    },
+    "greeting": {
+      "intent": "greeting",
+      "domain": "small_talk",
+      "display_name": "Greeting",
+      "description": "Provide a conversational response for greeting.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "how's everything",
+        "how are things going",
+        "hello, anyone there"
+      ]
+    },
+    "tell_joke": {
+      "intent": "tell_joke",
+      "domain": "small_talk",
+      "display_name": "Tell Joke",
+      "description": "Provide a conversational response for tell joke.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "please, recite to me some good one liners",
+        "do you know any good jokes about zebras",
+        "can you tell me any truly funny knock knock jokes"
+      ]
+    },
+    "are_you_a_bot": {
+      "intent": "are_you_a_bot",
+      "domain": "small_talk",
+      "display_name": "Are You A Bot",
+      "description": "Provide a conversational response for are you a bot.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "may i know if you are a real person or an ai",
+        "i need to know if you are a real person or an ai",
+        "i want to know if you are a real person or an ai"
+      ]
+    },
+    "how_old_are_you": {
+      "intent": "how_old_are_you",
+      "domain": "small_talk",
+      "display_name": "How Old Are You",
+      "description": "Provide a conversational response for how old are you.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "what is your birthday again",
+        "how many years on the earth",
+        "what year were you born"
+      ]
+    },
+    "what_can_i_ask_you": {
+      "intent": "what_can_i_ask_you",
+      "domain": "small_talk",
+      "display_name": "What Can I Ask You",
+      "description": "Provide a conversational response for what can i ask you.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#fbe5ed",
+      "examples": [
+        "what things can you help me with exactly",
+        "what are the things you can help me with",
+        "what exactly can you help me with"
+      ]
+    },
+    "change_speed": {
+      "intent": "change_speed",
+      "domain": "meta",
+      "display_name": "Change Speed",
+      "description": "Handle a request about change speed in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Change Speed Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "can you slow your speaking down",
+        "slow down your talking too fast i don't understand you",
+        "you're talking too fast i need you to slow it down"
+      ]
+    },
+    "user_name": {
+      "intent": "user_name",
+      "domain": "meta",
+      "display_name": "User Name",
+      "description": "Handle a request about user name in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "User Name Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "you refer to me as what",
+        "by what name do you refer to me",
+        "what name do you use when addressing me"
+      ]
+    },
+    "whisper_mode": {
+      "intent": "whisper_mode",
+      "domain": "meta",
+      "display_name": "Whisper Mode",
+      "description": "Handle a request about whisper mode in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Whisper Mode Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "change to whisper mode",
+        "change mode to whisper",
+        "whisper mode off"
+      ]
+    },
+    "yes": {
+      "intent": "yes",
+      "domain": "meta",
+      "display_name": "Yes",
+      "description": "Provide a conversational response for yes.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#f3ebcf",
+      "examples": [
+        "yep",
+        "that is affirmative",
+        "what you just said is true"
+      ]
+    },
+    "change_volume": {
+      "intent": "change_volume",
+      "domain": "meta",
+      "display_name": "Change Volume",
+      "description": "Handle a request about change volume in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Change Volume Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "raise the volume to 4 please",
+        "please set the volume to 4",
+        "please increase the volume to 4"
+      ]
+    },
+    "no": {
+      "intent": "no",
+      "domain": "meta",
+      "display_name": "No",
+      "description": "Provide a conversational response for no.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#f3ebcf",
+      "examples": [
+        "no, that's incorrect",
+        "that's not true",
+        "that is not true, it's false"
+      ]
+    },
+    "change_language": {
+      "intent": "change_language",
+      "domain": "meta",
+      "display_name": "Change Language",
+      "description": "Handle a request about change language in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Change Language Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "adjust your language setting to english",
+        "change and set your language setting to english",
+        "set your language setting to english"
+      ]
+    },
+    "repeat": {
+      "intent": "repeat",
+      "domain": "meta",
+      "display_name": "Repeat",
+      "description": "Provide a conversational response for repeat.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#f3ebcf",
+      "examples": [
+        "i didn't hear you please repeat",
+        "please repeat",
+        "i want you to repeat that"
+      ]
+    },
+    "change_accent": {
+      "intent": "change_accent",
+      "domain": "meta",
+      "display_name": "Change Accent",
+      "description": "Handle a request about change accent in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Change Accent Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "use a different accent",
+        "try using a different accent",
+        "speak in a different accent"
+      ]
+    },
+    "cancel": {
+      "intent": "cancel",
+      "domain": "meta",
+      "display_name": "Cancel",
+      "description": "Handle a request about cancel in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Cancel Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "please cancel what you are doing, i've changed my mind",
+        "never mind, cancel that",
+        "stop working on it, i need something else"
+      ]
+    },
+    "sync_device": {
+      "intent": "sync_device",
+      "domain": "meta",
+      "display_name": "Sync Device",
+      "description": "Handle a request about sync device in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Sync Device Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "please link with my phone",
+        "please connect the device to my phone",
+        "please link up to my phone"
+      ]
+    },
+    "change_user_name": {
+      "intent": "change_user_name",
+      "domain": "meta",
+      "display_name": "Change User Name",
+      "description": "Handle a request about change user name in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Change User Name Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "please change the name you refer to me by",
+        "how do i change the name you use to address me",
+        "is there a way i can change the name you use to address me"
+      ]
+    },
+    "change_ai_name": {
+      "intent": "change_ai_name",
+      "domain": "meta",
+      "display_name": "Change Ai Name",
+      "description": "Handle a request about change ai name in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Change Ai Name Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "rename yourself to betty",
+        "can i call you betty",
+        "rename bob to betty"
+      ]
+    },
+    "reset_settings": {
+      "intent": "reset_settings",
+      "domain": "meta",
+      "display_name": "Reset Settings",
+      "description": "Handle a request about reset settings in the meta domain.",
+      "response_type": "service_card",
+      "service_name": "Reset Settings Service",
+      "required_parameters": [
+        "Setting or device context"
+      ],
+      "tool_available": false,
+      "icon": "◇",
+      "color": "#f3ebcf",
+      "examples": [
+        "make the settings go back to the original",
+        "go back the the settings you had originally",
+        "change settings to how they were originally"
+      ]
+    },
+    "maybe": {
+      "intent": "maybe",
+      "domain": "meta",
+      "display_name": "Maybe",
+      "description": "Provide a conversational response for maybe.",
+      "response_type": "llm",
+      "service_name": "Language Assistance",
+      "required_parameters": [],
+      "tool_available": false,
+      "icon": "✦",
+      "color": "#f3ebcf",
+      "examples": [
+        "i don't know the answer",
+        "i'm unsure",
+        "shit if i know"
+      ]
+    }
+  }
+}

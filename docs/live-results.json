@@ -1,0 +1,319 @@
+[
+  {
+    "input_text": "What is 7 x 7?",
+    "mode": "distilbert",
+    "predicted_intent": "calculator",
+    "confidence": 0.9777397513389587,
+    "accepted": true,
+    "routing_path": [
+      "distilbert"
+    ],
+    "response_type": "local_tool",
+    "response_source": "local_tool",
+    "service_status": "Completed",
+    "service_card": {
+      "display_name": "Calculator",
+      "domain": "utility",
+      "description": "Evaluate a basic arithmetic expression.",
+      "required_parameters": [
+        "Arithmetic expression"
+      ],
+      "icon": "＋",
+      "color": "#dff2f0"
+    },
+    "tool_result": {
+      "Expression": "7 * 7",
+      "Result": "49"
+    },
+    "reply": "49",
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "api_error": null,
+    "classification_ms": 44.784249999793246,
+    "tool_ms": 0.5855420022271574,
+    "llm_ms": null,
+    "end_to_end_ms": 45.5084999994142
+  },
+  {
+    "input_text": "What time is it in London?",
+    "mode": "distilbert",
+    "predicted_intent": "time",
+    "confidence": 0.9800233840942383,
+    "accepted": true,
+    "routing_path": [
+      "distilbert"
+    ],
+    "response_type": "local_tool",
+    "response_source": "local_tool",
+    "service_status": "Completed",
+    "service_card": {
+      "display_name": "Current Time",
+      "domain": "utility",
+      "description": "Show the current wall-clock time in a supported time zone.",
+      "required_parameters": [
+        "Time zone (optional)"
+      ],
+      "icon": "◷",
+      "color": "#dff2f0"
+    },
+    "tool_result": {
+      "Time": "06:15:46",
+      "Date": "2026-12-16",
+      "Time zone": "Europe/London"
+    },
+    "reply": "06:15:46",
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "api_error": null,
+    "classification_ms": 16.55087500694208,
+    "tool_ms": 1.2808330066036433,
+    "llm_ms": null,
+    "end_to_end_ms": 17.85816700430587
+  },
+  {
+    "input_text": "Add milk to my shopping list.",
+    "mode": "distilbert",
+    "predicted_intent": "shopping_list_update",
+    "confidence": 0.9543883800506592,
+    "accepted": true,
+    "routing_path": [
+      "distilbert"
+    ],
+    "response_type": "local_tool",
+    "response_source": "local_tool",
+    "service_status": "Completed",
+    "service_card": {
+      "display_name": "Shopping List",
+      "domain": "home",
+      "description": "Add or remove one explicitly named item.",
+      "required_parameters": [
+        "Add or remove",
+        "Item name"
+      ],
+      "icon": "▤",
+      "color": "#fce3ed"
+    },
+    "tool_result": {
+      "Items": [
+        "milk"
+      ]
+    },
+    "reply": "Added milk to this shopping list.",
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "api_error": null,
+    "classification_ms": 16.02220899076201,
+    "tool_ms": 2.3957090015755966,
+    "llm_ms": null,
+    "end_to_end_ms": 18.444999994244426
+  },
+  {
+    "input_text": "What is on my shopping list?",
+    "mode": "distilbert",
+    "predicted_intent": "shopping_list",
+    "confidence": 0.9731141328811646,
+    "accepted": true,
+    "routing_path": [
+      "distilbert"
+    ],
+    "response_type": "local_tool",
+    "response_source": "local_tool",
+    "service_status": "Completed",
+    "service_card": {
+      "display_name": "Shopping List",
+      "domain": "home",
+      "description": "View the shopping list for this conversation.",
+      "required_parameters": [],
+      "icon": "▤",
+      "color": "#fce3ed"
+    },
+    "tool_result": {
+      "Items": [
+        "milk"
+      ]
+    },
+    "reply": "Here is this conversation’s shopping list.",
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "api_error": null,
+    "classification_ms": 19.054832999245264,
+    "tool_ms": 0.348749992554076,
+    "llm_ms": null,
+    "end_to_end_ms": 19.427457998972386
+  },
+  {
+    "input_text": "Remove milk from my shopping list.",
+    "mode": "distilbert",
+    "predicted_intent": "shopping_list_update",
+    "confidence": 0.9548671245574951,
+    "accepted": true,
+    "routing_path": [
+      "distilbert"
+    ],
+    "response_type": "local_tool",
+    "response_source": "local_tool",
+    "service_status": "Completed",
+    "service_card": {
+      "display_name": "Shopping List",
+      "domain": "home",
+      "description": "Add or remove one explicitly named item.",
+      "required_parameters": [
+        "Add or remove",
+        "Item name"
+      ],
+      "icon": "▤",
+      "color": "#fce3ed"
+    },
+    "tool_result": {
+      "Items": []
+    },
+    "reply": "Removed milk from this shopping list.",
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "api_error": null,
+    "classification_ms": 17.486416996689513,
+    "tool_ms": 1.1991250066785142,
+    "llm_ms": null,
+    "end_to_end_ms": 18.69662498938851
+  },
+  {
+    "input_text": "What is my checking account balance at Chase?",
+    "mode": "distilbert",
+    "predicted_intent": "balance",
+    "confidence": 0.971921980381012,
+    "accepted": true,
+    "routing_path": [
+      "distilbert"
+    ],
+    "response_type": "service_card",
+    "response_source": "service_card",
+    "service_status": "Not Connected",
+    "service_card": {
+      "display_name": "Account Balance",
+      "domain": "banking",
+      "description": "View the balance of a bank account.",
+      "required_parameters": [
+        "Bank",
+        "Account"
+      ],
+      "icon": "◇",
+      "color": "#dcf2e7"
+    },
+    "reply": "Account Query API is not connected.",
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "api_error": null,
+    "classification_ms": 16.189417001442052,
+    "llm_ms": null,
+    "end_to_end_ms": 16.225334009504877
+  },
+  {
+    "input_text": "Book a flight to Tokyo.",
+    "mode": "distilbert",
+    "predicted_intent": "book_flight",
+    "confidence": 0.9735420942306519,
+    "accepted": true,
+    "routing_path": [
+      "distilbert"
+    ],
+    "response_type": "service_card",
+    "response_source": "service_card",
+    "service_status": "Not Connected",
+    "service_card": {
+      "display_name": "Flight Booking",
+      "domain": "travel",
+      "description": "Search for or reserve a flight.",
+      "required_parameters": [
+        "Departure city",
+        "Destination",
+        "Travel date"
+      ],
+      "icon": "◇",
+      "color": "#ddf0fa"
+    },
+    "reply": "Flight Booking API is not connected.",
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "api_error": null,
+    "classification_ms": 16.39720899402164,
+    "llm_ms": null,
+    "end_to_end_ms": 16.40854199649766
+  },
+  {
+    "input_text": "Explain quantum entanglement.",
+    "mode": "adaptive",
+    "predicted_intent": "definition",
+    "confidence": 0.48080506920814514,
+    "accepted": false,
+    "routing_path": [
+      "baseline",
+      "distilbert"
+    ],
+    "response_type": "rejection",
+    "response_source": "oos",
+    "reply": "Sorry, I am not confident enough to process this request. Could you please rephrase it?",
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "api_error": null,
+    "classification_ms": 35.98141600377858,
+    "llm_ms": null,
+    "end_to_end_ms": 36.004833003971726
+  },
+  {
+    "input_text": "Tell me a joke.",
+    "mode": "distilbert",
+    "predicted_intent": "tell_joke",
+    "confidence": 0.9829198122024536,
+    "accepted": true,
+    "routing_path": [
+      "distilbert"
+    ],
+    "response_type": "llm",
+    "response_source": "llm",
+    "reply": "Here's one for you:\n\nWhy did the scarecrow win an award?  \nBecause he was outstanding in his field! 🌾😄\n\nNeed another one or something else? I'm happy to help!",
+    "api_calls": 1,
+    "input_tokens": 88,
+    "output_tokens": 541,
+    "total_tokens": 629,
+    "api_error": null,
+    "classification_ms": 17.038707999745384,
+    "llm_ms": 7952.014416005113,
+    "end_to_end_ms": 7970.309957992868
+  },
+  {
+    "input_text": "Write me a complete TypeScript compiler plugin that performs static analysis on JSX.",
+    "mode": "pure_llm",
+    "predicted_intent": "oos",
+    "accepted": false,
+    "routing_path": [
+      "pure_llm"
+    ],
+    "response_type": "rejection",
+    "response_source": "oos",
+    "reply": "Sorry, I am not confident enough to process this request. Could you please rephrase it?",
+    "api_calls": 1,
+    "input_tokens": 608,
+    "output_tokens": 1124,
+    "total_tokens": 1732,
+    "api_error": null,
+    "classification_ms": null,
+    "llm_ms": 15224.838540991186,
+    "end_to_end_ms": 15227.303833002225
+  }
+]

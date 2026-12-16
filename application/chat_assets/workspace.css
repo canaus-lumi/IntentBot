@@ -1,0 +1,45 @@
+.stApp { --ink:#302630; --edge:#f0dce5; --rose:#d95787; background:#fdf2f6; }
+[data-testid="stMainBlockContainer"] { max-width:1500px; padding:1.8rem 1.7rem; }
+.st-key-ib_sidebar, .st-key-ib_inspector, .st-key-ib_chat {
+  background:#fffcfd; border:1px solid var(--edge); border-radius:20px;
+  padding:18px; box-shadow:0 4px 18px #6a264409; margin:0; min-width:0;
+}
+.st-key-ib_sidebar .ib-brand { gap:8px; align-items:flex-start; margin-bottom:8px; }
+.st-key-ib_sidebar .ib-logo { width:36px;height:36px; }
+.st-key-ib_sidebar .ib-brand h1 { font-size:22px; }
+.st-key-ib_sidebar .ib-brand p { font-size:11px; line-height:1.3; }
+.st-key-ib_sidebar [data-testid="stButton"] button { justify-content:flex-start; text-align:left; }
+.st-key-ib_sidebar [data-testid="stBaseButton-secondary"] { border:0; background:transparent; }
+.st-key-ib_sidebar [class*="_selected"] [data-testid="stBaseButton-secondary"] { background:#fbe4ed; color:#952c52; }
+.ib-section h2 { font-size:22px; padding:0; margin:0; color:var(--ink); letter-spacing:-.03em; }
+.ib-section span { color:var(--muted); font-size:12px; }
+.st-key-ib_chat .ib-section { margin:0 0 4px; }
+.st-key-ib_chat { padding:18px 16px 14px; }
+.st-key-ib_toolbar { padding:10px 0; }
+.st-key-ib_transcript { max-height:clamp(300px, calc(100dvh - 272px), 505px); }
+.ib-user .ib-bubble { background:#fbe4ed; }
+.ib-avatar { width:34px; height:34px; }
+.ib-turn { gap:9px; padding:8px 2px; }
+.ib-copy { font-size:14px; }
+.ib-copy.ib-md { white-space:normal; }
+.ib-md p, .ib-md li { font-size:14px; color:var(--ink); line-height:1.5; }
+.ib-md p:last-child { margin-bottom:0; }
+.ib-md pre { overflow:auto; max-width:100%; }
+.ib-empty { display:grid; justify-items:center; padding:95px 10px 40px; }
+.ib-empty-logo { width:49px; height:49px; margin-bottom:10px; }
+.ib-facts { margin:4px 0; font-size:13px; }
+.ib-facts > div { display:flex; justify-content:space-between; gap:8px; padding:7px 0; border-bottom:1px solid #f4e8ee; }
+.ib-facts dt { color:var(--muted); }
+.ib-facts dd { margin:0; text-align:right; overflow-wrap:anywhere; }
+.st-key-ib_composer [data-testid="stChatInputSubmitButton"] { background:#d95787;color:white; }
+@media(max-width:760px) {
+  [data-testid="stMainBlockContainer"] { padding:2.5rem .75rem 1rem; }
+  .st-key-ib_sidebar,.st-key-ib_inspector,.st-key-ib_chat { padding:12px; }
+  .ib-empty { padding-top:55px; }
+}
+
+.ib-service { margin-top:10px; padding:12px; border:1px solid var(--edge); border-radius:12px;
+  background:#fff7fa; color:var(--ink); font-size:13px; }
+.ib-service-title { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+.ib-service-title span { background:#f3e7ed; padding:2px 8px; border-radius:10px; font-size:11px; }
+.ib-service p,.ib-service ul { font-size:13px; margin:7px 0; }

@@ -10,6 +10,8 @@ import requests
 
 def load_local_env():
     path = Path(__file__).resolve().parents[1] / ".env"
+    if not path.is_file() and (path.parent.parent / "IntentBot_final").resolve() == path.parent:
+        path = path.parent.parent / ".env"
     if path.is_file():
         for line in path.read_text().splitlines():
             key, sep, value = line.partition("=")
@@ -18,7 +20,7 @@ def load_local_env():
 
 
 class LLMClient:
-    def __init__(self, reserve=None, retries=1):
+    def __init__(self, reserve=None, retries=0):
         load_local_env()
         self.key = os.getenv("LLM_API_KEY")
         self.model = os.getenv("LLM_MODEL", "spark-x2.6")
@@ -26,14 +28,15 @@ class LLMClient:
         self.url = url if url.endswith("/chat/completions") else url + "/chat/completions"
         if urlsplit(self.url).scheme != "https":
             raise ValueError("LLM endpoint must use HTTPS")
+        self.last_status = "Configured · awaiting request" if self.key else "Offline · key missing"
         self.reserve = reserve
         self.retries = retries
 
-    def complete(self, messages, validate, limit):
+    def complete(self, messages, validate, limit, on_chunk=None):
         started = perf_counter()
         stats = dict(api_calls=0, api_failures=0, input_tokens=None, output_tokens=None,
                      total_tokens=None, cached_tokens=None, reasoning_tokens=None,
-                     api_cost=None, llm_model=None, llm_ms=None, usage_complete=False)
+                     api_cost=None, llm_model=None, llm_ms=None, llm_first_token_ms=None, usage_complete=False)
         value = None
         error = "LLM is not configured." if not self.key else None
         metered_calls = 0
@@ -44,15 +47,30 @@ class LLMClient:
             stats["api_calls"] += 1
             retry = False
             try:
-                response = requests.post(self.url, headers={"Authorization": f"Bearer {self.key}"},
-                                         json={"model": self.model, "messages": messages,
-                                               "temperature": 0.1, "max_tokens": limit, "stream": False},
-                                         timeout=(5,45), allow_redirects=False)
-                if response.status_code != 200:
-                    error = f"LLM request failed (HTTP {response.status_code})."
-                    retry = response.status_code == 429 or response.status_code >= 500
-                else:
-                    data = response.json()
+                payload = {"model": self.model, "messages": messages, "temperature": 0.1,
+                           "max_tokens": limit, "stream": on_chunk is not None}
+                if on_chunk is not None:
+                    payload["stream_options"] = {"include_usage": True}
+                request_started = perf_counter()
+
+                def emit(delta):
+                    if stats["llm_first_token_ms"] is None:
+                        stats["llm_first_token_ms"] = (perf_counter() - request_started) * 1000
+                    if on_chunk is not None:
+                        on_chunk(delta)
+
+                with requests.post(self.url, headers={"Authorization": f"Bearer {self.key}"},
+                                   json=payload, stream=on_chunk is not None,
+                                   timeout=(5,45), allow_redirects=False) as response:
+                    if response.status_code != 200:
+                        error = f"LLM request failed (HTTP {response.status_code})."
+                        retry = response.status_code == 429
+                        data = None
+                    elif "text/event-stream" in response.headers.get("Content-Type", ""):
+                        data = self.read_stream(response, emit)
+                    else:
+                        data = response.json()
+                if data is not None:
                     usage = data.get("usage") or {}
                     stats["llm_model"] = data.get("model")
                     if all(isinstance(usage.get(k), int) for k in ("prompt_tokens","completion_tokens","total_tokens")):
@@ -71,10 +89,10 @@ class LLMClient:
                     break
             except requests.RequestException:
                 error = "LLM connection failed or timed out."
-                retry = True
+                retry = False
             except (ValueError, KeyError, IndexError, TypeError):
                 error = "LLM returned an invalid response."
-                retry = True
+                retry = False
             stats["api_failures"] += 1
             if not retry:
                 break
@@ -83,7 +101,37 @@ class LLMClient:
         if stats["api_calls"]:
             stats["llm_ms"] = (perf_counter()-started)*1000
             stats["usage_complete"] = metered_calls == stats["api_calls"]
+        if stats["api_calls"]:
+            self.last_status = "Online" if not error else error
         return value, stats, error
+
+    @staticmethod
+    def read_stream(response, on_chunk):
+        parts, usage, model, complete = [], {}, None, False
+        response.encoding = "utf-8"
+        for line in response.iter_lines(decode_unicode=True, chunk_size=128):
+            if not line.startswith("data:"):
+                continue
+            line = line[5:].strip()
+            if line == "[DONE]":
+                complete = True
+                break
+            item = json.loads(line)
+            if item.get("error"):
+                raise ValueError("Provider stream error")
+            usage = item.get("usage") or usage
+            model = item.get("model") or model
+            for choice in item.get("choices", []):
+                delta = choice.get("delta", {}).get("content")
+                if isinstance(delta, str) and delta:
+                    parts.append(delta)
+                    if on_chunk:
+                        on_chunk(delta)
+                complete = complete or bool(choice.get("finish_reason"))
+        if not parts or not complete:
+            raise ValueError("Incomplete stream")
+        return {"usage":usage, "model":model,
+                "choices":[{"message":{"content":"".join(parts)}}]}
 
 
 def structured(content, labels, *, with_reply):

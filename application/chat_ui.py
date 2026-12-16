@@ -4,10 +4,12 @@ from html import escape
 import json
 import os
 from pathlib import Path
+from uuid import uuid4
 
 import streamlit as st
 
-from application.client import chat
+from application.client import chat, api_url
+from markdown_it import MarkdownIt
 
 ASSETS = Path(__file__).with_name("chat_assets")
 # CLINC150 official domain taxonomy: github.com/clinc/oos-eval/blob/master/data/domains.json
@@ -15,7 +17,9 @@ DOMAIN = {
     label: domain for domain, labels in json.loads((ASSETS / "domains.json").read_text()).items()
     for label in labels
 }
-MODELS = {"adaptive": "Adaptive", "baseline": "Traditional ML", "distilbert": "DistilBERT", "pure_llm": "Pure LLM"}
+MODELS = {"distilbert": "Deep Learning", "adaptive": "Adaptive Routing", "pure_llm": "Pure LLM"}
+MODEL_NAMES = {**MODELS, "baseline": "Traditional ML"}
+MARKDOWN = MarkdownIt("commonmark").disable(["html_block", "html_inline", "image"])
 EXAMPLES = ("Add milk to my shopping list.", "What is the weather in London?",
             "Remind me about my meeting at 3 pm.", "Explain quantum entanglement.")
 
@@ -27,7 +31,28 @@ def icon(name, css_class):
 
 def brand():
     st.html(f'<div class="ib-brand">{icon("logo", "ib-logo")}<div>'
-            '<h1>IntentBot</h1><p>Reliable &amp; Efficient Intent Understanding</p></div></div>')
+            '<h1>IntentBot</h1><p>Understand. Compare. Converse.</p></div></div>')
+
+
+def render_service(result):
+    card = result.get("service_card")
+    if not card:
+        return ""
+    kind = result["response_type"]
+    status = escape(result["service_status"])
+    body = (f'<section class="ib-service"><div class="ib-service-title"><strong>{escape(card["icon"])} '
+            f'{escape(card["display_name"])}</strong><span>{status}</span></div>'
+            f'<div>{escape(card["domain"].replace("_"," ").title())} · {escape(result["service_name"])}</div>')
+    if kind=="service_card":
+        body += f'<p>{escape(card["description"])}</p>'
+        if card["required_parameters"]:
+            fields = "".join(f'<li>{escape(field)}</li>' for field in card["required_parameters"])
+            body += f'<strong>Usually required</strong><ul>{fields}</ul>'
+    for key,value in result.get("tool_result",{}).items():
+        if isinstance(value,list):
+            value = ", ".join(value) if value else "Empty"
+        body += f'<div><strong>{escape(key)}</strong> · {escape(str(value))}</div>'
+    return body+"</section>"
 
 
 def markup(message):
@@ -35,7 +60,9 @@ def markup(message):
     result = message.get("result")
     author = "You" if user else "IntentBot"
     avatar = icon("user" if user else "bot", "ib-avatar")
-    content = f'<div class="ib-copy">{escape(str(message["content"]))}</div>'
+    text = str(message["content"])
+    body = escape(text) if user else MARKDOWN.render(text)
+    content = f'<div class="ib-copy {"ib-md" if not user else ""}">{body}</div>'
     if result:
         label = result.get("predicted_intent")
         known = result.get("prediction_available", bool(label))
@@ -44,17 +71,32 @@ def markup(message):
         theme = escape(domain.replace(" ", "-"), quote=True)
         confidence = result.get("confidence")
         model = escape(MODELS.get(result["model"], result["model"]))
+        content += render_service(result)
         content += f'<div class="ib-meta {theme}">'
         if known and label:
-            content += f'<span class="ib-pill">{escape(label)}</span>'
+            content += f'<span class="ib-pill">{escape("Rejected" if rejected else label)}</span>'
+        route = {"llm":"AI Generated","local_tool":"Local Tool","service_card":"Service Routing",
+                 "rejection":"Rejected"}.get(result.get("response_type"))
+        if route and result.get("response_source") != "template" and not rejected:
+            content += f'<span>{route}</span>'
         if confidence is not None:
             content += f'<span>Confidence {confidence:.2%}</span>'
+        if result.get("api_error"):
+            content += '<span>LLM unavailable</span>'
         content += f'<span>{model}</span></div><details class="ib-details {theme}"><summary>Prediction Details</summary>'
         content += f'<p><strong>{escape(result["status"])}</strong></p>'
+        if rejected and label:
+            content += f'<p>Rejected candidate: {escape(label)}</p>'
         fields = {
+            "Response type": result.get("response_type"),
+            "Service": result.get("service_name"),
+            "Execution status": result.get("service_status"),
+            "Tool execution": result.get("tool_ms"),
             "Routing": " → ".join(result.get("routing_path", [])) or None,
             "Classification": result.get("classification_ms"),
-            "Generation": result.get("generation_ms"),
+            "API first token": result.get("llm_first_token_ms"),
+            "Complete generation": result.get("generation_ms"),
+            "Joint LLM call": result.get("llm_ms") if result.get("mode") == "pure_llm" else None,
             "End-to-end": result.get("end_to_end_ms"),
             "Input tokens": result.get("input_tokens"),
             "Output tokens": result.get("output_tokens"),
@@ -64,7 +106,7 @@ def markup(message):
         }
         for name, value in fields.items():
             rendered = ("N/A" if value is None else
-                        f"{value:.1f} ms" if name in ("Classification","Generation","End-to-end")
+                        f"{value:.1f} ms" if name in ("Classification","Tool execution","API first token","Complete generation","Joint LLM call","End-to-end")
                         else str(value))
             content += f'<p>{name}: {escape(rendered)}</p>'
         if result.get("api_error"):
@@ -79,64 +121,141 @@ def markup(message):
             f'<div class="ib-bubble">{content}</div></article>')
 
 
-def render_chat():
-    history = st.session_state.setdefault("messages", [])
+def accepted_history(history):
+    """Keep at most four accepted pairs; omit rejected input and failed turns."""
+    prior = []
+    for user, assistant in zip(history[::2], history[1::2]):
+        result = assistant.get("result")
+        if result and result["accepted"] and not result.get("api_error"):
+            prior.extend({"role":m["role"],"content":m["content"][:2000]} for m in (user,assistant))
+    return prior[-8:]
+
+
+def render_chat(history):
     with st.container(key="ib_chat", gap=None):
+        st.html('<div class="ib-section"><h2>Chat</h2><span>Intent recognition and conversation</span></div>')
         with st.container(key="ib_toolbar", horizontal=True, vertical_alignment="center"):
             model = st.selectbox("Model", list(MODELS), format_func=MODELS.__getitem__,
-                                 key="ib_model", width=238, label_visibility="collapsed")
-            with st.popover("Examples"):
+                                 key="ib_model", width=215, label_visibility="collapsed")
+            with st.popover("Quick prompts"):
                 for i, example in enumerate(EXAMPLES):
                     if st.button(example, key=f"ib_example_{i}"):
                         st.session_state.ib_pending = example
-            if st.button("Clear chat", key="ib_clear"):
-                history.clear()
-                st.session_state.pop("ib_pending", None)
-                st.rerun()
-        transcript = st.container(key="ib_transcript", height=600, border=False, gap=None, autoscroll=True)
+        transcript = st.container(key="ib_transcript", height=505, border=False, gap=None, autoscroll=True)
         with st.container(key="ib_composer"):
             typed = st.chat_input("Type a message...", max_chars=2000, key="ib_message")
         pending = st.session_state.pop("ib_pending", None)
         text = (typed or pending or "").strip()
         with transcript:
             if not history and not text:
-                st.html('<div class="ib-empty"><strong>How can I help?</strong>'
-                        '<p>Send a message or pick an example to see its predicted intent.</p></div>')
+                st.html(f'<div class="ib-empty">{icon("logo","ib-empty-logo")}<strong>How can I help?</strong>'
+                        '<p>Ask a question or try a quick prompt.</p></div>')
             for message in history:
                 st.html(markup(message))
             if text:
-                user = {"role": "user", "content": text}
+                prior = accepted_history(history)
+                user = {"role":"user","content":text}
                 history.append(user)
                 st.html(markup(user))
-                api = os.environ.get("INTENTBOT_API_URL", "http://127.0.0.1:8000")
-                with st.spinner("Classifying message…"):
-                    result, error = chat(api, text, model)
-                reply = {"role": "assistant", "content": error or result["reply"], "result": result}
+                live = st.empty()
+                chunks = []
+                def on_chunk(chunk):
+                    chunks.append(chunk)
+                    live.html(markup({"role":"assistant","content":"".join(chunks)}))
+                with st.spinner("Preparing reply…"):
+                    result,error = chat(api_url(),text,model,prior,on_chunk if model!="pure_llm" else None,
+                                        session_id=st.session_state.active)
+                live.empty()
+                reply = {"role":"assistant","content":error or result["reply"],"result":result}
                 history.append(reply)
                 st.html(markup(reply))
 
 
-def compare():
+def inspector(result):
+    st.html('<div class="ib-section"><h2>Intent Inspector</h2><span>Latest response</span></div>')
+    if not result:
+        st.caption("Send a message to inspect its prediction and usage.")
+        return
+    label = result.get("predicted_intent")
+    rejected = result["status"] == "Rejected"
+    domain = "rejected" if rejected else DOMAIN.get(label,"neutral")
+    display = domain.replace("_"," ").title() if domain not in ("neutral","rejected") else ("Out of scope" if rejected else "N/A")
+    st.html(f'<div class="ib-meta {domain}"><span class="ib-pill">{escape("Rejected" if rejected else label or "N/A")}</span><span>{display}</span></div>')
+    if result.get("api_error"):
+        st.warning(result["api_error"])
+    rows = [
+        ("Status",result["status"]),
+        ("Confidence",f'{result["confidence"]:.2%}' if result.get("confidence") is not None else None),
+        ("Threshold",result.get("threshold")),
+        ("Path"," → ".join(MODEL_NAMES.get(x,x) for x in result.get("routing_path",[]))),
+        ("Classification",timing(result,"classification_ms")),
+        ("API first token",timing(result,"llm_first_token_ms")),
+        ("Complete generation",timing(result,"generation_ms")),
+        ("Joint LLM call",timing(result,"llm_ms")) if result.get("mode") == "pure_llm" else None,
+        ("Tool execution",timing(result,"tool_ms")),
+        ("Total latency",timing(result,"end_to_end_ms")),
+        ("Input / output",f'{value(result,"input_tokens")} / {value(result,"output_tokens")}'),
+        ("Total tokens",result.get("total_tokens")),
+        ("API calls",result.get("api_calls")),
+    ]
+    st.html('<dl class="ib-facts">' + ''.join(f'<div><dt>{escape(k)}</dt><dd>{escape(str(v if v is not None else "N/A"))}</dd></div>' for k,v in (row for row in rows if row is not None)) + '</dl>')
+    st.markdown("**Top 3 model candidates**")
+    if not result.get("top3"):
+        st.caption("N/A")
+    for candidate in result.get("top3",[]):
+        p=max(0,min(1,float(candidate["probability"])))
+        st.html(f'<div class="ib-prob {domain}"><span>{escape(candidate["intent"])}</span><span>{p:.1%}</span>'
+                f'<progress max="1" value="{p}"></progress></div>')
+
+
+def value(result,key):
+    v=result.get(key)
+    return "N/A" if v is None else v
+
+
+def timing(result,key):
+    n=result.get(key)
+    return "N/A" if n is None else f"{n:.1f} ms"
+
+
+def arena():
+    from concurrent.futures import ThreadPoolExecutor
+    st.title("Model Arena")
+    known = st.session_state.pop("arena_sample",None)
+    if known:
+        st.session_state.arena_text, st.session_state.arena_truth = known
     with st.form("ib_compare"):
-        text = st.text_input("English request", max_chars=2000)
-        submit = st.form_submit_button("Compare")
+        text = st.text_input("English request",max_chars=2000,key="arena_text")
+        submit = st.form_submit_button("Compare All Models",type="primary")
     if submit and text.strip():
-        from concurrent.futures import ThreadPoolExecutor
-        api = os.environ.get("INTENTBOT_API_URL", "http://127.0.0.1:8000")
-        with st.spinner("Running both methods…"), ThreadPoolExecutor(2) as executor:
-            futures = [executor.submit(chat, api, text.strip(), mode) for mode in ("adaptive","pure_llm")]
-            st.session_state.ib_comparison = [future.result() for future in futures]
-    comparison = st.session_state.get("ib_comparison")
-    if comparison:
-        for column, title, (result,error) in zip(st.columns(2),("Adaptive + LLM","Pure LLM"),comparison):
-            with column:
-                st.subheader(title)
-                st.html(markup({"role":"assistant","content":error or result["reply"],"result":result}))
-                if result:
-                    for key in ("end_to_end_ms","input_tokens","output_tokens","total_tokens","api_calls","api_cost"):
-                        st.write(key.replace("_"," ").capitalize(),result.get(key) if result.get(key) is not None else "N/A")
-        left,right = (x[0] for x in comparison)
-        if left and right and left["prediction_available"] and right["prediction_available"] and not (left["api_error"] or right["api_error"]):
-            st.caption(f'Adaptive minus Pure LLM: {left["end_to_end_ms"]-right["end_to_end_ms"]:+.1f} ms.')
-            if left["usage_complete"] and right["usage_complete"]:
-                st.caption(f'Total tokens difference: {left["total_tokens"]-right["total_tokens"]:+d}.')
+        truth = st.session_state.get("arena_truth")
+        with st.spinner("Comparing the three models…"), ThreadPoolExecutor(3) as pool:
+            futures = [pool.submit(chat,api_url(),text.strip(),mode,session_id=uuid4().hex) for mode in MODELS]
+            st.session_state.ib_comparison=[f.result() for f in futures]
+        st.session_state.arena_run=st.session_state.get("arena_run",0)+1
+        st.session_state.arena_compared=(text.strip(),truth[1] if truth and truth[0]==text.strip() else None)
+    comparison=st.session_state.get("ib_comparison")
+    if not comparison:
+        return
+    request, truth=st.session_state.arena_compared
+    st.caption(request)
+    labels={r["predicted_intent"] if r["accepted"] else "oos"
+            for r,_ in comparison if r and r.get("prediction_available")}
+    if len(labels)>1:
+        st.info("The models disagree on the predicted intent.")
+    vote_key=f"vote_{st.session_state.arena_run}"
+    for column,mode,(result,error) in zip(st.columns(3),MODELS,comparison):
+        with column, st.container(border=True):
+            st.subheader(MODELS[mode])
+            st.html(markup({"role":"assistant","content":error or result["reply"],"result":result}))
+            if result:
+                st.caption(f'{result["status"]} · {timing(result,"end_to_end_ms")} · '
+                           f'{value(result,"total_tokens")} tokens · {value(result,"api_calls")} calls')
+                if truth is not None and result.get("prediction_available"):
+                    effective=result["predicted_intent"] if result["accepted"] else "oos"
+                    st.caption(f'Expected {truth} · {"Correct" if effective==truth else "Incorrect"}')
+                if result.get("response_source") in ("llm","template","oos"):
+                    if st.button("Prefer this reply",key="prefer_"+mode):
+                        st.session_state[vote_key]=mode
+    if vote_key in st.session_state:
+        st.success("Your preference: "+MODELS[st.session_state[vote_key]])

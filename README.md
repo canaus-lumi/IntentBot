@@ -1,341 +1,357 @@
+<div align="center">
+
 # IntentBot
 
-**基于 DistilBERT 的可靠任务型聊天机器人 | Reliable Intent-Based Chatbot**
+**Reliable and Efficient Intent Recognition for Intelligent Service Routing**
 
-![Python](https://img.shields.io/badge/Python-3.14.6-blue) ![PyTorch](https://img.shields.io/badge/Model-DistilBERT-orange) ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red)
+CUHK · IERG4320 / IEMS5726A · Data Science in Practice
 
-IntentBot 是一个非生成式英文任务型 Chatbot，使用 CLINC150 数据集微调 DistilBERT，识别 150 种用户意图，并通过置信度阈值拒绝不确定的请求。系统采用固定回复模板，而不是调用生成式大模型。此项目为 CUHK IERG4320/IEMS5726A Data Science in Practice 课程项目。
+![Python](https://img.shields.io/badge/Python-3.14.6-3776AB) ![PyTorch](https://img.shields.io/badge/PyTorch-DistilBERT-EE4C2C) ![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688) ![Streamlit](https://img.shields.io/badge/Frontend-Streamlit-FF4B4B)
 
-**95.24%** 已知意图测试准确率 · **95.23%** Macro-F1 · **90.30%** OOS Recall（未知意图正确拒绝率）
+[Overview](#overview) · [Demo](#application-demo) · [Experiments](#experimental-results) · [Quick Start](#quick-start) · [References](#references)
 
-> 本项目是本地教学演示，不执行真实转账、预订或其他外部业务。模型可能高置信度误判。训练好的模型需单独下载；[私有模型仓库](https://huggingface.co/canaus821/IntentBot)。
+</div>
 
-![Chatbot 实际运行截图](docs/screenshots/01_Chatbot.jpg)
+## Overview
 
-## 目录
+IntentBot is an English task-oriented assistant that identifies user intent, rejects uncertain requests and routes accepted requests to an appropriate response or service. Rather than sending every request to a large language model (LLM), it uses locally trained classifiers to determine whether and how a request should be handled.
 
-- [核心功能](#features)
-- [数据与预处理](#dataset)
-- [模型结构与微调](#model)
-- [实验结果](#results)
-- [未知意图检测](#oos)
-- [系统架构](#architecture)
-- [项目结构](#structure)
-- [环境安装](#installation)
-- [模型下载](#download)
-- [快速启动](#quickstart)
-- [软件展示](#screenshots)
-- [团队开发指南](#developer)
-- [局限性与后续计划](#limitations)
-- [参考资料与 AI 声明](#references)
+The project investigates three related questions: how accurately lightweight classifiers recognize intent, how reliably they reject out-of-scope (OOS) requests, and how adaptive computation can reduce classification overhead. A service-aware application demonstrates these methods through natural-language responses, working local tools and explicit external-service routing cards.
 
-<a id="features"></a>
-## 1. Key Features｜核心功能
+| 150 | 95.24% | 35.55% |
+| :---: | :---: | :---: |
+| Known intent classes | DistilBERT closed-set test accuracy | Adaptive routing batch CPU time reduction |
 
-- 150 类英文意图识别；支持 DistilBERT 和 TF-IDF + Logistic Regression 切换。
-- 显示 Top 3 意图、最大预测概率、拒绝阈值、处理状态和推理耗时。
-- Maximum Class Probability 拒绝机制；固定英文回复及未实现服务提示。
-- 三个 Streamlit 页面：Chatbot、Dataset Explorer、Model Evaluation。
-- FastAPI 提供本地 HTTP 推理服务，不需要付费大模型 API。
-- 已有项目记录显示 25 项 HTTP/异常检查与 6 项界面流程测试通过。
+The accuracy and timing figures refer to the offline experiments described below, not to end-to-end LLM response performance.
 
-<a id="dataset"></a>
-## 2. Dataset & Preprocessing｜数据与预处理
+![IntentBot V2 chat interface](docs/screenshots/01-chat.png)
 
-数据来自 [CLINC150 官方仓库](https://github.com/clinc/oos-eval)，原论文发表于 EMNLP 2019。每条样本包含文本和意图标签。
+## Application Demo
 
-| Split | 已知意图 (ID) | 未知意图 (OOS) |
-|---|---:|---:|
-| Train | 15,000 | 100 |
-| Validation | 3,000 | 100 |
-| Test | 4,500 | 1,000 |
-| Total | 22,500 | 1,200 |
+The Streamlit interface provides four views: **Chat**, **Model Arena**, **Intent Explorer** and **Model Evaluation**. Chat supports session-local conversation history, Markdown, model switching, prediction inspection and streaming responses in the local classification modes. Arena compares predictions and responses across three modes; correctness is displayed only when a reference label is available.
 
-![数据划分](docs/figures/01_split_sizes.png)
+| Service routing | Working shopping list |
+| :---: | :---: |
+| ![External service routing card](docs/screenshots/02-service-card.png) | ![SQLite shopping list](docs/screenshots/03-shopping-list.png) |
+| **Intent Explorer** | **Model Arena** |
+| ![Intent Explorer](docs/screenshots/04-intent-explorer.png) | ![Model Arena](docs/screenshots/06-model-arena.png) |
 
-- 保留官方划分；分类器仅使用已知意图训练数据。OOS 验证集用于选择拒绝阈值。
-- 标签映射只由训练标签拟合（0–149），OOS 使用 -1 作为数据标记，而不是模型类别。
-- DistilBERT tokenizer 将文字转换为 Input IDs，Padding 与 Attention Mask 统一至 64 tokens；原始数据没有样本被截断。
-- 缺失值、空文本和集合内重复文本-标签对均为零。发现 5 个跨集合重复文本，其中 4 个标签冲突；保留并记录。
-- Tokenizer 原站连接失败时使用同模型镜像，已保存哈希和来源；未能与原站响应独立核对。
+<details>
+<summary>Model Evaluation dashboard</summary>
 
-数据请按官方许可自行获取：[data_full.json](https://raw.githubusercontent.com/clinc/oos-eval/master/data/data_full.json)。从项目根目录运行 `python source_code/run_notebook.py` 可重跑第一阶段（须先安装其依赖；如官方站点不可达，参照原阶段说明配置 tokenizer）。不要在唯一的实验副本中重跑或覆盖已有输出。CLINC150 官方仓库采用 [CC BY 3.0](https://github.com/clinc/oos-eval/blob/master/LICENSE)；本仓库保留官方数据、处理后的数据及逐条实验结果，以便复现实验并让 Dataset Explorer 正常工作。数据及衍生文件均注明来源，详见 [第三方资料与许可](THIRD_PARTY_NOTICES.md)。原始 tokenizer 来自镜像，已记录哈希，未与官方站点独立核对。
+![Model Evaluation](docs/screenshots/05-model-evaluation.png)
 
-<a id="model"></a>
-## 3. Model Architecture & Fine-tuning｜模型结构与微调
+</details>
 
-### Baseline：TF-IDF + Logistic Regression
+### Service-aware dispatching
 
-TF-IDF 把句子转换为词语权重特征，Logistic Regression 预测 150 个类别的概率。仅在训练集拟合向量器，比较 C=1 与 C=4 后按验证集 Macro-F1 选择 C=4。
+All 150 known intent labels are covered by a structured [intent registry](application/intent_registry.json). Each entry contains application-defined service metadata and representative examples drawn only from the training split.
 
-### DistilBERT：全参数微调
+| Response path | Intent classes | Share | Behavior |
+|---|---:|---:|---|
+| LLM generation | 39 | 26.0% | Generate a natural-language response |
+| Local tools | 4 | 2.7% | Calculator, current time and shopping list |
+| Service cards | 107 | 71.3% | Identify the required service and show its connection status |
+| **Total** | **150** | **100%** | |
 
-使用 [distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased)，固定 revision `12040accade4e8a0f71eabdb258fecc2e7e948be`。预训练模型已经学习语言表示；在其上初始化 150 类分类头，再用 15,000 条标注样本更新全部参数（不是 LoRA）。
+In local classification modes, 111 of 150 known classes (74%) can follow their configured handling path without an LLM call. This is a **class-level coverage statistic**, not a measured traffic share or completed-task rate. External banking, booking and device services are not connected; cards never claim that an external action has been executed.
 
-```mermaid
-flowchart TD
-    A[Text] --> B[Tokenizer: IDs and mask, length 64]
-    B --> C[Embedding + 6 Transformer encoder layers]
-    C --> D[First token representation: 768]
-    D --> E[Linear 768 to 768 + ReLU + Dropout]
-    E --> F[Linear 768 to 150 logits]
-    F --> G[Softmax at inference]
-```
+### Observed live behavior
 
-结构依据保存的模型配置：6 层、12 个注意力头、隐藏维度 768、FFN 维度 3072、分类头 dropout 0.2、词表 30,522。流程图为根据真实配置整理的结构示意，不是模型运行截图。
+| Example request | Observed result | API calls / tokens | End-to-end time |
+|---|---|---:|---:|
+| What is 7 x 7? | Calculator: 49 | 0 / 0 | 45.51 ms |
+| What time is it in London? | Current time, Europe/London | 0 / 0 | 17.86 ms |
+| Add milk to my shopping list. | SQLite write | 0 / 0 | 18.44 ms |
+| What is on my shopping list? | Read stored list | 0 / 0 | 19.43 ms |
+| Remove milk from my shopping list. | SQLite deletion | 0 / 0 | 18.70 ms |
+| Book a flight to Tokyo. | Service card: Not Connected | 0 / 0 | 16.41 ms |
+| Explain quantum entanglement. | Adaptive: rejected | 0 / 0 | 36.00 ms |
+| Tell me a joke. | Generated reply | 1 / 629 | 7.97 s |
+| TypeScript compiler plugin request | Pure LLM: OOS rejected | 1 / 1,732 | 15.23 s |
 
-| Hyperparameter | 实际设置 |
+These are individual functional smoke measurements from the V2 live demo, using `qwen3.5-flash` for remote generation. They are not repeated or paired latency benchmarks. The last request was rejected after an LLM call; local rejection avoids that call entirely.
+
+## Dataset and Representation
+
+The project uses [CLINC150](https://github.com/clinc/oos-eval), introduced by Larson et al. (2019), with 150 known intents across ten domains and separate OOS examples.
+
+| Split | In-scope (ID) | OOS | Total |
+|---|---:|---:|---:|
+| Train | 15,000 | 100 | 15,100 |
+| Validation | 3,000 | 100 | 3,100 |
+| Test | 4,500 | 1,000 | 5,500 |
+| **Total** | **22,500** | **1,200** | **23,700** |
+
+![Dataset split sizes](source_code/figures/01_split_sizes.png)
+
+- Preserve the official split and fit label mappings and TF-IDF vocabulary on known training data only. OOS is not a trained classifier class.
+- Audit missing values, empty texts, duplicate text-label pairs and cross-split overlaps. No missing or empty entries or within-split duplicate pairs were found; five cross-split repeated texts and four conflicting-label texts were retained and documented. An overlap sensitivity analysis accompanies the evaluation.
+- Encode text for DistilBERT using input IDs, attention masks and a maximum length of 64 tokens. No original dataset examples required truncation under the recorded tokenizer.
+- Use normalized, attention-mask mean-pooled DistilBERT representations for the offline semantic detector. Class references are computed from the 15,000 known training examples only.
+
+[Preprocessing notebook](source_code/01_data_preprocessing.ipynb) · [Quality audit](source_code/statistics/quality_checks.json) · [Stage 1 report](STAGE1_RESULTS.md)
+
+## Methodology
+
+### Traditional baseline and deep learning
+
+The traditional baseline uses TF-IDF features and Logistic Regression; validation macro-F1 selects `C=4` from the two tested settings. The deep learning model fine-tunes all parameters of `distilbert-base-uncased` with a 150-class classification head.
+
+| Training setting | Value |
 |---|---|
-| Training device | Apple M5 / MPS |
+| Device | Apple M5 / MPS |
 | Epochs / batch size | 3 / 16 |
 | Learning rate | 2e-5 |
 | Optimizer / weight decay | AdamW / 0.01 |
-| Loss / seed | CrossEntropyLoss / 42 |
-| Max length / labels | 64 / 150 |
+| Loss / random seed | Cross-entropy / 42 |
+| Maximum sequence length | 64 tokens |
 
-核心训练逻辑（从原训练脚本摘取并简化，变量由数据加载器提供）：
-
-```python
-loss_fn = torch.nn.CrossEntropyLoss()
-optimizer = torch.optim.AdamW(model.parameters(), lr=2e-5, weight_decay=0.01)
-for ids, mask, y in loader('train', True):
-    optimizer.zero_grad(set_to_none=True)
-    logits = model(input_ids=ids.to(device), attention_mask=mask.to(device)).logits
-    loss = loss_fn(logits, y.to(device))
-    loss.backward()
-    optimizer.step()
+```mermaid
+flowchart LR
+    A[Input text] --> B[Tokenizer and attention mask]
+    B --> C[6 Transformer encoder layers]
+    C --> D[First-token representation]
+    D --> E[Classification head]
+    E --> F[150 logits and softmax]
 ```
 
-模型先做题（forward），再计算错误（loss），通过反向传播计算梯度，最后更新参数。每轮验证并以 Macro-F1 保存最佳 checkpoint；本次为第 3 轮。训练结束后重新加载最佳模型执行测试。实际代码见 `source_code/train_distilbert.py`。
+[Baseline notebook](source_code/02_baseline.ipynb) · [DistilBERT notebook](source_code/03_distilbert.ipynb) · [Training report](STAGE2_RESULTS.md)
 
-<a id="results"></a>
-## 4. Experimental Results｜实验结果
+### Rejection and adaptive routing
 
-4,500 条已知意图官方测试集：
+Maximum softmax probability (MSP) provides a rejection score, not a calibrated guarantee of correctness. The standalone Logistic Regression and DistilBERT acceptance thresholds are 0.269 and 0.844 respectively, selected on validation data. Adaptive Routing uses Logistic Regression first: accept directly when MSP is at least 0.773; otherwise run DistilBERT and apply its original 0.844 threshold.
 
-| Model | Accuracy | Macro Precision | Macro Recall | Macro-F1 |
-|---|---:|---:|---:|---:|
-| TF-IDF + LR | 90.62% | 91.07% | 90.62% | 90.56% |
-| DistilBERT | **95.24%** | **95.51%** | **95.24%** | **95.23%** |
+The routing threshold was selected by minimizing DistilBERT calls subject to validation correct-ID acceptance and OOS recall being no more than one percentage point below the DistilBERT-only reference.
 
-![性能对比](docs/figures/03_model_performance_comparison.png)
+### Runtime architecture
 
-| Epoch | Train Loss | Validation Loss | Validation Macro-F1 |
+```mermaid
+flowchart TD
+    U[Chat or Model Arena] --> A[FastAPI]
+    A --> D[Deep Learning: DistilBERT]
+    A --> R[Adaptive: Logistic Regression]
+    A --> P[Pure LLM: joint classification and reply]
+    R --> H{MSP at least 0.773?}
+    H -- Yes --> S[Service Dispatcher]
+    H -- No --> D
+    D --> G{MSP at least 0.844?}
+    G -- Yes --> S
+    G -- No --> X[Local rejection: zero provider calls]
+    P --> V{Valid known label?}
+    V -- Yes --> S
+    V -- OOS --> Y[Discard reply and reject]
+    V -- Invalid --> Z[Validation error: no execution]
+    S --> L[LLM generation or reuse joint reply]
+    S --> T[Local tool execution]
+    S --> K[External service card: Not Connected]
+```
+
+| UI mode | Classification | Response policy |
+|---|---|---|
+| Deep Learning (default) | Fine-tuned DistilBERT | OOS gate, then dispatcher |
+| Adaptive Routing | LR → DistilBERT when needed | Same dispatcher |
+| Pure LLM | One joint remote classification and reply call | Validate label, then dispatcher; reuse generated text only for language intents |
+
+FastAPI loads saved classifiers once. Rejected local requests never reach generation or tools. Pure LLM incurs its initial provider call even if the result is OOS. Shopping-list state is scoped by conversation; Arena uses separate namespaces for each model to avoid duplicate mutations.
+
+[Service routing architecture](docs/SERVICE_ROUTING.md)
+
+## Experimental Results
+
+### 1. Full test set: intent classification and adaptive routing
+
+All results below use the official 4,500 ID and 1,000 OOS test examples. ID accuracy and macro-F1 are calculated before rejection; OOS recall and F1 treat OOS rejection as positive.
+
+| Metric | TF-IDF + LR | DistilBERT | Adaptive |
 |---|---:|---:|---:|
-| 1 | 3.093339 | 1.074840 | 89.2960% |
-| 2 | 0.566472 | 0.304835 | 95.0473% |
-| 3 | 0.155717 | 0.206167 | 95.6326% |
+| ID accuracy | 90.62% | **95.24%** | 95.11% |
+| ID macro-F1 | 90.56% | **95.23%** | 95.08% |
+| OOS recall | 85.40% | **90.30%** | 89.70% |
+| OOS F1 | 68.68% | 75.03% | **75.57%** |
+| Correct ID acceptance | 82.40% | 87.67% | **88.04%** |
+| DistilBERT call rate | 0% | 100% | 60.49% |
+| Median CPU time (5,500 requests) | 0.092 s | 25.333 s | 16.328 s |
 
-![训练曲线](docs/figures/01_training_validation_loss.png)
+![Adaptive routing accuracy and latency](source_code/adaptive_routing/figures/04_accuracy_latency.png)
 
-基线参数搜索约 11.64 秒；DistilBERT 训练、验证及 checkpoint 保存约 389 秒。二者训练操作与设备不完全相同，不直接比较训练速度。相同 Apple M5 CPU、四线程、batch 16、4500 条样本、三次测量中位数：基线 0.061832 秒，DistilBERT 19.523625 秒（含预处理与预测，不含磁盘加载）。这是批量吞吐量，不是单次聊天延迟。
+Adaptive Routing bypasses DistilBERT for 2,173 of 5,500 requests and reduces measured batch CPU time by 35.55% relative to DistilBERT alone, with a 0.13 percentage-point decrease in closed-set accuracy and a 0.60-point decrease in OOS recall. Timing uses four CPU threads, batches of 16, warmup and the median of three runs; it excludes remote generation. The result does not imply an equivalent improvement in interactive chat latency.
 
-![CPU 批量推理](docs/figures/04_cpu_inference_comparison.png)
+The second stage corrected and accepted 139 baseline ID errors, but 20 incorrect high-confidence ID predictions bypassed it. OOS false accepts increased from 97 to 103.
 
-![局部混淆矩阵](docs/figures/distilbert_confusion_matrix_local.png)
+[Evaluation notebook](source_code/04_evaluation.ipynb) · [Adaptive routing report](source_code/adaptive_routing/ADAPTIVE_ROUTING_RESULTS.md)
 
-易混淆的意图包括 todo_list / todo_list_update、calendar / calendar_update 等。排除两条与训练集重复的测试文本后，DistilBERT 准确率从 95.2444% 变为 95.2646%，约 +0.0201 个百分点；官方结果仍为主结果。
+### 2. Uncertainty estimation
 
-<a id="oos"></a>
-## 5. Out-of-Scope Detection｜未知意图检测
+Six detectors were evaluated on the same frozen DistilBERT model: MSP, margin, entropy, energy, semantic similarity and a hybrid score. Thresholds maximize balanced accuracy on the validation split. The original MSP operating point is retained as a reference.
 
-150 分类器总会选一个已知类别。取最大预测概率作为置信度：DistilBERT 使用 softmax，基线使用 predict_proba。置信度低于模型专属阈值则拒绝，等于阈值则接受。OOS 是后处理，不是第 151 类。
+| Detector | AUROC | OOS recall | OOS F1 | ID acceptance | Balanced accuracy |
+|---|---:|---:|---:|---:|---:|
+| Original MSP | 95.54% | 90.30% | 75.03% | 88.80% | 89.55% |
+| MSP (reselected) | 95.54% | 90.30% | 75.06% | 88.82% | 89.56% |
+| Margin | 94.34% | 88.30% | 75.24% | 89.69% | 88.99% |
+| Entropy | 96.44% | 88.40% | 79.50% | 92.44% | 90.42% |
+| Energy | **96.88%** | 88.90% | 81.04% | 93.22% | **91.06%** |
+| Semantic | 96.53% | 85.50% | **81.82%** | 94.78% | 90.14% |
+| Hybrid | 96.40% | 83.70% | 80.95% | 94.87% | 89.28% |
 
-仅用 3000 条 ID 验证数据与 100 条 OOS 验证数据，在 0–1 间以 0.001 步长搜索，最大化 binary balanced accuracy = (ID acceptance + OOS recall)/2；并列取最小阈值。固定阈值后测试，不用测试集调参。
+![OOS detector comparison](source_code/uncertainty_analysis/figures/01_oos_methods.png)
 
-| Model | Threshold | OOS Precision | OOS Recall | OOS F1 | AUROC | ID False Rejection |
-|---|---:|---:|---:|---:|---:|---:|
-| Baseline | 0.269 | 57.43% | 85.40% | 68.68% | 0.9206 | 14.07% |
-| DistilBERT | 0.844 | 64.18% | 90.30% | 75.03% | 0.9554 | 11.20% |
+Energy was selected on validation balanced accuracy. Compared with the original MSP, it improved test balanced accuracy by 1.51 percentage points (paired bootstrap 95% interval: +0.71 to +2.27) and OOS F1 by 6.01 points, but decreased OOS recall by 1.40 points. It remains an offline candidate: the deployed router retains MSP to preserve its original operating policy.
 
-![阈值分析](docs/figures/distilbert_threshold_analysis.png)
+The analysis includes 300 stratified validation bootstrap replicates and 1,000 paired stratified test replicates. Test intervals condition on frozen validation selections and do not quantify distribution shift or training uncertainty. The same test benchmark was reused across studies.
 
-DistilBERT 正确拒绝 903/1000 条 OOS，仍错误接受 97 条；拒绝 504/4500 条已知请求。被接受的已知请求准确率为 98.72%，仅适用于接受子集，并非全流量准确率。阈值不能保证正确性，置信度未校准。
+[Uncertainty analysis report](source_code/uncertainty_analysis/UNCERTAINTY_RESULTS.md) · [Notebook](source_code/uncertainty_analysis/06_uncertainty_analysis.ipynb)
 
-<a id="architecture"></a>
-## 6. System Architecture｜系统架构
+### 3. V2 single-request comparison and LLM study status
 
-![实际系统架构图](docs/System_Architecture.png)
+A separate seed-42 subset contains 450 ID examples (three per class) and 100 OOS examples. Its macro-F1 includes all 150 known labels and OOS after rejection, unlike the full-test ID macro-F1 above.
 
-浏览器 → Streamlit → HTTP `/chat` → FastAPI → 缓存 ModelStore → 模型概率 → 固定阈值 → 英文回复模板。两模型启动时加载一次，CPU 四线程推理。聊天记录只在 UI session 中保存，模型每次独立处理文本。
+| Local mode | Closed-set ID accuracy | Correct ID acceptance | Macro-F1 (151 labels) | OOS recall | Median classification |
+|---|---:|---:|---:|---:|---:|
+| Traditional ML | 88.89% | 82.22% | 85.89% | 89% | 0.313 ms |
+| DistilBERT | 95.11% | 87.33% | 90.50% | 91% | 9.471 ms |
+| Adaptive | 94.67% | 87.56% | 90.30% | 91% | 9.396 ms |
 
-| Endpoint | Function |
-|---|---|
-| GET /health | 服务与模型状态 |
-| GET /models | 模型可用性和阈值 |
-| POST /predict | 意图推理 |
-| POST /chat | 同样的无状态推理及回复 |
+The local benchmark is complete. Earlier Spark API smoke attempts failed; the later V2 application successfully used a different provider/model for individual live tests. A full paid Pure LLM classification benchmark, paired end-to-end benchmark and human response evaluation have **not** been completed. No aggregate LLM accuracy, cost advantage or response-quality score is claimed.
 
-<a id="structure"></a>
-## 7. Project Structure｜项目结构
+The original comparison protocol and the new service dispatcher are evaluated separately: avoiding generation through a tool or service card is a dispatch-policy effect, not solely a classifier improvement.
 
-以下为本仓库主要路径；四个 Notebook、前后端、数据与实验结果均已包含，训练后的模型权重除外。
+[Benchmark protocol and results](source_code/llm_benchmark/LLM_BENCHMARK_RESULTS.md) · [Recorded local metrics](source_code/llm_benchmark/runs/evaluation_results.json)
 
-```text
-IntentBot/
-├── README.md
-├── .gitignore
-├── download_models.py
-├── docs/                      # 架构图、实验图、真实截图
-├── STAGE1_RESULTS.md ... STAGE4_RESULTS.md
-├── source_code/
-│   ├── 01_data_preprocessing.ipynb
-│   ├── 02_baseline.ipynb
-│   ├── 03_distilbert.ipynb
-│   ├── 04_evaluation.ipynb
-│   ├── train_baseline.py
-│   ├── train_distilbert.py
-│   ├── stage2_common.py
-│   ├── benchmark_stage2.py
-│   ├── data/                  # 官方数据与处理产物
-│   ├── statistics/
-│   ├── figures/
-│   ├── stage2_results/
-│   └── stage3_results/oos_thresholds.json
-├── application/
-│   ├── app.py                 # Streamlit 前端
-│   ├── main.py                # FastAPI 后端
-│   ├── inference.py           # 模型加载、推理与拒绝
-│   ├── client.py              # HTTP 客户端
-│   ├── responses.json         # 回复模板
-│   ├── requirements.txt
-│   └── test_application.py
-└── local_models/              # 本地模型，不提交 Git
-```
+## Quick Start
 
-<a id="installation"></a>
-## 8. Installation｜环境安装
+The recorded environment is macOS arm64 / Apple M5 / Python 3.14.6. Dependencies are preserved in the project requirements files; matching scikit-learn and joblib versions is particularly important for loading the saved baseline. Other platforms have not been independently verified.
 
-本仓库保留原实验环境依赖及锁定版本。若目标平台无法安装这些版本，请先记录原因，不要随意替换 scikit-learn 版本或重训模型来解决序列化问题。
-
-原项目实际测试环境：macOS arm64 / Apple M5 / Python 3.14.6；PyTorch 2.15.0、Transformers 5.27.1、scikit-learn 1.10.0、joblib 1.6.0（来自项目保存的环境记录）。优先使用原项目 requirements 文件；尤其基线序列化版本必须匹配。Windows 尚未实机验证。CPU 为默认部署方式，训练脚本支持 CUDA/MPS/CPU 选择。
-
-在 GitHub 仓库创建后，把下列 URL 替换为真实地址：
+### 1. Install dependencies
 
 ```bash
-git clone https://github.com/canaus-lumi/IntentBot-CUHK.git IntentBot
+git clone https://github.com/canaus-lumi/IntentBot.git
 cd IntentBot
-```
-
-macOS:
-
-```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r application/requirements.txt
 ```
 
-Windows PowerShell（无需激活虚拟环境）：
+The V2 application is on the default branch.
 
-```powershell
-py -3.14 -m venv .venv
-.venv\Scripts\python.exe -m pip install -r application/requirements.txt
-```
+### 2. Download trained models
 
-<a id="download"></a>
-## 9. Model Download｜模型下载
-
-已上传 [两个正式模型](https://huggingface.co/canaus821/IntentBot/tree/476a07cb076398331b1dbdfa1706cc2560f5b325)。需要具备该私有仓库的读取权限。请在虚拟环境中执行以下命令。
+The two model bundles are hosted in the [pinned Hugging Face snapshot](https://huggingface.co/canaus821/IntentBot/tree/476a07cb076398331b1dbdfa1706cc2560f5b325). The snapshot is public.
 
 ```bash
 python -m pip install huggingface_hub
-hf auth login
 python download_models.py
 ```
 
-脚本下载至临时目录，检查必需文件后复制到 `local_models/`；拒绝覆盖已有目录。没有仓库访问权限时，队友也可以从项目所有者安全获取模型文件，手动恢复如下结构：
+The downloader restores `local_models/baseline/` and `local_models/distilbert/` and refuses to overwrite existing directories. Load only trusted joblib files. The application also requires the retained data, evaluation artifacts and threshold configuration under `source_code/`.
+
+### 3. Configure the optional LLM provider
+
+```bash
+cp .env.example .env
+```
+
+Edit `.env` on the backend machine using your own provider credentials:
+
+```dotenv
+LLM_API_KEY=
+LLM_BASE_URL=
+LLM_MODEL=
+```
+
+Use the provider's supported Chat Completions endpoint and model identifier. The included example originally targets Spark; the latest successful smoke demo used `qwen3.5-flash` with separate provider configuration. Never commit the working `.env` or credentials.
+
+Without a working LLM connection, local tools, service cards and rejection remain available in local modes, and generation failures can fall back to templates. Pure LLM requires valid provider access.
+
+### 4. Run the application
+
+Open two terminals in the repository root, with the virtual environment activated in each.
+
+**Terminal 1 — FastAPI**
+
+```bash
+python -m uvicorn application.main:app --host 127.0.0.1 --port 8014
+```
+
+**Terminal 2 — Streamlit**
+
+```bash
+INTENTBOT_API_URL=http://127.0.0.1:8014 python -m streamlit run application/app.py --server.address 127.0.0.1 --server.port 8514 --theme.base light --theme.primaryColor '#D95787'
+```
+
+Open [http://127.0.0.1:8514](http://127.0.0.1:8514). API documentation is available at [http://127.0.0.1:8014/docs](http://127.0.0.1:8014/docs).
+
+If the API cannot load the classifiers, check the model directories, dependency versions and threshold files. Keep both processes running. This is a local teaching application without production authentication; do not expose it directly to the public internet.
+
+### 5. Run regression tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The supplied V2 regression log records **12 passing tests**, including OOS short-circuiting, adaptive routing, illegal LLM labels, API failure fallback, registry coverage, tool input validation and shopping-list isolation. The tests require the local model artifacts.
+
+## Repository Structure
 
 ```text
-local_models/
-  baseline/
-    classifier.joblib
-    tfidf.joblib
-    label2id.json
-    id2label.json
-  distilbert/
-    model.safetensors
-    config.json
-    tokenizer.json
-    tokenizer_config.json
-    label2id.json
-    id2label.json
+IntentBot/
+├── README.md
+├── download_models.py
+├── .env.example
+├── STAGE1_RESULTS.md ... STAGE4_RESULTS.md
+├── application/
+│   ├── app.py                  # Streamlit entry point
+│   ├── main.py                 # FastAPI entry point
+│   ├── inference.py            # Saved classifier inference
+│   ├── routing.py              # Adaptive routing
+│   ├── service_dispatch.py     # Tool and service dispatch
+│   ├── intent_registry.json    # 150-label service registry
+│   ├── llm_client.py            # Remote generation
+│   ├── chat_ui.py               # Chat interface
+│   └── requirements.txt
+├── source_code/
+│   ├── 01_data_preprocessing.ipynb
+│   ├── 02_baseline.ipynb
+│   ├── 03_distilbert.ipynb
+│   ├── 04_evaluation.ipynb
+│   ├── adaptive_routing/
+│   ├── uncertainty_analysis/
+│   ├── llm_benchmark/
+│   ├── data/
+│   ├── statistics/
+│   └── figures/
+├── docs/
+│   ├── SERVICE_ROUTING.md
+│   └── screenshots/
+└── tests/
+    ├── test_oos_gate.py
+    └── test_service_dispatch.py
 ```
 
-只加载可信 joblib 文件（反序列化可执行代码）。确认数据及模型许可、课程公开规则后再公开模型。应用还依赖 `source_code/stage3_results/oos_thresholds.json` 与仓库内已有的 explorer 数据、统计和图表。
+Model weights are downloaded separately into `local_models/`. Experiment directories retain prediction records, evaluation metrics and figures. Earlier stage reports describe historical versions of the application; this README describes V2.
 
-<a id="quickstart"></a>
-## 10. Quick Start｜快速启动
+## Limitations
 
-在完整项目根目录、两个终端中分别运行。macOS 使用已激活环境的 `python`；Windows 可将其换为 `.venv\Scripts\python.exe`。
+- The classifiers are trained for English single-label intent recognition, not general conversational understanding, multi-intent planning or verified multi-turn classification. Session history supports reply generation but has not been evaluated as a multi-turn intent benchmark.
+- Confidence scores can be wrong even when high. The OOS validation set contains only 100 examples; no independent external OOS test has been conducted. The training run uses a single seed.
+- The offline test split is reused across incremental studies. Bootstrap intervals are conditional, and the semantic and energy methods remain exploratory rather than deployed replacements.
+- Only three local tools are implemented. Arithmetic, time-zone aliases and single-item shopping operations have limited scope; 107 external service classes are not connected.
+- Provider latency and token usage depend on prompts, history, model and network conditions. Full LLM comparisons and human evaluation remain pending.
+- The original tokenizer was obtained from a mirror when the official endpoint failed; provenance and hashes are recorded, but the mirror response was not independently matched against the original endpoint.
 
-```bash
-python -m uvicorn application.main:app --host 127.0.0.1 --port 8000
-```
+## References
 
-```bash
-python -m streamlit run application/app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false --theme.base light --theme.primaryColor '#15345c'
-```
+- Larson et al. (2019). [An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction](https://aclanthology.org/D19-1131/). EMNLP-IJCNLP.
+- Devlin et al. (2019). [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://aclanthology.org/N19-1423/). NAACL.
+- Sanh et al. (2019). [DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter](https://arxiv.org/abs/1910.01108).
+- Zaera et al. (2025). [Efficient Out-of-Scope Detection in Dialogue Systems via Uncertainty-Driven LLM Routing](https://aclanthology.org/2025.acl-industry.25/). Routing inspiration; not a reproduction.
+- Arora, Jain and Merugu (2024). [Intent Detection in the Age of LLMs](https://aclanthology.org/2024.emnlp-industry.114/). Semantic-scoring inspiration.
 
-- UI: http://127.0.0.1:8501
-- API docs: http://127.0.0.1:8000/docs
-- Health: http://127.0.0.1:8000/health
+[CLINC150 dataset and license](https://github.com/clinc/oos-eval/blob/master/LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Hosted model artifacts](https://huggingface.co/canaus821/IntentBot)
 
-通过 Swagger `/chat` 测试 `{"text":"Hello, how are you?","model":"distilbert"}`。若 503，检查模型目录与阈值文件；若前端连接失败，确认后端已启动及端口设置。若 baseline 加载失败，检查 scikit-learn 版本。只绑定本机；没有认证，不建议直接公开端口。
+## Acknowledgements
 
-<a id="screenshots"></a>
-## 11. Screenshots｜软件展示
+This project was developed for CUHK IERG4320/IEMS5726A — Data Science in Practice. ChatGPT assisted with project planning, methodological discussion, explanation and documentation; Codex assisted with implementation, debugging and experiment execution. Reported measurements come from saved project records. The final course submission should include the group's verified AI usage declaration.
 
-### Dataset Explorer
-
-![数据浏览页面](docs/screenshots/02_Dataset_Explorer.jpg)
-
-### Model Evaluation
-
-![模型评估页面](docs/screenshots/03_Model_Evaluation.jpg)
-
-<a id="developer"></a>
-## 12. Developer Guide｜团队开发与交接
-
-建议阅读顺序：四个 STAGE 总结 → 预处理 Notebook → `train_baseline.py` 和 `train_distilbert.py` → `04_evaluation.ipynb` → `application/inference.py` → `main.py` → `client.py` → `app.py` / `responses.json`。
-
-- 修改界面：`application/app.py`；修改固定英文回复：`application/responses.json`，保持真实意图标签与明确的未实现提示。
-- 模型切换：使用网页选择器；不要把两个模型阈值互换或在测试集重调。
-- 启动前后端后执行 `python application/test_application.py`。原项目记录 25 项接口与 6 项 UI 测试通过；本次仓库整理没有重新运行模型或应用。
-- 如需重训，另建实验副本，先看各阶段 requirements 与 `source_code/COLAB_STAGE2.md`；原训练脚本拒绝覆盖已有完成结果。不要覆盖原始模型与指标。
-- 分工建议：一人负责数据与实验解释，一人负责独立部署、界面及异常测试；共同检查报告与演示，记录真实贡献。
-
-协作示例（在完整项目完成安全检查并有仓库权限后）：
-
-```bash
-git switch -c feature/response-templates
-# 修改并检查指定文件
-git add application/responses.json
-git diff --cached
-git commit -m "Improve response templates"
-git push -u origin feature/response-templates
-```
-
-在 GitHub 创建 Pull Request 供队友 review；避免强制推送。课程评分前建议 Private 仓库。公开前审查隐私与许可，不提交带学号的报告、VeriGuide、权重、密钥及未经授权的数据。
-
-<a id="limitations"></a>
-## 13. Limitations & Future Work｜局限性与后续计划
-
-- 单数据集、单随机种子、仅三轮训练；没有置信区间或重复试验。
-- OOS 验证仅 100 条，阈值可能无法迁移到不同领域或语言；高置信度错误与标签冲突仍存在。
-- 英文单轮分类，长输入可能被截断至 64 tokens；没有多轮理解、数据库或真实外部操作。
-- DistilBERT CPU 批量推理成本较高；系统是本地演示，不是生产服务。
-- RAG、Tool Calling、多轮对话、Agent 编排与概率校准是未来可选方向，当前未实现。
-
-<a id="references"></a>
-## 14. References｜参考资料
-
-- Larson et al., *An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction*, 2019. https://aclanthology.org/D19-1131/ · [Dataset](https://github.com/clinc/oos-eval)
-- Devlin et al., *BERT*, 2019. https://arxiv.org/abs/1810.04805
-- Sanh et al., *DistilBERT*, 2019. https://arxiv.org/abs/1910.01108
-- [PyTorch](https://pytorch.org/) · [Transformers](https://huggingface.co/docs/transformers/) · [scikit-learn](https://scikit-learn.org/) · [FastAPI](https://fastapi.tiangolo.com/) · [Streamlit](https://docs.streamlit.io/)
-
-## 15. AI Usage Acknowledgement｜AI 使用声明
-
-ChatGPT 用于选题、实验设计建议、解释与文档整理；Codex 用于辅助项目代码开发、调试与实验流程执行。指标来源为项目保存的实际训练与测试记录，而非生成式示例。组员应在课程提交前根据真实使用范围核对并补充声明。
-
-第三方资料许可与归属见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本项目代码的对外授权由组员另行决定；尚未选定项目许可证。
+Third-party assets retain their respective licenses. The project has not selected a separate code license.

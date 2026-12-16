@@ -47,3 +47,5 @@ credentials.json
 /Report_Materials/
 
 /local_models
+
+.intentbot-shopping.sqlite3*
