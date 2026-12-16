@@ -12,7 +12,15 @@ CUHK · IERG4320 / IEMS5726A · Data Science in Practice
 
 </div>
 
-[Download source ZIP](https://github.com/canaus-lumi/IntentBot/archive/refs/heads/main.zip) · [Demo walkthrough](application/README.md) · [Docker deployment](#docker-and-hugging-face-spaces) · [Trained models](https://huggingface.co/canaus821/IntentBot)
+**[Open the live browser demo](https://pennyqin-intentbot.static.hf.space/)** · [Hugging Face Space](https://huggingface.co/spaces/PennyQIN/IntentBot) · [Download source ZIP](https://github.com/canaus-lumi/IntentBot/archive/refs/heads/main.zip) · [Demo walkthrough](application/README.md) · [Docker deployment](#docker-and-hugging-face-spaces) · [Trained models](https://huggingface.co/canaus821/IntentBot)
+
+## Online demo
+
+Open the [public demo](https://pennyqin-intentbot.static.hf.space/) in a modern browser. No installation, login or API key is needed. In Adaptive Routing, try **What is 7 x 7?** for a direct prediction, **Book a flight to Tokyo.** for the second stage and **Explain quantum entanglement.** for rejection. No external booking is performed.
+
+The static Space downloads trained model assets on demand (about 20 MB for TF-IDF + LR and 68 MB for DistilBERT). Inference runs in a browser worker. Messages stay in the tab. A new chat resets the shopping list. The browser edition includes the five prompt groups, local tools, service notices, templates and prediction inspector. For provider access, Model Arena, Intent Explorer and the evaluation dashboard, use the full app below.
+
+The browser export uses float32 LR coefficients, row-wise INT8 DistilBERT matrices, approximate GELU and a simplified English WordPiece tokenizer. Across 17 quick prompts × three modes, the browser engine and Python API agreed on all 51 top labels, accept/reject decisions and route lengths. The largest top-confidence difference was 1.38 percentage points. This is a small compatibility check. All benchmark tables below refer to the original Python implementation.
 
 ## Try IntentBot on Windows
 
@@ -252,7 +260,13 @@ The launcher checks the [pinned model snapshot](https://huggingface.co/canaus821
 
 **LLM settings → Provider → Model ID → API key → Test & connect** makes one short, potentially billable request. Supported presets include DeepSeek, OpenAI and Qwen (Beijing or Singapore workspace). Use a limited key on a trusted host only. The server handles credentials in session memory. A connected provider may receive the current request and recent accepted conversation turns. **Disconnect and clear key** removes the session override. For a private backend and other compatible providers, see [configuration and troubleshooting](application/README.md#llm-settings). Never paste credentials into chat or commit a working .env file.
 
+### Rebuilding the public static Space
+
+From the installed Python environment, run `python web/export.py /path/to/empty-output` with a separate empty destination outside the checkout. This fetches the verified source models if missing and writes the browser code, metadata and derived weights. Upload just that directory to a **static** Space with the supplied card. Never commit the generated weights or include them in the course ZIP. The [browser source](web/) is separate from the full application.
+
 ### Docker and Hugging Face Spaces
+
+The current public demo uses the static export above. The optional Docker deployment below runs the full Python application and requires a hosting plan that supports Docker. The account used for the public demo was prompted to upgrade to PRO for Docker CPU hosting.
 
 The Docker image installs CPU PyTorch, downloads and verifies the published model bundles at build time, and launches one private FastAPI process plus Streamlit on port 7860. Runtime startup loads the classifiers from disk. Only the web UI is exposed. A free Space can sleep and take time to wake. Chat history is session-local. Shopping rows are stored in temporary server SQLite storage and may disappear after a restart. Use fictional examples.
 

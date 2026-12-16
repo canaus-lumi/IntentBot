@@ -63,6 +63,8 @@ if __name__ == "__main__":
     ops = [CommitOperationAdd(path_in_repo="README.md", path_or_fileobj=CARD.encode())]
     ops.extend(CommitOperationAdd(path_in_repo=name, path_or_fileobj=str(path))
                for name, path in deploy_files())
+    if args.update and api.space_info(repo).sdk != "docker":
+        parser.error("The target is not a Docker Space. Use another name to preserve the static demo.")
     if not args.update:
         api.create_repo(repo_id=repo, repo_type="space", space_sdk="docker", private=False)
     api.create_commit(repo_id=repo, repo_type="space", operations=ops,

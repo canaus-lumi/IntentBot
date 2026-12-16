@@ -17,7 +17,7 @@ def build():
     members = []
     for name in paths:
         path = ROOT / name
-        if not (name.startswith(("source_code/", "application/", "tests/", "docs/", "licenses/"))
+        if not (name.startswith(("source_code/", "application/", "tests/", "docs/", "licenses/", "web/"))
                 or name in ROOT_FILES or (name.startswith("STAGE") and name.endswith("_RESULTS.md"))):
             continue
         if (path.suffix.lower() in BLOCK or path.is_symlink() or ROOT not in path.resolve().parents
