@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from application.chat_ui import ASSETS, DOMAIN, arena, brand, inspector, render_chat
 from application.client import status
+from application.llm_settings import settings
 from application.service_dispatch import REGISTRY
 
 PAGES = ("Chat","Model Arena","Intent Explorer","Model Evaluation")
@@ -147,6 +148,17 @@ with columns[0],st.container(key="ib_sidebar"):
     for label in PAGES:
         with st.container(key="nav_"+label.lower().replace(" ","_")+("_selected" if page==label else "")):
             st.button(label,width="stretch",key=f"nav_button_{label}",on_click=go,args=(label,))
+    health = status()
+    connected = bool(st.session_state.get("provider_headers") or health.get("llm_configured"))
+    if st.button("LLM settings", width="stretch", icon=":material/key:"):
+        settings()
+    if not health:
+        st.error("Backend unavailable")
+    elif connected:
+        st.caption("LLM · " + st.session_state.get("provider_label", health["llm_status"]))
+        st.caption("Remote calls may incur charges.")
+    else:
+        st.caption("Local mode · no API key needed")
     st.caption("HISTORY")
     for key,thread in reversed(list(st.session_state.threads.items())):
         title=thread[0]["content"] if thread else "New conversation"
@@ -154,12 +166,12 @@ with columns[0],st.container(key="ib_sidebar"):
             st.session_state.active=key
             go("Chat")
             st.rerun()
-    health_slot=st.empty()
+
 with columns[1]:
     if page=="Chat":
-        render_chat(st.session_state.threads[st.session_state.active])
+        render_chat(st.session_state.threads[st.session_state.active], connected)
     elif page=="Model Arena":
-        arena()
+        arena(connected)
     elif page=="Intent Explorer":
         explorer()
     else:
@@ -169,4 +181,3 @@ if page=="Chat":
     result=next((m["result"] for m in reversed(history) if m.get("result")),None)
     with columns[2],st.container(key="ib_inspector"):
         inspector(result)
-health_slot.caption("API · "+status())

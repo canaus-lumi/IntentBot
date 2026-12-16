@@ -1,0 +1,12 @@
+{
+  "baseline/classifier.joblib": "d426b5dde63eb4581008ad4261bb5a6a9b02a563f7c5e91939234cafbd15a467",
+  "baseline/id2label.json": "a9b9eec11d73d7bd5824cd428dfda341645c9791325820a57fb6c72e52027858",
+  "baseline/label2id.json": "10f43833928262e1a5cd0b4452c6a83ff95663cdc6a1eab44ec661489cb65fc5",
+  "baseline/tfidf.joblib": "ced411f03b17193779b1511fcd5c6120244ce52a5a4475170a74d51c3bb5e7f5",
+  "distilbert/config.json": "d52202c1db02329d6316efba20c0d60622ecabdebcdeef8de68d9484d41bc359",
+  "distilbert/id2label.json": "a9b9eec11d73d7bd5824cd428dfda341645c9791325820a57fb6c72e52027858",
+  "distilbert/label2id.json": "10f43833928262e1a5cd0b4452c6a83ff95663cdc6a1eab44ec661489cb65fc5",
+  "distilbert/model.safetensors": "8d8ea05c3ccefbc077cfad5559786223c9d473410466fc121dd50592018589ad",
+  "distilbert/tokenizer_config.json": "d233171c8dc96803e9c35b7e55ccd1e4093277f1c4f754b362d9dc19dd3b194b",
+  "distilbert/tokenizer.json": "41b9d12a4c559e4098f30173bc0f76d092c43d7b1f873e7027da45a256f30f87"
+}

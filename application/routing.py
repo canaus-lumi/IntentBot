@@ -63,6 +63,8 @@ def respond(store, llm, text, mode, classify_only=False, *, history=(), on_chunk
                 result.update(reply=reply,response_source="llm")
             elif not error:
                 error = "LLM returned an empty reply."
+            if result["response_source"] == "template":
+                result["response_type"] = "template"
             result["generation_ms"] = stats["llm_ms"]
     if mode == "pure_llm" and accepted and dispatch_services and not classify_only:
         result.update(dispatch(intent,text,session_id))

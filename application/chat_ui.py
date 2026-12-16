@@ -20,8 +20,19 @@ DOMAIN = {
 MODELS = {"distilbert": "Deep Learning", "adaptive": "Adaptive Routing", "pure_llm": "Pure LLM"}
 MODEL_NAMES = {**MODELS, "baseline": "Traditional ML"}
 MARKDOWN = MarkdownIt("commonmark").disable(["html_block", "html_inline", "image"])
-EXAMPLES = ("Add milk to my shopping list.", "What is the weather in London?",
-            "Remind me about my meeting at 3 pm.", "Explain quantum entanglement.")
+EXAMPLES = {
+    "Local tools": ("Check arithmetic and live time zones.", (
+        "What is 7 x 7?", "What is 24 divided by 3?", "What time is it in London?", "What time is it in Tokyo?")),
+    "Shopping list": ("Try these in order in one chat, then read the list again.", (
+        "Add milk to my shopping list.", "Add eggs to my shopping list.",
+        "What is on my shopping list?", "Remove milk from my shopping list.")),
+    "Service cards": ("See the required integration. No real booking or lookup occurs.", (
+        "Book a flight to Tokyo.", "What is the weather in London?")),
+    "Language": ("Connect an LLM for generated answers. Offline replies use templates.", (
+        "Tell me a joke.", "Hello, how are you?", "Translate good morning into French.", "How do I make pancakes?")),
+    "Rejection": ("Inspect a refusal. The meeting example shows that a valid request can also be rejected.", (
+        "Explain quantum entanglement.", "Write a Python compiler.", "Remind me about my meeting at 3 pm.")),
+}
 
 
 def icon(name, css_class):
@@ -82,7 +93,7 @@ def markup(message):
         if confidence is not None:
             content += f'<span>Confidence {confidence:.2%}</span>'
         if result.get("api_error"):
-            content += '<span>LLM unavailable</span>'
+            content += '<span>Template fallback</span>' if result.get("response_source") == "template" else '<span>LLM unavailable</span>'
         content += f'<span>{model}</span></div><details class="ib-details {theme}"><summary>Prediction Details</summary>'
         content += f'<p><strong>{escape(result["status"])}</strong></p>'
         if rejected and label:
@@ -131,16 +142,24 @@ def accepted_history(history):
     return prior[-8:]
 
 
-def render_chat(history):
+def send_example(text):
+    st.session_state.ib_pending = text
+    st.session_state.prompt_menu = False
+
+
+def render_chat(history, connected):
     with st.container(key="ib_chat", gap=None):
         st.html('<div class="ib-section"><h2>Chat</h2><span>Intent recognition and conversation</span></div>')
         with st.container(key="ib_toolbar", horizontal=True, vertical_alignment="center"):
-            model = st.selectbox("Model", list(MODELS), format_func=MODELS.__getitem__,
+            model = st.selectbox("Model", list(MODELS) if connected else ["distilbert", "adaptive"], format_func=MODELS.__getitem__,
                                  key="ib_model", width=215, label_visibility="collapsed")
-            with st.popover("Quick prompts"):
-                for i, example in enumerate(EXAMPLES):
-                    if st.button(example, key=f"ib_example_{i}"):
-                        st.session_state.ib_pending = example
+            with st.popover("Quick prompts", key="prompt_menu", on_change="rerun"):
+                group = st.selectbox("Try a feature", list(EXAMPLES))
+                hint, prompts = EXAMPLES[group]
+                st.caption(hint)
+                for example in prompts:
+                    st.button(example, key="ib_example_" + example, width="stretch",
+                              on_click=send_example, args=(example,))
         transcript = st.container(key="ib_transcript", height=505, border=False, gap=None, autoscroll=True)
         with st.container(key="ib_composer"):
             typed = st.chat_input("Type a message...", max_chars=2000, key="ib_message")
@@ -164,7 +183,7 @@ def render_chat(history):
                     live.html(markup({"role":"assistant","content":"".join(chunks)}))
                 with st.spinner("Preparing reply…"):
                     result,error = chat(api_url(),text,model,prior,on_chunk if model!="pure_llm" else None,
-                                        session_id=st.session_state.active)
+                                        session_id=st.session_state.active, provider_headers=st.session_state.get("provider_headers"))
                 live.empty()
                 reply = {"role":"assistant","content":error or result["reply"],"result":result}
                 history.append(reply)
@@ -218,9 +237,13 @@ def timing(result,key):
     return "N/A" if n is None else f"{n:.1f} ms"
 
 
-def arena():
+def arena(connected):
+    modes = list(MODELS) if connected else ["baseline", "distilbert", "adaptive"]
+    config = st.session_state.get("provider_headers")
     from concurrent.futures import ThreadPoolExecutor
     st.title("Model Arena")
+    st.caption("Includes Pure LLM. Comparing can send up to three paid requests." if connected else
+               "Comparing three local classifiers. Connect a provider in LLM settings to include Pure LLM.")
     known = st.session_state.pop("arena_sample",None)
     if known:
         st.session_state.arena_text, st.session_state.arena_truth = known
@@ -230,7 +253,7 @@ def arena():
     if submit and text.strip():
         truth = st.session_state.get("arena_truth")
         with st.spinner("Comparing the three models…"), ThreadPoolExecutor(3) as pool:
-            futures = [pool.submit(chat,api_url(),text.strip(),mode,session_id=uuid4().hex) for mode in MODELS]
+            futures = [pool.submit(chat,api_url(),text.strip(),mode,session_id=uuid4().hex,provider_headers=config) for mode in modes]
             st.session_state.ib_comparison=[f.result() for f in futures]
         st.session_state.arena_run=st.session_state.get("arena_run",0)+1
         st.session_state.arena_compared=(text.strip(),truth[1] if truth and truth[0]==text.strip() else None)
@@ -244,9 +267,9 @@ def arena():
     if len(labels)>1:
         st.info("The models disagree on the predicted intent.")
     vote_key=f"vote_{st.session_state.arena_run}"
-    for column,mode,(result,error) in zip(st.columns(3),MODELS,comparison):
+    for column,mode,(result,error) in zip(st.columns(3),modes,comparison):
         with column, st.container(border=True):
-            st.subheader(MODELS[mode])
+            st.subheader(MODEL_NAMES[mode])
             st.html(markup({"role":"assistant","content":error or result["reply"],"result":result}))
             if result:
                 st.caption(f'{result["status"]} · {timing(result,"end_to_end_ms")} · '

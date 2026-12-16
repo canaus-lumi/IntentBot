@@ -1,16 +1,42 @@
-"""Package source/data/results without weights; preserve previous stage ZIP."""
+"""Build the source submission from the Git index, excluding private and generated files."""
 from pathlib import Path
-from zipfile import ZipFile,ZIP_DEFLATED
-ROOT=Path(__file__).resolve().parents[1]
-target=ROOT/'IntentBot_stage4_source.zip'
-with ZipFile(target,'w',ZIP_DEFLATED) as z:
-    for folder in ['source_code','application']:
-        for p in (ROOT/folder).rglob('*'):
-            if not p.is_file() or any(x in p.parts for x in ['__pycache__','.ipynb_checkpoints']):continue
-            if p.suffix in ['.safetensors','.pt','.pth','.bin','.joblib','.log']:continue
-            z.write(p,p.relative_to(ROOT))
-    for p in list(ROOT.glob('STAGE*_RESULTS.md'))+[ROOT/'README.md']:
-        z.write(p,p.name)
-with ZipFile(target) as z:
-    assert not any(n.startswith('local_models/') or n.endswith(('.safetensors','.pt','.pth','.bin','.joblib')) for n in z.namelist())
-print(target.name, 'verified: no model weights')
+import subprocess
+from zipfile import ZipFile, ZIP_DEFLATED
+
+ROOT = Path(__file__).resolve().parents[1]
+ROOT_FILES = {"README.md", "THIRD_PARTY_NOTICES.md", "download_models.py", ".env.example",
+              "Dockerfile", ".dockerignore", "Start_IntentBot.bat", "launch_intentbot.py",
+              "publish_space.py", ".gitignore"}
+BLOCK = {".joblib", ".safetensors", ".pt", ".pth", ".bin", ".pkl", ".onnx", ".ckpt",
+         ".mp4", ".m4a", ".key", ".pem", ".log", ".zip", ".sqlite3", ".pyc"}
+
+
+def build():
+    target = ROOT / "IntentBot-Submission.zip"
+    paths = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().strip("\0").split("\0")
+    members = []
+    for name in paths:
+        path = ROOT / name
+        if not (name.startswith(("source_code/", "application/", "tests/", "docs/", "licenses/"))
+                or name in ROOT_FILES or (name.startswith("STAGE") and name.endswith("_RESULTS.md"))):
+            continue
+        if (path.suffix.lower() in BLOCK or path.is_symlink() or ROOT not in path.resolve().parents
+                or (path.name.startswith(".env") and name != ".env.example")
+                or path.name in {"credentials.json", "secrets.toml"}):
+            raise ValueError(f"Check unexpected tracked file: {name}")
+        members.append(name)
+    required = ROOT_FILES | {"application/main.py", "application/app.py", "application/README.md",
+                              "application/model_sha256.json", "source_code/stage3_results/oos_thresholds.json"}
+    if required.difference(members):
+        raise RuntimeError(f"Missing tracked files: {required.difference(members)}")
+    with ZipFile(target, "w", ZIP_DEFLATED) as z:
+        for name in members:
+            z.write(ROOT / name, name)
+    with ZipFile(target) as z:
+        if z.testzip():
+            raise RuntimeError("Archive integrity check failed")
+    print(target, len(members), "files")
+
+
+if __name__ == "__main__":
+    build()

@@ -1,5 +1,6 @@
 """Deterministic service dispatch for accepted CLINC150 intents."""
 import ast
+from contextlib import closing
 from datetime import datetime
 import json
 import math
@@ -101,7 +102,7 @@ def shopping(intent,text,session_id):
         action="add" if verb.lower() in {"add","put"} else "remove"
         if (preposition.lower() in {"to","on"}) != (action=="add") or not re.fullmatch(r"[\w][\w '\-]{0,79}",item) or re.search(r"\b(and|or|then|all|everything|instead|except|remove|delete|add)\b",item,re.I):
             raise ValueError("Name one specific item and specify whether to add or remove it.")
-    with sqlite3.connect(DB,timeout=3) as connection:
+    with closing(sqlite3.connect(DB, timeout=3)) as connection, connection:
         connection.execute("CREATE TABLE IF NOT EXISTS shopping (session TEXT, item_key TEXT, item TEXT, PRIMARY KEY(session, item_key))")
         if action=="add":
             changed=connection.execute("INSERT OR IGNORE INTO shopping VALUES (?, ?, ?)",(session_id,item.casefold(),item)).rowcount

@@ -4,14 +4,14 @@ import os
 import requests
 
 
-def chat(base_url, text, model, history=(), on_chunk=None, session_id=None):
+def chat(base_url, text, model, history=(), on_chunk=None, session_id=None, provider_headers=None):
     payload = {"text":text, "model":model, "history":list(history)}
     if session_id:
         payload["session_id"] = session_id
     path = "/chat/stream" if on_chunk else "/chat"
     try:
         with requests.post(base_url.rstrip("/")+path, json=payload, timeout=(3,100),
-                           stream=bool(on_chunk)) as response:
+                           stream=bool(on_chunk), headers=provider_headers, allow_redirects=False) as response:
             if not response.ok:
                 return None, f"IntentBot API returned HTTP {response.status_code}."
             if not on_chunk:
@@ -37,6 +37,16 @@ def api_url():
 
 def status():
     try:
-        return requests.get(api_url()+"/health",timeout=2).json()["llm_status"]
+        return requests.get(api_url()+"/health",timeout=2).json()
     except (requests.RequestException,ValueError,KeyError):
-        return "Backend unavailable"
+        return {}
+
+
+def check_connection(config):
+    try:
+        response = requests.post(api_url()+"/llm/check", headers=config, timeout=(5, 55), allow_redirects=False)
+        if response.status_code == 200:
+            return response.json()["error"]
+    except (requests.RequestException, ValueError, KeyError):
+        pass
+    return "Cannot reach the connection test. Check the backend and retry."

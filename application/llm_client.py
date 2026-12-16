@@ -9,9 +9,9 @@ import requests
 
 
 def load_local_env():
+    if os.getenv("INTENTBOT_HOSTED") == "1":
+        return
     path = Path(__file__).resolve().parents[1] / ".env"
-    if not path.is_file() and (path.parent.parent / "IntentBot_final").resolve() == path.parent:
-        path = path.parent.parent / ".env"
     if path.is_file():
         for line in path.read_text().splitlines():
             key, sep, value = line.partition("=")
@@ -23,12 +23,13 @@ class LLMClient:
     def __init__(self, reserve=None, retries=0):
         load_local_env()
         self.key = os.getenv("LLM_API_KEY")
-        self.model = os.getenv("LLM_MODEL", "spark-x2.6")
-        url = os.getenv("LLM_BASE_URL", "https://maas-api.cn-huabei-1.xf-yun.com/v2").rstrip("/")
+        self.model = os.getenv("LLM_MODEL") or "Unconfigured"
+        url = os.getenv("LLM_BASE_URL", "").rstrip("/")
+        if not url or self.model == "Unconfigured" or urlsplit(url).scheme != "https":
+            self.key = None
+            url = "https://unconfigured.invalid"
         self.url = url if url.endswith("/chat/completions") else url + "/chat/completions"
-        if urlsplit(self.url).scheme != "https":
-            raise ValueError("LLM endpoint must use HTTPS")
-        self.last_status = "Configured · awaiting request" if self.key else "Offline · key missing"
+        self.last_status = "Configured · awaiting request" if self.key else "Local only"
         self.reserve = reserve
         self.retries = retries
 
@@ -38,7 +39,7 @@ class LLMClient:
                      total_tokens=None, cached_tokens=None, reasoning_tokens=None,
                      api_cost=None, llm_model=None, llm_ms=None, llm_first_token_ms=None, usage_complete=False)
         value = None
-        error = "LLM is not configured." if not self.key else None
+        error = "Open LLM settings to connect a provider." if not self.key else None
         metered_calls = 0
         for i in range(self.retries+1 if self.key else 0):
             if self.reserve is not None and not self.reserve():
@@ -49,6 +50,11 @@ class LLMClient:
             try:
                 payload = {"model": self.model, "messages": messages, "temperature": 0.1,
                            "max_tokens": limit, "stream": on_chunk is not None}
+                host = urlsplit(self.url).hostname or ""
+                if host == "api.deepseek.com":
+                    payload["thinking"] = {"type": "disabled"}
+                elif host.endswith(".maas.aliyuncs.com") and self.model.lower().startswith("qwen3"):
+                    payload["enable_thinking"] = False
                 if on_chunk is not None:
                     payload["stream_options"] = {"include_usage": True}
                 request_started = perf_counter()
@@ -90,7 +96,7 @@ class LLMClient:
             except requests.RequestException:
                 error = "LLM connection failed or timed out."
                 retry = False
-            except (ValueError, KeyError, IndexError, TypeError):
+            except (ValueError, KeyError, IndexError, TypeError, AttributeError):
                 error = "LLM returned an invalid response."
                 retry = False
             stats["api_failures"] += 1

@@ -12,6 +12,18 @@ CUHK · IERG4320 / IEMS5726A · Data Science in Practice
 
 </div>
 
+[Download source ZIP](https://github.com/canaus-lumi/IntentBot/archive/refs/heads/main.zip) · [Demo walkthrough](application/README.md) · [Docker deployment](#docker-and-hugging-face-spaces) · [Trained models](https://huggingface.co/canaus821/IntentBot)
+
+## Try IntentBot on Windows
+
+1. Download the ZIP from **Code → Download ZIP** and extract it to a short, writable path such as `D:\Demo`. Allow at least 5 GB of free space.
+2. Double-click **Start_IntentBot.bat** in the extracted folder. Keep the window open. The browser opens once both models and the web app are ready.
+3. In **Chat**, choose **Adaptive Routing** and try **What is 7 x 7?** (expected answer **49**). Then try **Add milk to my shopping list.** followed by **What is on my shopping list?**
+
+Windows 10/11 x64 with PowerShell is required for this shortcut. First launch needs internet access to PyPI, GitHub (if Python 3.14 is missing) and [Hugging Face](https://huggingface.co/canaus821/IntentBot/tree/476a07cb076398331b1dbdfa1706cc2560f5b325). Allow several minutes. The launcher checks the installer and model hashes, stores its environment under `.intentbot` and saves weights under `local_models`. No training, Git, administrator access or API key is required. If a download fails, check connectivity and run the launcher again.
+
+**Local mode** means remote generation is optional. Open **LLM settings** in the left column to test and connect a provider. Local classification, rejection, tools and service cards still work. Pure LLM needs separate credentials. Press **Ctrl+C** in the launcher to stop. Double-click the same file to restart. If the browser does not open, use the URL printed in the window. For manual setup see [Quick Start](#quick-start).
+
 ## Overview
 
 IntentBot is an English task-oriented assistant that identifies user intent, rejects uncertain requests and routes accepted requests to an appropriate response or service. Rather than sending every request to a large language model (LLM), it uses locally trained classifiers to determine whether and how a request should be handled.
@@ -24,9 +36,13 @@ The project investigates three related questions: how accurately lightweight cla
 
 The accuracy and timing figures refer to the offline experiments described below, not to end-to-end LLM response performance.
 
-![IntentBot V2 chat interface](docs/screenshots/01-chat.png)
+![Earlier V2 chat interface](docs/screenshots/01-chat.png)
 
 ## Application Demo
+
+**Chat → Quick prompts** has 17 examples in five groups. Pick **Local tools** for calculation or time zones, **Shopping list** for a multi-step task, **Service cards** for unconnected integrations, **Language** for generation or template fallback, and **Rejection** for the limits of the classifier. The inspector shows the route, confidence, latency and actual API calls.
+
+**Model Arena** compares Traditional ML, Deep Learning and Adaptive Routing without a key. After a provider is connected, Pure LLM replaces Traditional ML. Connecting is optional. Follow the [provider and privacy guide](application/README.md#llm-settings) before sending requests. The repository screenshots show the earlier V2 layout; the current release adds session settings and grouped prompts.
 
 The Streamlit interface provides four views: **Chat**, **Model Arena**, **Intent Explorer** and **Model Evaluation**. Chat supports session-local conversation history, Markdown, model switching, prediction inspection and streaming responses in the local classification modes. Arena compares predictions and responses across three modes; correctness is displayed only when a reference label is available.
 
@@ -221,82 +237,65 @@ The original comparison protocol and the new service dispatcher are evaluated se
 
 ## Quick Start
 
-The recorded environment is macOS arm64 / Apple M5 / Python 3.14.6. Dependencies are preserved in the project requirements files; matching scikit-learn and joblib versions is particularly important for loading the saved baseline. Other platforms have not been independently verified.
+Use the [Windows shortcut](#try-intentbot-on-windows) or run the commands below from the extracted root on macOS/Linux. Python 3.14 is the tested series. No training or provider credentials are needed for local evaluation.
 
-### 1. Install dependencies
-
-```bash
-git clone https://github.com/canaus-lumi/IntentBot.git
-cd IntentBot
-python3 -m venv .venv
+~~~sh
+python3.14 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r application/requirements.txt
-```
+python launch_intentbot.py
+~~~
 
-The V2 application is on the default branch.
+The launcher checks the [pinned model snapshot](https://huggingface.co/canaus821/IntentBot/tree/476a07cb076398331b1dbdfa1706cc2560f5b325) against the SHA-256 manifest, fetches missing files and starts both services. FastAPI and Streamlit default to 8000 and 8501 on loopback. Busy ports are replaced automatically. Use the printed URL. Leave the console open.
 
-### 2. Download trained models
+### Optional language generation
 
-The two model bundles are hosted in the [pinned Hugging Face snapshot](https://huggingface.co/canaus821/IntentBot/tree/476a07cb076398331b1dbdfa1706cc2560f5b325). The snapshot is public.
+**LLM settings → Provider → Model ID → API key → Test & connect** makes one short, potentially billable request. Supported presets include DeepSeek, OpenAI and Qwen (Beijing or Singapore workspace). Use a limited key on a trusted host only. The server handles credentials in session memory. A connected provider may receive the current request and recent accepted conversation turns. **Disconnect and clear key** removes the session override. For a private backend and other compatible providers, see [configuration and troubleshooting](application/README.md#llm-settings). Never paste credentials into chat or commit a working .env file.
 
-```bash
+### Docker and Hugging Face Spaces
+
+The Docker image installs CPU PyTorch, downloads and verifies the published model bundles at build time, and launches one private FastAPI process plus Streamlit on port 7860. Runtime startup loads the classifiers from disk. Only the web UI is exposed. A free Space can sleep and take time to wake. Chat history is session-local. Shopping rows are stored in temporary server SQLite storage and may disappear after a restart. Use fictional examples.
+
+~~~sh
+docker build -t intentbot .
+docker run --rm -p 127.0.0.1:7860:7860 intentbot
+~~~
+
+To deploy a public copy, sign in to a Hugging Face account with Space creation rights. The publisher selects runtime files, writes the Space metadata and references the pinned weights. It excludes credentials and local model files. Review the list in publish_space.py before publishing.
+
+~~~sh
 python -m pip install huggingface_hub
-python download_models.py
-```
+hf auth login
+python publish_space.py --name IntentBot
+~~~
 
-The downloader restores `local_models/baseline/` and `local_models/distilbert/` and refuses to overwrite existing directories. Load only trusted joblib files. The application also requires the retained data, evaluation artifacts and threshold configuration under `source_code/`.
+For a subsequent release under the same account use the same command with --update. Check the Space build log and test Chat after startup. Shared provider credentials are disabled in hosted mode. Do not expose the FastAPI port. See [Docker Spaces](https://huggingface.co/docs/hub/spaces-sdks-docker).
 
-### 3. Configure the optional LLM provider
+### Reproduce the checks
 
-```bash
-cp .env.example .env
-```
+Run these in the installed Python environment. On Windows use .intentbot\env\Scripts\python.exe instead of python. The first command runs a temporary instance. The final command needs a running key-free backend, with INTENTBOT_API_URL set if the port differs from 8000.
 
-Edit `.env` on the backend machine using your own provider credentials:
-
-```dotenv
-LLM_API_KEY=
-LLM_BASE_URL=
-LLM_MODEL=
-```
-
-Use the provider's supported Chat Completions endpoint and model identifier. The included example originally targets Spark; the latest successful smoke demo used `qwen3.5-flash` with separate provider configuration. Never commit the working `.env` or credentials.
-
-Without a working LLM connection, local tools, service cards and rejection remain available in local modes, and generation failures can fall back to templates. Pure LLM requires valid provider access.
-
-### 4. Run the application
-
-Open two terminals in the repository root, with the virtual environment activated in each.
-
-**Terminal 1 — FastAPI**
-
-```bash
-python -m uvicorn application.main:app --host 127.0.0.1 --port 8014
-```
-
-**Terminal 2 — Streamlit**
-
-```bash
-INTENTBOT_API_URL=http://127.0.0.1:8014 python -m streamlit run application/app.py --server.address 127.0.0.1 --server.port 8514 --theme.base light --theme.primaryColor '#D95787'
-```
-
-Open [http://127.0.0.1:8514](http://127.0.0.1:8514). API documentation is available at [http://127.0.0.1:8014/docs](http://127.0.0.1:8014/docs).
-
-If the API cannot load the classifiers, check the model directories, dependency versions and threshold files. Keep both processes running. This is a local teaching application without production authentication; do not expose it directly to the public internet.
-
-### 5. Run regression tests
-
-```bash
+~~~sh
+python launch_intentbot.py --check
 python -m unittest discover -s tests -v
-```
+python application/test_application.py
+~~~
 
-The supplied V2 regression log records **12 passing tests**, including OOS short-circuiting, adaptive routing, illegal LLM labels, API failure fallback, registry coverage, tool input validation and shopping-list isolation. The tests require the local model artifacts.
+The release suite covers the real local classifiers, all 17 prompts, fallback, routing, SQLite isolation and mocked provider calls. A passing mock does not measure an external model's accuracy, availability or fees. Stage reports and archived test outputs refer to earlier runs.
+
+### Course archive
+
+From a clean Git checkout run **python application/package_stage4.py** to produce **IntentBot-Submission.zip**. The archive includes the pipeline in source_code and the deployable app and model link in application, plus launch scripts, documentation and tests. Submit the report and demonstration video separately. No model weights, real keys or local environments belong in the ZIP.
 
 ## Repository Structure
 
 ```text
 IntentBot/
 ├── README.md
+├── Start_IntentBot.bat
+├── launch_intentbot.py
+├── Dockerfile
+├── publish_space.py
 ├── download_models.py
 ├── .env.example
 ├── STAGE1_RESULTS.md ... STAGE4_RESULTS.md
@@ -329,7 +328,7 @@ IntentBot/
     └── test_service_dispatch.py
 ```
 
-Model weights are downloaded separately into `local_models/`. Experiment directories retain prediction records, evaluation metrics and figures. Earlier stage reports describe historical versions of the application; this README describes V2.
+Model weights are downloaded separately into `local_models/`. Experiment directories retain prediction records, evaluation metrics and figures. Earlier stage reports describe historical versions of the application; this guide describes the current release.
 
 ## Limitations
 
