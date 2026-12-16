@@ -30,9 +30,17 @@ EXAMPLES = {
         "Book a flight to Tokyo.", "What is the weather in London?")),
     "Language": ("Connect an LLM for generated answers. Offline replies use templates.", (
         "Tell me a joke.", "Hello, how are you?", "Translate good morning into French.", "How do I make pancakes?")),
-    "Rejection": ("Inspect a refusal. The meeting example shows that a valid request can also be rejected.", (
+    "Rejection": ("Compare local rejection with open-ended Pure LLM replies.", (
         "Explain quantum entanglement.", "Write a Python compiler.", "Remind me about my meeting at 3 pm.")),
 }
+
+
+DOMAIN_PROMPTS = json.loads((ASSETS / "quick_prompts.json").read_text(encoding="utf8"))
+for domain, samples in DOMAIN_PROMPTS.items():
+    EXAMPLES[domain.replace("_", " ").title()] = (
+        "Selected examples for this domain. Inspect the predicted intent after sending.",
+        tuple(samples.values()),
+    )
 
 
 def icon(name, css_class):
@@ -156,10 +164,12 @@ def render_chat(history, connected):
             with st.popover("Quick prompts", key="prompt_menu", on_change="rerun"):
                 group = st.selectbox("Try a feature", list(EXAMPLES))
                 hint, prompts = EXAMPLES[group]
-                st.caption(hint)
+                st.caption("Pure LLM answers freely. Labels are informational and tools stay off." if model == "pure_llm" else hint)
                 for example in prompts:
                     st.button(example, key="ib_example_" + example, width="stretch",
                               on_click=send_example, args=(example,))
+        if model == "pure_llm":
+            st.caption("Open chat · Intent labels are informational. OOS means outside the 150 intents. No tools run.")
         transcript = st.container(key="ib_transcript", height=505, border=False, gap=None, autoscroll=True)
         with st.container(key="ib_composer"):
             typed = st.chat_input("Type a message...", max_chars=2000, key="ib_message")
@@ -183,7 +193,7 @@ def render_chat(history, connected):
                     live.html(markup({"role":"assistant","content":"".join(chunks)}))
                 with st.spinner("Preparing reply…"):
                     result,error = chat(api_url(),text,model,prior,on_chunk if model!="pure_llm" else None,
-                                        session_id=st.session_state.active, provider_headers=st.session_state.get("provider_headers"))
+                                        free_chat=model == "pure_llm", session_id=st.session_state.active, provider_headers=st.session_state.get("provider_headers"))
                 live.empty()
                 reply = {"role":"assistant","content":error or result["reply"],"result":result}
                 history.append(reply)

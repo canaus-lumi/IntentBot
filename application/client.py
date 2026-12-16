@@ -4,8 +4,10 @@ import os
 import requests
 
 
-def chat(base_url, text, model, history=(), on_chunk=None, session_id=None, provider_headers=None):
+def chat(base_url, text, model, history=(), on_chunk=None, session_id=None, provider_headers=None, *, free_chat=False):
     payload = {"text":text, "model":model, "history":list(history)}
+    if free_chat:
+        payload["free_chat"] = True
     if session_id:
         payload["session_id"] = session_id
     path = "/chat/stream" if on_chunk else "/chat"

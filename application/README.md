@@ -34,14 +34,18 @@ Move the mismatched file aside and retry. Do not load untrusted joblib files.
 
 ## LLM settings
 
+In Chat, Pure LLM answers general questions in the user’s language. Labels are informational. No services run. Arena and classification benchmarks retain the 150-intent rejection rule.
+
 Local tools, service cards and rejection work without a key. Language intents get a marked template
 when generation is unavailable. To enable **Pure LLM** and generated answers:
 
 1. Use **LLM settings** in the left column. Choose [DeepSeek](https://api-docs.deepseek.com/),
    [OpenAI](https://platform.openai.com/api-keys) or [Qwen](https://www.alibabacloud.com/help/en/model-studio/compatibility-of-openai-with-dashscope).
-   Create a restricted, low-budget API key and copy a current non-reasoning model ID from that provider.
-   Qwen requires the matching workspace ID and region. Check the displayed destination.
-2. Enter the ID in **Model ID** and paste the key into **API key**. **Test & connect** sends one short,
+   Create a restricted, low-budget API key. For Qwen, select the key's region and use the default
+   `qwen-plus` on the [regional trial endpoint](https://help.aliyun.com/zh/model-studio/regions/).
+   **Advanced settings** lets you change the model or supply a dedicated workspace ID.
+   For other providers, enter a non-reasoning model ID with streaming and JSON support.
+2. Check the destination and paste the key into **API key**. **Test & connect** sends one short,
    potentially billable Chat Completions request. Success confirms basic text access only.
 3. Start a fresh chat. Try **Language → Tell me a joke.** Check the response badge, calls and tokens.
    Pure LLM requires JSON label output. Local modes use streaming for generated replies.

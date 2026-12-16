@@ -15,20 +15,28 @@ def settings():
             st.rerun()
         return
     provider = st.selectbox("Provider", list(PROVIDERS))
-    st.markdown(f"1. [Open the provider console]({PROVIDERS[provider][1]}) and create a limited API key. "
+    st.markdown(f"[Open the provider console]({PROVIDERS[provider][1]}) and create a limited API key. "
                 "A chat subscription alone does not provide API access.")
     workspace = ""
     if provider.startswith("Qwen"):
-        workspace = st.text_input("Workspace ID", help="Use a key and workspace from the selected region.").strip()
+        st.write("Use an API key from the selected region. The shared trial endpoint may incur charges.")
+        with st.expander("Advanced settings · model and workspace"):
+            model = st.text_input("Model ID", value="qwen-plus", key=f"model_{provider}").strip() or "qwen-plus"
+            workspace = st.text_input("Workspace ID (optional)", key=f"workspace_{provider}",
+                                      help="Leave blank for testing. Enter your own workspace ID for a dedicated endpoint.").strip()
+        workspace = workspace or "trial"
+        st.caption("Model · " + model)
+    else:
+        model = st.text_input("Model ID", placeholder="Exact ID from your provider", key=f"model_{provider}")
+        st.caption("Choose a non-reasoning chat model with streaming and JSON support.")
     try:
         st.caption("Destination · " + endpoint(provider, workspace))
     except ValueError:
-        st.caption("Select the same region as your Model Studio workspace.")
-    st.markdown("2. Choose a **non-reasoning** chat model with streaming and JSON support. Copy its model ID below.")
+        st.error("Enter a valid workspace ID in Advanced settings or leave it blank.")
+        return
     st.warning("The app server handles your key in memory. Use only a trusted deployment. Testing sends a short request that may incur charges. "
                "After connecting, prompts and recent accepted turns may go to this provider. Start a new chat for privacy.")
-    with st.form("connect_provider", clear_on_submit=True):
-        model = st.text_input("Model ID", placeholder="Exact ID from your provider")
+    with st.form(f"connect_provider_{provider}", clear_on_submit=True):
         key = st.text_input("API key", type="password", autocomplete="off")
         submit = st.form_submit_button("Test & connect", type="primary", width="stretch")
     if submit:

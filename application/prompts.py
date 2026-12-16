@@ -6,8 +6,16 @@ STYLE = ("Reply in concise, friendly English. Offer help or clarify missing deta
          "booking, weather lookup, reminder or other external action.")
 
 
-def messages(text, labels, intent=None, classify_only=False, history=()):
-    if intent is not None:
+def messages(text, labels, intent=None, classify_only=False, history=(), free_chat=False):
+    if free_chat:
+        system = ("Answer the user's question directly in their language, including general knowledge, "
+                  "explanations and creative writing. No tools or live data are available. Never claim "
+                  "you performed an external action. Also annotate the current request with the nearest "
+                  "matching intent, using oos when none applies. The label is for display only. "
+                  "Give a helpful answer even for oos. Return only JSON with string fields intent and reply. "
+                  "Escape newlines in JSON strings. Labels: " + ", ".join(sorted(labels)))
+        payload = {"request": text}
+    elif intent is not None:
         system = STYLE + " The intent is fixed. Markdown is allowed."
         payload = {"request": text, "intent": intent, "meaning": intent.replace("_", " ")}
     else:

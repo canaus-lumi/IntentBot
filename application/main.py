@@ -37,6 +37,7 @@ class Request(BaseModel):
     model_config = ConfigDict(extra='forbid')
     text: str = Field(strict=True, min_length=1, max_length=2000)
     model: Literal['distilbert','baseline','adaptive','pure_llm'] = 'distilbert'
+    free_chat: bool = False
     session_id: UUID | None = None
     history: list[Turn] = Field(default_factory=list, max_length=8)
     @field_validator('text')
@@ -96,7 +97,7 @@ def run(body: Request, classify_only: bool, llm, on_chunk=None):
     try:
         return respond(app.state.store, llm, body.text, body.model, classify_only,
                        history=[turn.model_dump() for turn in body.history],
-                       on_chunk=on_chunk, dispatch_services=True,
+                       on_chunk=on_chunk, dispatch_services=True, free_chat=body.free_chat,
                        session_id=str(body.session_id) if body.session_id else None)
     except LookupError as exc:
         raise HTTPException(503, str(exc)) from exc

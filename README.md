@@ -40,7 +40,9 @@ The accuracy and timing figures refer to the offline experiments described below
 
 ## Application Demo
 
-**Chat → Quick prompts** has 17 examples in five groups. Pick **Local tools** for calculation or time zones, **Shopping list** for a multi-step task, **Service cards** for unconnected integrations, **Language** for generation or template fallback, and **Rejection** for the limits of the classifier. The inspector shows the route, confidence, latency and actual API calls.
+Pure LLM in Chat answers general questions without invoking tools. An OOS label is informational. Model Arena and benchmark calls still enforce scope. The 60 domain prompts are selected or adapted from CLINC150 examples for illustration, not an independent evaluation.
+
+**Chat → Quick prompts** has 77 examples in 15 groups, including 60 distinct intents across all 10 domains. Pick **Local tools** for calculation or time zones, **Shopping list** for a multi-step task, **Service cards** for unconnected integrations, **Language** for generation or template fallback, and **Rejection** for the limits of the classifier. The inspector shows the route, confidence, latency and actual API calls.
 
 **Model Arena** compares Traditional ML, Deep Learning and Adaptive Routing without a key. After a provider is connected, Pure LLM replaces Traditional ML. Connecting is optional. Follow the [provider and privacy guide](application/README.md#llm-settings) before sending requests. The repository screenshots show the earlier V2 layout; the current release adds session settings and grouped prompts.
 
@@ -86,7 +88,7 @@ In local classification modes, 111 of 150 known classes (74%) can follow their c
 | Tell me a joke. | Generated reply | 1 / 629 | 7.97 s |
 | TypeScript compiler plugin request | Pure LLM: OOS rejected | 1 / 1,732 | 15.23 s |
 
-These are individual functional smoke measurements from the V2 live demo, using `qwen3.5-flash` for remote generation. They are not repeated or paired latency benchmarks. The last request was rejected after an LLM call; local rejection avoids that call entirely.
+These are individual functional smoke measurements from the V2 live demo, using `qwen3.5-flash` for remote generation. They are not repeated or paired latency benchmarks. In the earlier scoped mode, the last request was rejected after an LLM call; local rejection avoids that call entirely.
 
 ## Dataset and Representation
 
@@ -154,10 +156,13 @@ flowchart TD
     D --> G{MSP at least 0.844?}
     G -- Yes --> S
     G -- No --> X[Local rejection: zero provider calls]
-    P --> V{Valid known label?}
+    P --> Q{Valid JSON, label and reply?}
+    Q -- No --> Z[Validation error: no execution]
+    Q -- Yes --> M{Open Chat?}
+    M -- Yes --> F[Show reply and label including OOS without tools]
+    M -- No --> V{Known label?}
     V -- Yes --> S
     V -- OOS --> Y[Discard reply and reject]
-    V -- Invalid --> Z[Validation error: no execution]
     S --> L[LLM generation or reuse joint reply]
     S --> T[Local tool execution]
     S --> K[External service card: Not Connected]
@@ -167,7 +172,7 @@ flowchart TD
 |---|---|---|
 | Deep Learning (default) | Fine-tuned DistilBERT | OOS gate, then dispatcher |
 | Adaptive Routing | LR → DistilBERT when needed | Same dispatcher |
-| Pure LLM | One joint remote classification and reply call | Validate label, then dispatcher; reuse generated text only for language intents |
+| Pure LLM | One joint remote classification and reply call | Chat keeps the answer even for OOS and never runs tools. Arena validates labels and applies service routing. |
 
 FastAPI loads saved classifiers once. Rejected local requests never reach generation or tools. Pure LLM incurs its initial provider call even if the result is OOS. Shopping-list state is scoped by conversation; Arena uses separate namespaces for each model to avoid duplicate mutations.
 
@@ -250,7 +255,7 @@ The launcher checks the [pinned model snapshot](https://huggingface.co/canaus821
 
 ### Optional language generation
 
-**LLM settings → Provider → Model ID → API key → Test & connect** makes one short, potentially billable request. Supported presets include DeepSeek, OpenAI and Qwen (Beijing or Singapore workspace). Use a limited key on a trusted host only. The server handles credentials in session memory. A connected provider may receive the current request and recent accepted conversation turns. **Disconnect and clear key** removes the session override. For a private backend and other compatible providers, see [configuration and troubleshooting](application/README.md#llm-settings). Never paste credentials into chat or commit a working .env file.
+**LLM settings → Provider → API key → Test & connect** makes one short, potentially billable request. Supported presets include DeepSeek, OpenAI and Qwen. For Qwen, select Beijing or Singapore to match your key. The regional trial endpoint and `qwen-plus` are preselected. Advanced settings allow a dedicated workspace and model override. For DeepSeek and OpenAI, enter the model ID. Use a limited key on a trusted host only. The server handles credentials in session memory. A connected provider may receive the current request and recent accepted conversation turns. **Disconnect and clear key** removes the session override. For a private backend and other compatible providers, see [configuration and troubleshooting](application/README.md#llm-settings). Never paste credentials into chat or commit a working .env file.
 
 ### Reproduce the checks
 
@@ -262,7 +267,7 @@ python -m unittest discover -s application/tests -v
 python application/test_application.py
 ~~~
 
-The release suite covers the real local classifiers, all 17 prompts, fallback, routing, SQLite isolation and mocked provider calls. A passing mock does not measure an external model's accuracy, availability or fees. Stage reports and archived test outputs refer to earlier runs.
+The release suite covers the real local classifiers, all 77 prompts, fallback, routing, SQLite isolation and mocked provider calls. A passing mock does not measure an external model's accuracy, availability or fees. Stage reports and archived test outputs refer to earlier runs.
 
 ### Course archive
 

@@ -28,21 +28,22 @@ def classify_local(store, text, mode):
     return dict(result, mode=mode, routing_path=path)
 
 
-def respond(store, llm, text, mode, classify_only=False, *, history=(), on_chunk=None, dispatch_services=False, session_id=None):
+def respond(store, llm, text, mode, classify_only=False, *, history=(), on_chunk=None, dispatch_services=False, session_id=None, free_chat=False):
     start = perf_counter()
     stats = dict(api_calls=0, api_failures=0,input_tokens=0,output_tokens=0,total_tokens=0,
                  api_cost=0,llm_ms=None,llm_first_token_ms=None,usage_complete=True)
     error = None
     if mode == "pure_llm":
-        obj,stats,error = llm.complete(messages(text,LABELS,classify_only=classify_only, history=history),
+        free_chat = free_chat and not classify_only
+        obj,stats,error = llm.complete(messages(text,LABELS,classify_only=classify_only, history=history, free_chat=free_chat),
                                        lambda raw: structured(raw,LABELS,with_reply=not classify_only),
-                                       96 if classify_only else 256)
+                                       96 if classify_only else (2048 if free_chat else 256))
         intent = obj["intent"] if obj else None
-        accepted = intent not in (None,"oos")
+        accepted = obj is not None and (free_chat or intent != "oos")
         reply = obj.get("reply", "") if accepted else REJECTION if obj else error
         result = dict(mode=mode,model=llm.model,predicted_intent=intent,accepted=accepted,
                       status="Accepted" if accepted else ("Error" if error else "Rejected"),
-                      routing_path=["pure_llm"],classification_ms=stats["llm_ms"] if classify_only else None,
+                      routing_path=["pure_llm"],free_chat=free_chat,classification_ms=stats["llm_ms"] if classify_only else None,
                       generation_ms=None,reply=reply,response_source="llm" if accepted else "oos" if obj else "error",
                       prediction_available=obj is not None)
     else:
@@ -66,7 +67,7 @@ def respond(store, llm, text, mode, classify_only=False, *, history=(), on_chunk
             if result["response_source"] == "template":
                 result["response_type"] = "template"
             result["generation_ms"] = stats["llm_ms"]
-    if mode == "pure_llm" and accepted and dispatch_services and not classify_only:
+    if mode == "pure_llm" and not free_chat and accepted and dispatch_services and not classify_only:
         result.update(dispatch(intent,text,session_id))
     if result["status"] == "Rejected":
         result["response_type"] = "rejection"

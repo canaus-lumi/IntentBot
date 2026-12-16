@@ -1,0 +1,82 @@
+{
+  "banking": {
+    "freeze_account": "Please put a stop on my bank account.",
+    "routing": "I need a routing number.",
+    "pin_change": "How do I change my PIN?",
+    "bill_due": "I need to know when my water bill is due.",
+    "pay_bill": "I want to pay my bill.",
+    "account_blocked": "Why is my bank account locked?"
+  },
+  "credit_cards": {
+    "replacement_card_duration": "How long before my new card is mailed to me?",
+    "expiration_date": "When is the expiration date of my credit card?",
+    "damaged_card": "My card is damaged.",
+    "improve_credit_score": "How can I keep my credit score from falling?",
+    "report_lost_card": "My credit card was stolen.",
+    "card_declined": "I need to know why my card got declined."
+  },
+  "kitchen_and_dining": {
+    "food_last": "How long can I keep milk in the fridge?",
+    "confirm_reservation": "Confirm my reservation for acero at 7.",
+    "how_busy": "How long is the wait at fridays?",
+    "ingredients_list": "What ingredients are in filet mignon?",
+    "calories": "How many calories are in a sandwich?",
+    "nutrition_info": "What's the nutrition info for a cucumber?"
+  },
+  "home": {
+    "what_song": "What is the title of this song?",
+    "play_music": "Play some jazz music.",
+    "todo_list_update": "Remove laundry from my to do list.",
+    "reminder": "Read my list of reminders.",
+    "reminder_update": "I need to set a reminder to call lisa for her birthday.",
+    "calendar_update": "Remove jess's party from my calendar."
+  },
+  "auto_and_commute": {
+    "current_location": "Where am I located on the map?",
+    "oil_change_when": "When should I get my next oil change?",
+    "oil_change_how": "How to change oil and what oil type?",
+    "uber": "I need an Uber for five people.",
+    "traffic": "Will I encounter traffic?",
+    "tire_pressure": "What's the tire pressure of my tires?"
+  },
+  "travel": {
+    "plug_type": "Do I require a plug converter when I visit puerto rico?",
+    "travel_notification": "I want to notify my bank about my trip to Brazil.",
+    "flight_status": "Is my flight, dl123 on time?",
+    "international_visa": "Do I need a visa to go to colombia?",
+    "timezone": "What timezone is britain in?",
+    "exchange_rate": "What is the exchange rate between us dollars and japanese yen?"
+  },
+  "utility": {
+    "alarm": "Set an alarm for 5am.",
+    "date": "What's the date today?",
+    "find_phone": "Can you find my phone?",
+    "share_location": "Share my location to susan.",
+    "timer": "Set a timer for 10 minutes.",
+    "make_call": "Can I make a phone call?"
+  },
+  "work": {
+    "pto_request_status": "Has my vacation time been approved?",
+    "next_holiday": "When's the next day off?",
+    "insurance_change": "I want a new insurance plan.",
+    "insurance": "What are my health insurance benefits?",
+    "meeting_schedule": "Do I have any meetings scheduled today?",
+    "payday": "When do I get my next paycheck?"
+  },
+  "small_talk": {
+    "who_made_you": "Who made you?",
+    "meaning_of_life": "What is the core meaning of life?",
+    "who_do_you_work_for": "What firm do you work for?",
+    "do_you_have_pets": "Do you have friendly or unfriendly pets?",
+    "what_are_your_hobbies": "What hobbies do you like to do?",
+    "fun_fact": "Tell me some trivia about sweat."
+  },
+  "meta": {
+    "change_speed": "Speak more slowly.",
+    "user_name": "What do you have for my name?",
+    "whisper_mode": "Change audio to whisper mode.",
+    "yes": "Yes, that is factual.",
+    "change_volume": "Increase the volume.",
+    "no": "No, that is wrong."
+  }
+}
